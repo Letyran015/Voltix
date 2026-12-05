@@ -258,41 +258,50 @@ G("--- X Contact temporisé"); tempo_set("xt")
 G("--- X Contact thermique"); thermal_set("xh")
 
 # ------------------------------------------------------------------ disjoncteurs (hauteur 120)
-def brk_pole(x, cross=True, iso=False, therm=True, mag=True, num=None):
-    o = [L(x, -60, x, -39)]
-    if cross: o += [L(x - 3, -42, x + 3, -36), L(x - 3, -36, x + 3, -42)]
-    if iso: o += [L(x - 5, -34.5, x + 5, -34.5)]
-    o += [L(x, -1, x - 15, -39)]
-    pts = [x, -1]
-    if therm: pts += [x, 19, x + 8, 19, x + 8, 25, x, 25]
-    pts += [x, 30 if mag else 60]
+def brk_pole(x, cross=True, iso=False, therm=True, mag=True, num=None, tall=False):
+    """tall : pole des appareils a declencheurs lies / differentiels, lame remontee pour laisser
+    la place au tore et aux liaisons pointillees sans chevauchement"""
+    yt, yp = (-47, -12) if tall else (-39, -1)          # extremite haute de la lame, pivot
+    o = [L(x, -60, x, yt)]
+    if cross: o += [L(x - 3, yt - 3, x + 3, yt + 3), L(x - 3, yt + 3, x + 3, yt - 3)]
+    if iso: o += [L(x - 5, yt + 4.5, x + 5, yt + 4.5)]
+    o += [L(x, yp, x - 15 if not tall else x - 12, yt)]
+    yh = 20 if tall else 19                             # crochet thermique
+    pts = [x, yp]
+    if therm: pts += [x, yh, x + 8, yh, x + 8, yh + 6, x, yh + 6]
+    ym = 34 if tall else 30                             # demi-cercle magnetique
+    pts += [x, ym if mag else 60]
     o += [P(*pts)]
-    if mag: o += [A(x - 6, 30, 12, 12, 90, -180), L(x, 42, x, 60)]
+    if mag: o += [A(x - 6, ym, 12, 12, 90, -180), L(x, ym + 12, x, 60)]
     if num: o += [TL(x + 5, -53, 8, num[0]), TL(x + 5, 53, 8, num[1])]
     return o
 def breaker(k, style="S", iso=False, neutral=False, hand=False, therm=True, mag=True):
     """S : liaison simple ; C : cadre pointille thermique + magnetique ; A : differentiel complet ; B : differentiel (tore seul)"""
     xs = xs_of(k); o = []; pins = []
+    tall = style != "S"
     for i, x in enumerate(xs):
         isn = neutral and i == 0
         num = ("N", "N") if isn else NUM[i - (1 if neutral else 0)]
-        o += brk_pole(x, cross=not isn, iso=iso and not isn, therm=therm and not isn, mag=mag and not isn, num=num)
+        o += brk_pole(x, cross=not isn, iso=iso and not isn, therm=therm and not isn, mag=mag and not isn, num=num, tall=tall)
         pins += [(x, -60), (x, 60)]
-    x1, xn = xs[0], xs[-1]; xl = x1 - 22
+    x1, xn = xs[0], xs[-1]; xl = x1 - 24
     if style == "S":
         if k > 1: o += [D(x1 - 8, -20, xn - 8, -20)]
     else:
-        o += [D(xl, -18, xn - 8, -18)]
+        ylk = -30                                       # liaison mecanique des lames
+        o += [D(xl, ylk, xn - 6, ylk)]
+        yr = 0                                          # tore differentiel, sous les pivots
         if style in ("A", "B"):
-            o += [RR(x1 - 10, 4, (xn - x1) + 20, 10), D(xl, 9, x1 - 10, 9)]
-        if style == "B": o += [D(xl, -18, xl, 9)]
+            o += [RR(x1 - 11, yr - 5, (xn - x1) + 22, 10), D(xl, yr, x1 - 11, yr)]
+        if style == "B": o += [D(xl, ylk, xl, yr)]
         else:
-            o += [D(xl, -18, xl, 36)]
-            if therm: o += [D(xl, 22, xn + 8, 22)]
-            if mag: o += [D(xl, 36, xn + 6, 36)]
+            ybot = 40 if mag else 23
+            o += [D(xl, ylk, xl, ybot)]
+            if therm: o += [D(xl, 23, x1, 23)] + [D(a + 8, 23, b, 23) for a, b in zip(xs, xs[1:])]
+            if mag: o += [D(xl, 40, x1 - 6, 40)] + [D(a + 1, 40, b - 6, 40) for a, b in zip(xs, xs[1:])]
     if hand:
         hx = xl - 26
-        o += [D(hx + 14, -18, xl, -18), R(xl - 9, -22, 8, 8), L(hx - 4, -46, hx + 10, -14), L(hx - 9, -43, hx + 1, -49), C(hx + 12, -9, 4)]
+        o += [D(hx + 14, -30, xl, -30), R(xl - 9, -34, 8, 8), L(hx - 4, -58, hx + 10, -26), L(hx - 9, -55, hx + 1, -61), C(hx + 12, -21, 4)]
     return pins, o
 def gv2(dbl=False, lever=False):
     xs = xs_of(3); o = []; pins = []
@@ -543,10 +552,10 @@ add("ck_assoc", "Bloc d'association 3 conducteurs", "X", [(-40, -40), (-40, 40),
 add("ck_nc", "Contact NC de contacteur", "KM", [(0, -40), (0, 40)], NC(), props(bob()), "contact")
 add("ck_no", "Contact NO de contacteur", "KM", [(0, -40), (0, 40)], NO(), props(bob()), "contact")
 p, o = contactor(3, labels=None); add("ck_3s", "Contacteur 3P (sans repères)", "KM", p, o, props(bob()), "power")
-xs = xs_of(6)
+xs = [-120, -80, -40, 40, 80, 120]          # deux blocs 3P separes : le verrouillage tient au milieu
 o = []
 for i, x in enumerate(xs): o += kpole(x)
-o += [D(xs[0] - 8, 4, -10, 4), D(10, 4, xs[5] - 9, 4), Q(-8, -4, 8, -4, 0, 10)]
+o += [D(xs[0] - 8, 4, -12, 4), D(12, 4, xs[3] - 9, 4), Q(-9, -5, 9, -5, 0, 11)]
 add("ck_inv", "Inverseur 2 x 3P à verrouillage mécanique", "KM", sum([[(x, -40), (x, 40)] for x in xs], []), o, props(bob()), "power")
 xs = xs_of(4)
 o = NO(xs[0]) + lab(xs[0], "1", "2") + NC(xs[1]) + lab(xs[1], "R1", "R2") + NC(xs[2]) + lab(xs[2], "R3", "R4") + NO(xs[3]) + lab(xs[3], "3", "4")
@@ -556,7 +565,7 @@ for k, nm in [(2, "2P"), (4, "4P"), (3, "3P"), (1, "1P")]:
     p, o = contactor(k); add("ck_%d" % k, "Contacteur %s" % nm, "KM", p, o, props(bob()), "power")
 p, o = contactor(3, strong=True); add("ck_3r", "Contacteur 3P (contacts renforcés)", "KM", p, o, props(bob()), "power")
 add("ck_bob", "Bobine de contacteur avec commande Auto / 0 / 1", "KM", [(0, -40), (0, 40)],
-    coil(60, 30, "A1", "A2") + [DP(-70, -22, -56, -22, -56, 12, -70, 12), D(-56, -5, 56, -5) if False else DP(-56, -8, 60, -8, 60, 14, 80, 14), TR(-72, -22, 7, "1"), TR(-72, -5, 7, "Auto"), TR(-72, 12, 7, "0")], "", "coil")
+    coil(60, 30, "A1", "A2") + [DP(-70, -22, -56, -22, -56, 12, -70, 12), D(-56, -5, -31, -5), TR(-72, -22, 7, "1"), TR(-72, -5, 7, "Auto"), TR(-72, 12, 7, "0")], "", "coil")
 xs = xs_of(2)
 o = NO(xs[0]) + lab(xs[0], "1", "2") + NO(xs[1]) + lab(xs[1], "3", "4") + [D(-56, 4, -44, 4), P(-44, 4, -40, 12, -36, 4), D(-36, 4, xs[1] - 9, 4)]
 add("ck_int2", "Interrupteur 2P à positions maintenues", "Q", [(xs[0], -40), (xs[0], 40), (xs[1], -40), (xs[1], 40)], o)
@@ -638,6 +647,13 @@ sel("cs_nc", "Sélecteur 2 positions NC 1-2", True, "1-2")
 sel("cs_k", "Sélecteur à clé NO 3-4", False, "3-4", True)
 o = NC(0) + lab(0, "1", "2") + NO(60) + lab(60, "3", "4") + actuator("sel", True, 0) + [D(8, 0, 49, 0), T(-46, -12, 7, "1"), T(-32, -12, 7, "2")]
 add("cs_2", "Sélecteur 2 positions NC + NO", "S", [(0, -40), (0, 40), (60, -40), (60, 40)], o)
+# commutateur 3 positions P1 - 0 - P2 : un commun, deux sorties (P1 ferme 13-14, P2 ferme 13-24)
+o = [L(0, -40, 0, -24), L(-20, -24, 20, -24), L(-20, -24, -20, -16), L(20, -24, 20, -16),
+     L(-20, 26, -36, -16), L(20, 26, 4, -16), L(-20, 26, -20, 40), L(20, 26, 20, 40),
+     D(-60, 4, 12, 4), D(-62, -6, -62, 4), D(-62, -6, -74, -26), D(-62, -6, -62, -30), D(-62, -6, -50, -26),
+     T(-78, -34, 7, "P1"), T(-62, -38, 7, "0"), T(-46, -34, 7, "P2"),
+     TL(4, -32, 8, "$b0"), TL(-34, 36, 8, "$b1"), TL(24, 36, 8, "$b2")]
+add("cs_3p", "Commutateur 3 positions P1 - 0 - P2 (commun + 2 sorties)", "S", [(0, -40), (-20, 40), (20, 40)], o, props(bornes("13-14-24")))
 hswitch("cs_h_nc", "Contact de sélecteur NC (horizontal)", True)
 hswitch("cs_h_no", "Contact de sélecteur NO (horizontal)", False)
 o = NC(0) + lab(0, "21", "22") + NO(60) + lab(60, "13", "14") + [L(-16, 6, -10, 6), L(-13, 0, -13, 6) if False else P(-18, 8, -12, 8, -8, 0), D(-8, 0, 6, 0), D(8, 0, 49, 0)]
@@ -647,11 +663,19 @@ G("Contacts Temporisés"); tempo_set("tp")
 
 G("Contrôle")
 add("co_1", "Contrôleur permanent d'isolement", "A", [(0, -40), (0, 40)], [L(0, -40, 0, -24), R(-16, -24, 32, 48), L(0, 24, 0, 40), TL(6, -32, 9, "1"), TL(6, 33, 9, "2")])
-add("co_2", "Relais de contrôle de phases (L1 L2 L3, contact 15-16-18)", "KA", [(-40, -60), (0, -60), (40, -60), (-60, -10), (-40, 60), (-20, 60)],
-    [R(-60, -50, 120, 100), R(-52, -50, 24, 16), R(-12, -50, 24, 16), R(28, -50, 24, 16), T(-40, -42, 8, "L1"), T(0, -42, 8, "L2"), T(40, -42, 8, "L3"),
-     L(-40, -60, -40, -50), L(0, -60, 0, -50), L(40, -60, 40, -50), L(-60, -10, -20, -10), L(-20, -10, -20, 0), L(-20, 50, -20, 60), L(-40, 50, -40, 60),
-     R(-48, 34, 16, 16), R(-28, 34, 16, 16), T(-40, 42, 7, "16"), T(-20, 42, 7, "18"), L(-20, 34, -26, 2), L(-40, 34, -40, 26), L(-40, 26, -30, 26), D(-22, -30, -22, 0) if False else DP(0, -34, 0, 12, -22, 12),
-     C(30, 30, 5), T(30, 16, 7, "LED")])
+# relais de contrôle de phases : bornes L1 L2 L3 en haut du boîtier, commun 15 à gauche, 16 et 18 en bas,
+# lame au repos sur 16 (bascule sur 18 quand les trois phases sont correctes), liaison pointillée depuis L2, LED
+import math as _m
+_rays = []
+for _k in range(8):
+    _a = _m.radians(_k * 45 + 22.5)
+    _rays.append(L(38 + 10 * _m.cos(_a), 42 + 10 * _m.sin(_a), 38 + 15 * _m.cos(_a), 42 + 15 * _m.sin(_a)))
+add("co_2", "Relais de contrôle de phases (L1 L2 L3, contact 15-16-18)", "KA", [(-40, -60), (0, -60), (40, -60), (-60, 0), (-40, 80), (-20, 80)],
+    [R(-60, -60, 120, 140), R(-54, -60, 36, 18), R(-18, -60, 36, 18), R(18, -60, 36, 18),
+     T(-36, -51, 10, "L1"), T(0, -51, 10, "L2"), T(36, -51, 10, "L3"),
+     L(-60, 0, -20, 0), L(-20, 0, -20, 28), L(-20, 28, -30, 56), TL(-56, -8, 8, "15"),
+     L(-40, 80, -40, 56), L(-40, 56, -28, 56), L(-20, 80, -20, 56), TL(-52, 70, 8, "16"), TL(-16, 70, 8, "18"),
+     DP(0, -42, 0, 46, -25, 46), T(38, 24, 8, "LED"), R(36, 36, 5, 12)] + _rays)
 
 # ------------------------------------------------------------------ detecteurs
 G("Détecteurs de proximité")

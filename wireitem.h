@@ -1,6 +1,7 @@
 #pragma once
 #include <QColor>
 #include <QGraphicsItem>
+#include <QGraphicsScene>
 #include <QLineF>
 #include <QList>
 #include <QPainter>
@@ -49,7 +50,8 @@ class WireItem : public QGraphicsItem
 public:
     WireItem()
     {
-        setFlags(ItemIsSelectable);
+        // déplaçable avec la sélection ; le décalage est reporté dans les points au relâchement (bake())
+        setFlags(ItemIsSelectable | ItemIsMovable | ItemSendsGeometryChanges);
         setZValue(-1);
         m_color = wireNatureColor(m_nature);
     }
@@ -121,8 +123,29 @@ public:
     {
         if (m_pts.size() < 2) return;
         prepareGeometryChange();
-        if (m_a.sym) moveEnd(true,  m_a.sym->pinScene(m_a.pin));
-        if (m_b.sym) moveEnd(false, m_b.sym->pinScene(m_b.pin));
+        if (m_a.sym) moveEnd(true,  mapFromScene(m_a.sym->pinScene(m_a.pin)));
+        if (m_b.sym) moveEnd(false, mapFromScene(m_b.sym->pinScene(m_b.pin)));
+    }
+
+    // fil déplacé à la souris : on reporte le déplacement dans ses points (repère de la scène)
+    bool bake()
+    {
+        if (pos().isNull()) return false;
+        prepareGeometryChange();
+        m_pts.translate(pos());
+        setPos(0, 0);
+        syncEnds();                                 // les bouts reliés restent sur leurs broches
+        orthogonalize();
+        return true;
+    }
+
+    QVariant itemChange(GraphicsItemChange change, const QVariant &value) override
+    {
+        if (change == ItemPositionChange && scene()) {       // déplacement par pas de grille
+            const QPointF p = value.toPointF();
+            return QPointF(qRound(p.x() / 20.0) * 20.0, qRound(p.y() / 20.0) * 20.0);
+        }
+        return QGraphicsItem::itemChange(change, value);
     }
 
     QRectF boundingRect() const override
@@ -139,10 +162,32 @@ public:
         return s.createStroke(path);
     }
 
+    QColor simColor;                        // simulation : couleur du potentiel (invalide = hors tension)
+
     void paint(QPainter *p, const QStyleOptionGraphicsItem *, QWidget *) override
     {
         const bool sel = isSelected();
         p->setBrush(Qt::NoBrush);
+        if (SymbolItem::simMode) {
+            // le conducteur garde sa couleur ; sous tension il s'épaissit sur un halo lumineux
+            // (orange en cas de court-circuit), hors tension il reste fin
+            const bool on = simColor.isValid();
+            if (on) {
+                const bool fault = simColor == QColor(255, 130, 0);
+                QPen halo(fault ? QColor(255, 130, 0, 170) : QColor(255, 215, 60, 150), 8, Qt::SolidLine, Qt::RoundCap, Qt::RoundJoin);
+                p->setPen(halo);
+                p->drawPolyline(m_pts);
+            }
+            p->setPen(QPen(m_color, on ? 3.0 : 1.6, Qt::SolidLine, Qt::RoundCap, Qt::RoundJoin));
+            p->drawPolyline(m_pts);
+            if (m_nature == "PE") {
+                QPen y(QColor(240, 200, 0), on ? 3.0 : 1.6);
+                y.setDashPattern({3.0, 3.0});
+                p->setPen(y);
+                p->drawPolyline(m_pts);
+            }
+            return;
+        }
         p->setPen(QPen(sel ? QColor(0, 120, 215) : m_color, 2));
         p->drawPolyline(m_pts);
         if (m_nature == "PE" && !sel) {                      // vert/jaune
@@ -185,11 +230,64 @@ private:
             p->drawText(QRectF(c.x() + 4, c.y() - 7, 60, 14), Qt::AlignLeft | Qt::AlignVCenter, m_mark);
     }
 
+    // le point « p » (repère de la scène) est-il sur un autre fil, sur un segment horizontal (ou vertical)
+    // qui contient aussi « np » ? (jonction en T qu'on peut faire glisser le long de ce fil)
+    bool onOtherWire(const QPointF &p, const QPointF &np, bool horizontal) const
+    {
+        if (!scene()) return false;
+        const QRectF r(QPointF(qMin(p.x(), np.x()) - 1, qMin(p.y(), np.y()) - 1), QPointF(qMax(p.x(), np.x()) + 1, qMax(p.y(), np.y()) + 1));
+        for (QGraphicsItem *it : scene()->items(r)) {
+            auto *w = dynamic_cast<WireItem *>(it);
+            if (!w || w == this) continue;
+            const QPolygonF pts = w->points().translated(w->pos());
+            for (int i = 0; i + 1 < pts.size(); ++i) {
+                const QPointF a = pts[i], b = pts[i + 1];
+                if (horizontal) {
+                    if (qAbs(a.y() - b.y()) > 0.01 || qAbs(a.y() - p.y()) > 0.01) continue;
+                    const qreal lo = qMin(a.x(), b.x()) - 0.01, hi = qMax(a.x(), b.x()) + 0.01;
+                    if (p.x() >= lo && p.x() <= hi && np.x() >= lo && np.x() <= hi) return true;
+                } else {
+                    if (qAbs(a.x() - b.x()) > 0.01 || qAbs(a.x() - p.x()) > 0.01) continue;
+                    const qreal lo = qMin(a.y(), b.y()) - 0.01, hi = qMax(a.y(), b.y()) + 0.01;
+                    if (p.y() >= lo && p.y() <= hi && np.y() >= lo && np.y() <= hi) return true;
+                }
+            }
+        }
+        return false;
+    }
+
     void moveEnd(bool first, const QPointF &q)
     {
         const int n = m_pts.size();
         if (n == 2) {
             const QPointF other = first ? m_pts[1] : m_pts[0];
+            const QPointF old = first ? m_pts[0] : m_pts[1];
+            // fil droit dont l'autre bout est un noeud (piqué sur un autre fil) : le noeud glisse le long
+            // de ce fil pour que la dérivation reste droite quand on déplace l'appareil
+            const End &far = first ? m_b : m_a;
+            if (!far.sym) {
+                const bool vert = qAbs(old.x() - other.x()) < 0.01, hor = qAbs(old.y() - other.y()) < 0.01;
+                const QPointF so = mapToScene(other);
+                if (vert && qAbs(q.x() - old.x()) > 0.01) {
+                    const QPointF no(q.x(), other.y());
+                    if (onOtherWire(so, mapToScene(no), true)) {
+                        prepareGeometryChange();
+                        m_pts[first ? 0 : 1] = q;
+                        m_pts[first ? 1 : 0] = no;
+                        update();
+                        return;
+                    }
+                } else if (hor && qAbs(q.y() - old.y()) > 0.01) {
+                    const QPointF no(other.x(), q.y());
+                    if (onOtherWire(so, mapToScene(no), false)) {
+                        prepareGeometryChange();
+                        m_pts[first ? 0 : 1] = q;
+                        m_pts[first ? 1 : 0] = no;
+                        update();
+                        return;
+                    }
+                }
+            }
             if (!qFuzzyCompare(q.x() + 1, other.x() + 1) && !qFuzzyCompare(q.y() + 1, other.y() + 1)) {
                 const QPointF corner(q.x(), other.y());
                 QPolygonF np;
@@ -201,13 +299,58 @@ private:
             }
             return;
         }
-        const int i = first ? 0 : n - 1;
-        const int j = first ? 1 : n - 2;
+        tidy();                                        // pas de segment nul : il fausserait le sens du dernier segment
+        const int n2 = m_pts.size();
+        if (n2 == 2) { moveEnd(first, q); return; }
+        const int i = first ? 0 : n2 - 1;
+        const int j = first ? 1 : n2 - 2;
         const bool horizontal = qAbs(m_pts[i].y() - m_pts[j].y()) < 0.01;
         if (horizontal) m_pts[j].setY(q.y());
         else            m_pts[j].setX(q.x());
         m_pts[i] = q;
+        orthogonalize();
     }
+
+public:
+    // supprime les points en double et les points alignés inutiles (le fil garde au moins 2 points)
+    void tidy()
+    {
+        QPolygonF r;
+        for (const QPointF &p : std::as_const(m_pts))
+            if (r.isEmpty() || QLineF(r.last(), p).length() > 0.01) r << p;
+        for (int k = 1; k + 1 < r.size();) {
+            const QPointF a = r[k - 1], b = r[k], c = r[k + 1];
+            const bool col = (qAbs(a.x() - b.x()) < 0.01 && qAbs(b.x() - c.x()) < 0.01) || (qAbs(a.y() - b.y()) < 0.01 && qAbs(b.y() - c.y()) < 0.01);
+            if (col) r.remove(k); else ++k;
+        }
+        if (r.size() < 2) { if (m_pts.size() >= 2) r = QPolygonF() << m_pts.first() << m_pts.last(); else return; }
+        if (r != m_pts) { prepareGeometryChange(); m_pts = r; }
+    }
+    // tout segment en biais reçoit un coude : un fil reste toujours horizontal / vertical
+    void orthogonalize()
+    {
+        QPolygonF r;
+        for (int k = 0; k < m_pts.size(); ++k) {
+            if (k > 0) {
+                const QPointF a = r.last(), b = m_pts[k];
+                if (qAbs(a.x() - b.x()) > 0.01 && qAbs(a.y() - b.y()) > 0.01)
+                    r << QPointF(b.x(), a.y());
+            }
+            r << m_pts[k];
+        }
+        if (r != m_pts) { prepareGeometryChange(); m_pts = r; }
+        tidy();
+    }
+    bool hasFreeEnd(bool first) const { return !(first ? m_a.sym : m_b.sym); }
+    // déplace un bout libre (noeud) en gardant le fil orthogonal
+    void moveFreeEnd(bool first, const QPointF &sceneP)
+    {
+        prepareGeometryChange();
+        moveEnd(first, mapFromScene(sceneP));
+        update();
+    }
+
+private:
 
     QPolygonF m_pts;
     End m_a, m_b;

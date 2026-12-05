@@ -1,7 +1,10 @@
 #pragma once
 #include <QGraphicsItem>
+#include <QFontMetricsF>
 #include <QList>
 #include <QPainter>
+#include <QRadialGradient>
+#include <QtMath>
 #include <QPainterPath>
 #include <QPolygonF>
 #include <QString>
@@ -52,12 +55,64 @@ public:
     void propsChanged() { prepareGeometryChange(); update(); updateWires(); }
     static inline bool hidePins = false;      // vrai pendant l'export PDF
 
+    // ---- simulation interactive (électrotechnique) : état affiché, jamais enregistré
+    enum SimFlag { SimActuated = 1,           // l'organe n'est plus dans la position dessinée (contact basculé)
+                   SimPowered = 2,            // récepteur sous tension (bobine, voyant, moteur...)
+                   SimFault = 4,              // défaut (court-circuit, déclenchement)
+                   SimRunFwd = 8, SimRunRev = 16,   // moteur : sens de rotation
+                   SimManual = 32,            // organe manoeuvrable à la souris
+                   SimUserOn = 64 };          // organe manoeuvré par l'utilisateur
+    static inline bool simMode = false;
+    static inline qreal simPhase = 0;         // angle d'animation des moteurs (degrés)
+    int simFlags = 0;
+    QString simText;                          // petit texte d'état (« étoile », « 5 s »...)
+    QColor simLamp;                           // couleur d'un voyant allumé
+
     void attach(WireItem *w) { if (!m_wires.contains(w)) m_wires.append(w); }
     void detach(WireItem *w) { m_wires.removeAll(w); }
     void updateWires();
 
+    // Textes déplaçables à la souris (comme dans WinRelais) : décalage du bloc de texte (repère, valeur...)
+    // et du tableau des références croisées d'un maître ; repère aligné sur la scène, enregistrés dans le fichier.
+    QPointF labelOff, xrefOff;
+
+    // bloc de texte : rectangle aligné sur la scène, origine = pos() du symbole (vide s'il n'y a pas de texte)
+    QRectF labelRect() const
+    {
+        const QStringList lines = labelLines();
+        if (lines.isEmpty())
+            return QRectF();
+        QTransform t;
+        t.rotate(rotation());
+        const QRectF rb = t.mapRect(bodyRect());
+        QFont f;
+        f.setPixelSize(12);
+        const QFontMetricsF fm(f);
+        qreal w = 10;
+        for (const QString &l : lines)
+            w = qMax(w, fm.horizontalAdvance(l) + 8);
+        const qreal h = 15.0 * lines.size();
+        const QRectF r = (rb.height() > rb.width()) ? QRectF(rb.right() + 8, -h / 2, w, h)
+                                                     : QRectF(-w / 2, rb.bottom() + 2, w, h);
+        return r.translated(labelOff);
+    }
+    // tableau des références croisées (maîtres) : redéfini par les symboles qui en ont un
+    virtual QRectF xrefRect() const { return QRectF(); }
+    void setLabelOff(const QPointF &o) { prepareGeometryChange(); labelOff = o; update(); }
+    void setXrefOff(const QPointF &o) { prepareGeometryChange(); xrefOff = o; update(); }
+
     // grande zone pour contenir le texte ; la sélection utilise shape()
-    QRectF boundingRect() const override { return QRectF(-180, -180, 360, 360); }
+    QRectF boundingRect() const override
+    {
+        QRectF r(-180, -180, 360, 360);
+        if (!labelOff.isNull() || !xrefOff.isNull()) {       // texte déplacé : la zone le suit
+            QTransform t;
+            t.rotate(-rotation());
+            r |= t.mapRect(labelRect()).adjusted(-6, -6, 6, 6);
+            r |= t.mapRect(xrefRect()).adjusted(-6, -6, 6, 6);
+        }
+        return r;
+    }
 
     QPainterPath shape() const override
     {
@@ -83,7 +138,11 @@ public:
 
         p->setPen(QPen(color, 2));
         p->setBrush(Qt::NoBrush);
+        if (simMode && (simFlags & (SimPowered | SimFault)))
+            drawSimUnder(p);
         drawBody(p);
+        if (simMode)
+            drawSimOver(p);
 
         if (!hidePins) {
             p->setPen(Qt::NoPen);
@@ -109,13 +168,15 @@ public:
         p->setFont(f);
         p->setPen(color);
 
-        const qreal h = 15.0 * lines.size();
-        if (rb.height() > rb.width()) {              // symbole vertical : texte à droite
-            p->drawText(QRectF(rb.right() + 8, -h / 2, 120, h),
-                        Qt::AlignLeft | Qt::AlignVCenter, lines.join("\n"));
-        } else {                                     // symbole horizontal : texte dessous
-            p->drawText(QRectF(-60, rb.bottom() + 2, 120, h),
-                        Qt::AlignHCenter | Qt::AlignTop, lines.join("\n"));
+        // symbole vertical : texte à droite ; horizontal : dessous (décalé si l'utilisateur l'a déplacé)
+        const QRectF lr = labelRect();
+        const bool vert = rb.height() > rb.width();
+        p->drawText(vert ? lr.adjusted(0, 0, 40, 0) : lr.adjusted(-20, 0, 20, 0),
+                    (vert ? Qt::AlignLeft : Qt::AlignHCenter) | Qt::AlignTop, lines.join("\n"));
+        if (!labelOff.isNull() && isSelected()) {      // texte déplacé : trait de rappel vers le symbole
+            QPen dash(QColor(0, 120, 215, 120), 1, Qt::DashLine);
+            p->setPen(dash);
+            p->drawLine(QPointF(0, 0), lr.center());
         }
         p->restore();
     }
@@ -123,6 +184,68 @@ public:
 protected:
     virtual QRectF bodyRect() const = 0;
     virtual void drawBody(QPainter *p) const = 0;
+
+    // halo des récepteurs alimentés (sous le dessin)
+    virtual void drawSimUnder(QPainter *p) const
+    {
+        const QRectF r = bodyRect().adjusted(4, 4, -4, -4);
+        p->save();
+        p->setPen(Qt::NoPen);
+        if (simFlags & SimFault)
+            p->setBrush(QColor(255, 120, 0, 90));
+        else if (simLamp.isValid()) {
+            QRadialGradient g(QPointF(0, 0), 26);
+            g.setColorAt(0, QColor(simLamp.red(), simLamp.green(), simLamp.blue(), 255));
+            g.setColorAt(0.45, QColor(simLamp.red(), simLamp.green(), simLamp.blue(), 200));
+            g.setColorAt(1, QColor(simLamp.red(), simLamp.green(), simLamp.blue(), 0));
+            p->setBrush(g);
+            p->drawEllipse(QPointF(0, 0), 26, 26);
+            p->restore();
+            return;
+        } else
+            p->setBrush(QColor(255, 60, 40, 55));
+        p->drawRoundedRect(r, 6, 6);
+        p->restore();
+    }
+    // flèche de rotation des moteurs, repère des organes manoeuvrables, texte d'état
+    virtual void drawSimOver(QPainter *p) const
+    {
+        p->save();
+        if (simFlags & (SimRunFwd | SimRunRev)) {
+            const bool fwd = simFlags & SimRunFwd;
+            p->setPen(QPen(QColor(0, 150, 60), 3, Qt::SolidLine, Qt::RoundCap));
+            const qreal a0 = fwd ? -simPhase : simPhase;
+            const QRectF arc(-38, -38, 76, 76);
+            p->drawArc(arc, int(a0 * 16), int((fwd ? -100 : 100) * 16));
+            const qreal ae = qDegreesToRadians(a0 + (fwd ? -100 : 100));
+            const QPointF tip(38 * std::cos(ae), -38 * std::sin(ae));
+            const QPointF tg = fwd ? QPointF(std::sin(ae), std::cos(ae)) : QPointF(-std::sin(ae), -std::cos(ae));
+            const QPointF nn(-tg.y(), tg.x());
+            p->setBrush(QColor(0, 150, 60));
+            p->setPen(Qt::NoPen);
+            p->drawPolygon(QPolygonF() << tip + tg * 9 << tip + nn * 6 << tip - nn * 6);
+        }
+        if ((simFlags & SimManual)) {
+            const QRectF r = bodyRect().adjusted(2, 2, -2, -2);
+            QPen pen((simFlags & SimUserOn) ? QColor(0, 120, 230) : QColor(0, 120, 230, 90), 1.5, Qt::DashLine);
+            p->setPen(pen);
+            p->setBrush((simFlags & SimUserOn) ? QBrush(QColor(0, 120, 230, 30)) : QBrush(Qt::NoBrush));
+            p->drawRoundedRect(r, 5, 5);
+        }
+        if (!simText.isEmpty()) {
+            p->rotate(-rotation());
+            QFont f = p->font();
+            f.setPixelSize(11);
+            f.setBold(true);
+            p->setFont(f);
+            p->setPen(QColor(0, 110, 50));
+            QTransform t;
+            t.rotate(rotation());
+            const QRectF rb = t.mapRect(bodyRect());
+            p->drawText(QRectF(rb.right() + 4, rb.top(), 120, 14), Qt::AlignLeft | Qt::AlignVCenter, simText);
+        }
+        p->restore();
+    }
     QVariant itemChange(GraphicsItemChange change, const QVariant &value) override;
 
 private:

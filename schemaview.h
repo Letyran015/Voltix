@@ -3,15 +3,20 @@
 
 #include <QByteArray>
 #include <QGraphicsView>
+#include <QHash>
 #include <QList>
 #include <QMap>
 #include <QPolygonF>
+#include <QSet>
 #include <QString>
 #include <functional>
 
 class WireItem;
 class SymbolItem;
 class SheetItem;
+
+class ElecSim;
+class FolioLinkItem;
 
 class SchemaView : public QGraphicsView
 {
@@ -30,6 +35,10 @@ public:
     void clearAll();                              // nouveau projet
     bool saveToFile(const QString &path);
     bool loadFromFile(const QString &path);
+    // module d'un fichier .voltix (champ « module », sinon déduit des composants) ; 0 si illisible
+    static int fileModule(const QString &path);
+    void setModule(int m) { m_module = m; }
+    int module() const { return m_module; }
     bool exportPdf(const QString &path);
 
     bool isModified() const { return m_dirty; }
@@ -56,8 +65,42 @@ public:
     void simulateAC();
     void verifyElectrical();
 
+    // simulation interactive des schémas d'électrotechnique
+    void startSim();
+    void stopSim();
+    bool editSimSupply();                         // bornes d'arrivée du schéma (alimentation par bornier)
+    bool simRunning() const { return m_simOn; }
+
+    // édition (schemaview_edit.cpp)
+    bool hasSelection() const;
+    bool canPaste() const;
+    void copySelection();
+    void cutSelection();
+    void paste();
+    void deleteSelection();
+    void rotateSelection();
+    void selectAllItems();
+    void clearSelectionItems();
+    void setWireTool(bool on);                    // outil « Placer un conducteur »
+    bool wireTool() const { return m_wireMode; }
+    void placeOnce(const QString &kind);          // outil de placement : un clic pose le symbole
+    void renvoiTool();                            // « Placer un renvoi de folio » (sur les fils sélectionnés)
+    bool editRenvoi(FolioLinkItem *rv, bool isNew);
+    void insertFolio();                           // nouveau folio après le folio courant
+    void duplicateFolio();
+    void clearFolio();
+    bool moveFolio(int delta);                    // classer : déplacer le folio courant
+    void copyFolioFrom(int src);
+    int renumber(bool allFolios);                 // numéroter le schéma ; nombre de repères changés
+    QList<QStringList> objectList();              // folio, colonne, repère, désignation, valeur, bobine, rôle
+    void zoomAll();                               // vue du schéma entier (tous les objets du folio)
+    void resetTexts();                            // replace les textes déplacés des symboles sélectionnés
+
 signals:
+    void simMessage(const QString &text);
+    void simStateChanged(bool running);
     void stateChanged();      // historique ou état « modifié » changé
+    void wireToolChanged(bool on);
     void foliosChanged();     // liste ou titres des folios, folio courant
 
 protected:
@@ -72,12 +115,26 @@ protected:
 
 private:
     bool m_sheetOn = true;
+    // simulation
+    ElecSim *m_sim = nullptr;
+    bool m_simOn = false;
+    bool m_simHeld = false;
+    QList<SymbolItem *> m_simTempSyms;
+    QList<WireItem *> m_simTempWires;
+    QHash<QString, QString> m_simSupply;          // borne d'arrivée -> L1, L2, L3, N, PE... (enregistré)
+    void simRebuild();
+    void simClearTemp();
+    void openPlcEditor(SymbolItem *s);
+    int m_module = 1;                             // module du schéma (enregistré dans le fichier)
     void wireClick(const QPointF &scenePos);
     void finishWire(bool keepLast = false);
     void cancelWire();
     void setWireMode(bool on);
     bool pinAt(const QPointF &p, SymbolItem *&sym, int &pin) const;
     bool onWire(const QPointF &p) const;
+    bool nearPin(const QPointF &p, QPointF &pin) const;
+    QHash<WireItem *, QPolygonF> m_wireGeom;      // fils au début d'un déplacement (repère de la scène)
+    void keepJunctions();
     void dumpNets();
     void drawJunctions(QPainter *p) const;
 
@@ -97,6 +154,21 @@ private:
     void loadFolio(int i);
     void forEachFolio(const std::function<void(int)> &fn);
     void updateCrossRefs();                       // maître (bobine) <-> esclaves (contacts, pôles)
+
+    QString m_placeKind;                          // outil de placement en cours (un clic pose le symbole)
+    int m_pasteCount = 0;
+    QSet<QString> usedRefs() const;
+    QStringList folioLabels() const;
+    QStringList renvoiNames() const;
+    bool folioHasRenvoi(int f, const QString &name) const;
+    int appendFolio();                            // nouveau folio en fin de projet, sans l'afficher
+    void addArrivalRenvoi(int f, const QString &name, qreal y, bool showText);
+    SymbolItem *m_dragSym = nullptr;              // texte en cours de déplacement (repère, contacts, renvoi)
+    int m_dragWhat = 0;
+    QPointF m_dragStart, m_dragOrig;
+    bool m_hoverText = false;
+    SymbolItem *textAt(const QPointF &scenePos, int *what) const;
+    void pasteData(const QByteArray &data, bool samePlace);
 
     bool m_panning = false;
     QPoint m_lastPos;

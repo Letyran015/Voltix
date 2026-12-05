@@ -61,6 +61,8 @@ public:
 // ---- Elements du calcul ----------------------------------------------------------
 struct BenchElem { BenchSocket *a, *b; bcplx y; double ydc = -1; };   // ydc < 0 : meme valeur reelle qu'en alternatif          // admittance entre deux douilles
 struct BenchSrc  { BenchSocket *p, *n; bcplx v; double vdc = 0.0; };          // source de tension ideale
+struct BenchCur  { BenchSocket *a, *b; bcplx i; double idc = 0.0; };          // courant impose : entre dans a, sort de b
+                                                                                // (modele compagnon de Newton pour les elements non lineaires, ex. diode)
 struct BenchSolution {
     std::vector<bcplx> v;                              // potentiel de chaque reseau (0 = masse)
     std::vector<BenchSocket *> all;                    // toutes les douilles du banc
@@ -99,14 +101,21 @@ public:
     QPainterPath shape() const override { QPainterPath b = bodyPath(); if (b.isEmpty()) { b.addRect(boundingRect()); } return b; }
     virtual QPainterPath bodyPath() const { return QPainterPath(); }   // silhouette propre (sinon rectangle arrondi)
     virtual double titleY() const { return 4; }
+    virtual double warnY() const { return h - 16; }   // ligne du message d'alerte
     void paint(QPainter *p, const QStyleOptionGraphicsItem *, QWidget *) override;
 
     BenchSocket *addSocket(const QString &name, const QColor &col, double x, double y);
 
     virtual void elements(std::vector<BenchElem> &) {}
     virtual void sources(std::vector<BenchSrc> &) {}
+    virtual void currents(std::vector<BenchCur> &) {}   // courants imposes (modele compagnon des elements non lineaires)
     virtual void links(std::vector<std::pair<BenchSocket *, BenchSocket *>> &) {}   // douilles reliees en interne
     virtual void post(const BenchSolution &) {}
+    // elements non lineaires (diode du panneau solaire...) : resolus par iterations de Newton sur le point de
+    // fonctionnement continu avant le calcul final. nonlinear() = true active la boucle ; nlStep() est appele
+    // apres chaque resolution intermediaire pour mettre a jour le point de linearisation interne.
+    virtual bool nonlinear() const { return false; }
+    virtual void nlStep(const BenchSolution &) {}
     virtual void paintExtra(QPainter *) {}
     virtual QString plateHtml() const { return QString(); }   // plaque signaletique (double-clic)
     virtual QPixmap platePixmap() const { return QPixmap(); } // dessin de la plaque (couplages), au-dessus du texte
@@ -187,6 +196,7 @@ public:
     bool recompute();                  // false si circuit non resoluble
     QString statusText() const { return m_status; }
     const std::vector<BenchModule *> &modules() const { return m_modules; }
+    const BenchSolution &solution() const { return m_sol; }   // dernier calcul (phaseurs 50 Hz), pour les outils (Fresnel...)
 
     static QStringList kinds();
     static constexpr double kFreq = 50.0;
@@ -205,4 +215,5 @@ private:
     std::vector<BenchModule *> m_modules;
     std::vector<BenchWire *> m_wires;
     QString m_status;
+    BenchSolution m_sol;
 };

@@ -26,6 +26,7 @@ qt_add_executable(Voltix
     spice.h
     updatechecker.h
     catalog.h
+    lib_i18n.h
     librarypanel.h
     welcomepage.h
     schemaview_sim.cpp
@@ -42,6 +43,14 @@ qt_add_executable(Voltix
     electro2.cpp
     bench.h
     bench.cpp
+    elecsim.h
+    elecsim.cpp
+    plc.h
+    plcitem.h
+    plceditor.h
+    plceditor.cpp
+    foliolink.h
+    schemaview_edit.cpp
 )
 
 # images facultatives des cartes d'accueil : resources/electronique.jpg, etc.
@@ -53,9 +62,12 @@ if(VOLTIX_IMAGES)
         FILES ${VOLTIX_IMAGES})
 endif()
 
+# traductions de l'interface (Aide > Langues) : texte source en français, un fichier .ts par langue
+# (mettre à jour les .ts après ajout de textes : cible « update_translations », puis éditer avec Qt Linguist)
 qt_add_translations(
     TARGETS Voltix
-    TS_FILES Voltix_fr_FR.ts
+    TS_FILES Voltix_fr_FR.ts Voltix_en.ts Voltix_es.ts Voltix_de.ts Voltix_it.ts
+             Voltix_pt.ts Voltix_zh_CN.ts Voltix_ar.ts
 )
 
 target_link_libraries(Voltix

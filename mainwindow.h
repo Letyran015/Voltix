@@ -19,7 +19,10 @@ class QDockWidget;
 class QTabBar;
 class QToolBar;
 class QAction;
+class QToolButton;
 class QCloseEvent;
+class QMenu;
+class QPlainTextEdit;
 
 class MainWindow : public QMainWindow
 {
@@ -52,6 +55,21 @@ private:
     QAction *m_redoAct = nullptr;
     QList<QAction *> m_modActs;
     QMenu *m_folioMenu = nullptr;
+    QList<QAction *> m_simActs;     // simulation SPICE : visible en electronique seulement
+    QList<QAction *> m_benchActs;
+    QAction *m_simElecAct = nullptr;  // simulation animée du schéma d'électrotechnique
+    QToolButton *m_simBtn = nullptr;   // banc virtuel d'electrotechnique : visible en electrotechnique seulement
+    QAction *m_wireToolAct = nullptr;  // outil « Placer un conducteur »
+    QList<QAction *> m_editActs;       // actions d'édition (inactives pendant la simulation)
+    QMenu *m_optMenu = nullptr;        // menu Optimisation (électrotechnique)
+    QToolBar *m_toolBar = nullptr;     // barre d'outils principale
+    QList<QAction *> m_toolBarElec;    // boutons propres à l'électrotechnique
+    QPlainTextEdit *m_journal = nullptr;
+    QDockWidget *m_journalDock = nullptr;
+
+    void numberDialog();               // Optimisation > Numéroter le schéma
+    void objectListDialog(bool crossRefs);
+    void logLine(const QString &text);
 
     void enterModule(int module);
     void showWelcome();

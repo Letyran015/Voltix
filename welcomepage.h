@@ -1,4 +1,5 @@
 #pragma once
+#include <QCoreApplication>
 #include "catalog.h"
 
 #include <QEvent>
@@ -108,7 +109,7 @@ protected:
         foot.setLetterSpacing(QFont::AbsoluteSpacing, 1.5);
         p.setFont(foot);
         p.setPen(Qt::white);
-        p.drawText(QRectF(0, H - 44, W, 24), Qt::AlignCenter, "SÉLECTIONNEZ UN MODULE");
+        p.drawText(QRectF(0, H - 44, W, 24), Qt::AlignCenter, QCoreApplication::translate("Voltix", "SÉLECTIONNEZ UN MODULE"));
         foot.setPixelSize(24);
         foot.setLetterSpacing(QFont::AbsoluteSpacing, 3);
         p.setFont(foot);
@@ -124,11 +125,11 @@ private:
     };
     static constexpr int kCount = 3;
     inline static const Info kInfo[kCount] = {
-                                               {ModElectronics, "ÉLECTRONIQUE", "Circuits, composants et simulation SPICE", "electronique",
+                                               {ModElectronics, QT_TRANSLATE_NOOP("Voltix", "ÉLECTRONIQUE"), QT_TRANSLATE_NOOP("Voltix", "Circuits, composants et simulation SPICE"), "electronique",
                                                 "Ω", QColor(110, 50, 200), QColor(20, 15, 70), false},
-                                               {ModElectrotech, "ÉLECTROTECHNIQUE", "Puissance, commande, contacteurs (CEI 60617)",
+                                               {ModElectrotech, QT_TRANSLATE_NOOP("Voltix", "ÉLECTROTECHNIQUE"), QT_TRANSLATE_NOOP("Voltix", "Puissance, commande, contacteurs (CEI 60617)"),
                                                 "electrotechnique", "3~", QColor(70, 100, 130), QColor(15, 25, 40), false},
-                                               {ModElectromag, "ÉLECTROMAGNÉTIQUE", "Bobines et transformateurs", "electromagnetique",
+                                               {ModElectromag, QT_TRANSLATE_NOOP("Voltix", "ÉLECTROMAGNÉTIQUE"), QT_TRANSLATE_NOOP("Voltix", "Bobines et transformateurs"), "electromagnetique",
                                                 "Φ", QColor(210, 110, 30), QColor(20, 45, 110), true},
                                                };
 
@@ -209,7 +210,7 @@ private:
         tf.setBold(true);
         int ts = int(r.width() * 0.12);
         tf.setPixelSize(ts);
-        const QString title = QString::fromUtf8(in.title);
+        const QString title = QCoreApplication::translate("Voltix", in.title);
         while (ts > 9 && QFontMetrics(tf).horizontalAdvance(title) > r.width() - 24)
             tf.setPixelSize(--ts);
         p.setFont(tf);
@@ -222,7 +223,7 @@ private:
         p.setFont(sf);
         p.setPen(QColor(200, 220, 255));
         p.drawText(QRectF(r.left() + 14, tr.bottom() + 2, r.width() - 28, ch * 0.13),
-                   Qt::AlignHCenter | Qt::AlignTop | Qt::TextWordWrap, QString::fromUtf8(in.sub));
+                   Qt::AlignHCenter | Qt::AlignTop | Qt::TextWordWrap, QCoreApplication::translate("Voltix", in.sub));
 
         if (act) {                                   // bouton jaune incliné
             const qreal bw = r.width() * 0.6, bh = qMax(26.0, ch * 0.07), sk = bh * 0.3;
@@ -237,7 +238,7 @@ private:
             bf.setPixelSize(int(bh * 0.5));
             p.setFont(bf);
             p.setPen(QColor(20, 20, 20));
-            p.drawText(QRectF(bx, by, bw, bh), Qt::AlignCenter, "COMMENCER");
+            p.drawText(QRectF(bx, by, bw, bh), Qt::AlignCenter, QCoreApplication::translate("Voltix", "COMMENCER"));
         }
         p.restore();
 
@@ -261,4 +262,4 @@ private:
 
     QPixmap m_img[3];
     int m_hover = -1;
-};
+};

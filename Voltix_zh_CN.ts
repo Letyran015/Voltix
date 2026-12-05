@@ -1,0 +1,6300 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE TS>
+<TS version="2.1" language="zh_CN" sourcelanguage="fr_FR">
+  <context>
+    <name>Bench</name>
+    <message>
+      <location filename="bench.cpp" line="+155" />
+      <source>Anneau de la pince : cliquez dessus, puis cliquez sur un fil pour l'enserrer. Re-cliquez pour la retirer.</source>
+      <translation>钳口：先单击它，再单击导线将其夹住。再次单击可取下。</translation>
+    </message>
+    <message>
+      <location line="+78" />
+      <source>Plaque signaletique - </source>
+      <translation>铭牌 - </translation>
+    </message>
+    <message>
+      <location line="+85" />
+      <source>Pince posee sur le fil.</source>
+      <translation>钳表已夹在导线上。</translation>
+    </message>
+    <message>
+      <location line="+5" />
+      <source>Pose de la pince annulee.</source>
+      <translation>已取消夹钳放置。</translation>
+    </message>
+    <message>
+      <location line="+6" />
+      <source>Cliquez maintenant sur le fil a enserrer.</source>
+      <translation>现在单击要夹住的导线。</translation>
+    </message>
+    <message>
+      <location line="+67" />
+      <location line="+3099" />
+      <source>Pupitre d'alimentation</source>
+      <translation>电源控制台</translation>
+    </message>
+    <message>
+      <location line="-3082" />
+      <source>Sectionneur general (1 = ferme)</source>
+      <translation>总隔离开关（1 = 闭合）</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Arret d'urgence (1 = enfonce)</source>
+      <translation>急停（1 = 按下）</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Molette du variable triphase</source>
+      <translation>三相调压旋钮</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Molette du variable monophase</source>
+      <translation>单相调压旋钮</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>General en marche</source>
+      <translation>总电源接通</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>TRI 400 V + N en marche</source>
+      <translation>三相 400 V + N 接通</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Variable monophase en marche</source>
+      <translation>单相调压接通</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Variable triphase en marche</source>
+      <translation>三相调压接通</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Selecteur du variable monophase (0 = AC, 1 = DC)</source>
+      <translation>单相调压选择（0 = 交流，1 = 直流）</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Selecteur du variable triphase (0 = AC, 1 = DC)</source>
+      <translation>三相调压选择（0 = 交流，1 = 直流）</translation>
+    </message>
+    <message>
+      <location line="+5" />
+      <source>Sectionneur general : cliquer pour le fermer ou l'ouvrir. C'est la premiere manoeuvre de mise en service.</source>
+      <translation>总隔离开关：单击闭合或断开。这是投入运行的第一步操作。</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Arret d'urgence a cle : cliquer pour l'enfoncer (tout s'arrete), cliquer de nouveau pour le deverrouiller.</source>
+      <translation>钥匙急停：单击按下（全部停止），再次单击解锁。</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>MARCHE general : met le pupitre sous tension (sectionneur ferme, arret d'urgence relache).</source>
+      <translation>总启动：控制台通电（隔离开关闭合，急停已释放）。</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>ARRET general : coupe toutes les sorties.</source>
+      <translation>总停止：切断所有输出。</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>MARCHE (cle) de la sortie fixe TRI 400 V + N.</source>
+      <translation>固定三相 400 V + N 输出启动（钥匙）。</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>ARRET de la sortie fixe TRI 400 V + N.</source>
+      <translation>固定三相 400 V + N 输出停止。</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>MARCHE du variable monophase (reglage : petite molette sous la table).</source>
+      <translation>单相调压启动（调节：桌下小旋钮）。</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>ARRET du variable monophase.</source>
+      <translation>单相调压停止。</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Commutateur AC / DC du variable monophase : sortie 0-250 V AC (PH1 - N) ou 0-250 V DC (+ / -).</source>
+      <translation>单相调压交直流切换：输出 0-250 V AC (PH1 - N) 或 0-250 V DC (+ / -)。</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>MARCHE (cle) du variable triphase (reglage : grande molette sous la table).</source>
+      <translation>三相调压启动（钥匙）（调节：桌下大旋钮）。</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>ARRET du variable triphase.</source>
+      <translation>三相调压停止。</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Commutateur AC / DC du variable triphase : sortie 0-430 V AC ou 0-270 V DC (+ / -).</source>
+      <translation>三相调压交直流切换：输出 0-430 V AC 或 0-270 V DC (+ / -)。</translation>
+    </message>
+    <message>
+      <location line="+41" />
+      <source>SURCHARGE 0-250 V AC (%1 A &gt; 5 A)</source>
+      <translation>过载 0-250 V AC（%1 A &gt; 5 A）</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>SURCHARGE 0-250 V DC (%1 A &gt; 5 A)</source>
+      <translation>过载 0-250 V DC（%1 A &gt; 5 A）</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>SURCHARGE 0-430 V AC (%1 A &gt; 10 A)</source>
+      <translation>过载 0-430 V AC（%1 A &gt; 10 A）</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>SURCHARGE 0-270 V DC (%1 A &gt; 20 A)</source>
+      <translation>过载 0-270 V DC（%1 A &gt; 20 A）</translation>
+    </message>
+    <message>
+      <location line="+11" />
+      <source>Grande molette : variable TRIPHASE (%1 %). Molette de la souris ou glisser pour tourner.</source>
+      <translation>大旋钮：三相调压（%1 %）。用鼠标滚轮或拖动来旋转。</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Petite molette : variable MONOPHASE (%1 %). Molette de la souris ou glisser pour tourner.</source>
+      <translation>小旋钮：单相调压（%1 %）。用鼠标滚轮或拖动来旋转。</translation>
+    </message>
+    <message>
+      <location line="+14" />
+      <source>Fermer d'abord le sectionneur general</source>
+      <translation>请先闭合总隔离开关</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Deverrouiller l'arret d'urgence avant la mise en marche</source>
+      <translation>启动前请先解锁急停</translation>
+    </message>
+    <message>
+      <location line="+4" />
+      <location line="+2" />
+      <location line="+2" />
+      <source>Appuyer d'abord sur MARCHE general</source>
+      <translation>请先按总启动</translation>
+    </message>
+    <message>
+      <location line="+88" />
+      <source>EN
+SERVICE</source>
+      <translation>运行
+中</translation>
+    </message>
+    <message>
+      <location line="+11" />
+      <location line="+14" />
+      <source>MARCHE</source>
+      <translation>启动</translation>
+    </message>
+    <message>
+      <location line="-7" />
+      <location line="+221" />
+      <location line="+1909" />
+      <source>ARRET</source>
+      <translation>停止</translation>
+    </message>
+    <message>
+      <location line="-2008" />
+      <source>VARIABLE TRIPHASE : %1 %</source>
+      <translation>三相调压：%1 %</translation>
+    </message>
+    <message>
+      <location line="+0" />
+      <source>VARIABLE MONOPHASE : %1 %</source>
+      <translation>单相调压：%1 %</translation>
+    </message>
+    <message>
+      <location line="+57" />
+      <location line="+70" />
+      <source>VARIABLE</source>
+      <translation>调压</translation>
+    </message>
+    <message>
+      <location line="-62" />
+      <location line="+70" />
+      <source>NE RACCORDER
+QU'UN SEUL APPAREIL</source>
+      <translation>只能连接
+一台设备</translation>
+    </message>
+    <message>
+      <location line="-44" />
+      <source>GENERAL</source>
+      <translation>总电源</translation>
+    </message>
+    <message>
+      <location line="+74" />
+      <source>Rheostat %1 ohm</source>
+      <translation>变阻器 %1 欧</translation>
+    </message>
+    <message>
+      <location line="+5" />
+      <source>Resistance totale</source>
+      <translation>总电阻</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Courant admissible</source>
+      <translation>允许电流</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Position du curseur</source>
+      <translation>滑片位置</translation>
+    </message>
+    <message>
+      <location line="+13" />
+      <location line="+141" />
+      <source>SURCHARGE %1 A</source>
+      <translation>过载 %1 A</translation>
+    </message>
+    <message>
+      <location line="-136" />
+      <source>%1 ohm  -  curseur %2 %  -  %3 A max</source>
+      <translation>%1 欧  -  滑片 %2 %  -  最大 %3 A</translation>
+    </message>
+    <message>
+      <location line="+39" />
+      <location line="+2522" />
+      <source>Boite a decades R50</source>
+      <translation>R50 十进电阻箱</translation>
+    </message>
+    <message>
+      <location line="-2513" />
+      <source>Decade %1</source>
+      <translation>十进位 %1</translation>
+    </message>
+    <message>
+      <location line="+18" />
+      <source>SURCHARGE %1 mA</source>
+      <translation>过载 %1 mA</translation>
+    </message>
+    <message>
+      <location line="+29" />
+      <source>Precision : 0,5 %</source>
+      <translation>精度：0.5 %</translation>
+    </message>
+    <message>
+      <location line="+18" />
+      <source>Roue de decade : clic = cran suivant, clic droit = cran precedent.</source>
+      <translation>十进拨轮：单击 = 下一档，右键 = 上一档。</translation>
+    </message>
+    <message>
+      <location line="+12" />
+      <source>Charge inductive (1 bobinage)</source>
+      <translation>电感负载（1 个绕组）</translation>
+    </message>
+    <message>
+      <location line="+3" />
+      <source>Inductance L</source>
+      <translation>电感 L</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Resistance du cuivre</source>
+      <translation>铜电阻</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Courant permanent</source>
+      <translation>持续电流</translation>
+    </message>
+    <message>
+      <location line="+19" />
+      <source>Condensateurs (3 x 5 uF)</source>
+      <translation>电容器（3 x 5 uF）</translation>
+    </message>
+    <message>
+      <location line="+4" />
+      <source>Capacite C%1</source>
+      <translation>电容 C%1</translation>
+    </message>
+    <message>
+      <location line="+18" />
+      <source>Puissance nominale</source>
+      <translation>额定功率</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Tension nominale</source>
+      <translation>额定电压</translation>
+    </message>
+    <message>
+      <location line="+65" />
+      <location line="+2325" />
+      <source>Lampe a incandescence</source>
+      <translation>白炽灯</translation>
+    </message>
+    <message>
+      <location line="-2324" />
+      <location line="+2329" />
+      <source>Ampoule LED</source>
+      <translation>LED 灯泡</translation>
+    </message>
+    <message>
+      <location line="-2324" />
+      <source>Pince multifonction</source>
+      <translation>多功能钳表</translation>
+    </message>
+    <message>
+      <location line="+7" />
+      <source>Sensibilite de la sortie oscillo</source>
+      <translation>示波器输出灵敏度</translation>
+    </message>
+    <message>
+      <location line="+35" />
+      <location line="+2277" />
+      <source>Sonde differentielle</source>
+      <translation>差分探头</translation>
+    </message>
+    <message>
+      <location line="-2272" />
+      <source>Rapport d'attenuation (V/V)</source>
+      <translation>衰减比 (V/V)</translation>
+    </message>
+    <message>
+      <location line="+16" />
+      <location line="+2256" />
+      <source>Oscilloscope 2 voies</source>
+      <translation>双通道示波器</translation>
+    </message>
+    <message>
+      <location line="-2251" />
+      <source>CH1 : sensibilite par division (V ou A selon la sonde)</source>
+      <translation>CH1：每格灵敏度（按探头为 V 或 A）</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>CH2 : sensibilite par division (V ou A selon la sonde)</source>
+      <translation>CH2：每格灵敏度（按探头为 V 或 A）</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Base de temps</source>
+      <translation>时基</translation>
+    </message>
+    <message>
+      <location line="+68" />
+      <source>Dephasage CH2/CH1 : </source>
+      <translation>CH2/CH1 相位差：</translation>
+    </message>
+    <message>
+      <location line="+11" />
+      <location line="+2171" />
+      <source>Multimetre numerique</source>
+      <translation>数字万用表</translation>
+    </message>
+    <message>
+      <location line="-2166" />
+      <source>Fonction (0 = V alt., 1 = V cont., 2 = A alt., 3 = A cont.)</source>
+      <translation>功能（0 = 交流 V，1 = 直流 V，2 = 交流 A，3 = 直流 A）</translation>
+    </message>
+    <message>
+      <location line="+14" />
+      <source>CALIBRE 10 A DEPASSE</source>
+      <translation>超出 10 A 量程</translation>
+    </message>
+    <message>
+      <location line="+15" />
+      <source>Tension : bornes V et COM en parallele</source>
+      <translation>电压：V 与 COM 端并联</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Courant : bornes A et COM EN SERIE dans le circuit</source>
+      <translation>电流：A 与 COM 端串联在电路中</translation>
+    </message>
+    <message>
+      <location line="+11" />
+      <location line="+2125" />
+      <source>Alimentation continue 2 x 30 V</source>
+      <translation>直流电源 2 x 30 V</translation>
+    </message>
+    <message>
+      <location line="-2119" />
+      <source>Tension voie 1</source>
+      <translation>通道 1 电压</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Tension voie 2</source>
+      <translation>通道 2 电压</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Sortie (0 = coupee, 1 = active)</source>
+      <translation>输出（0 = 关，1 = 开）</translation>
+    </message>
+    <message>
+      <location line="+64" />
+      <source>Bornier (2 x 4 douilles)</source>
+      <translation>接线板（2 x 4 插孔）</translation>
+    </message>
+    <message>
+      <location line="+237" />
+      <source>Pince wattmetre 600 A</source>
+      <translation>功率钳表 600 A</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Pince wattmetre 1000 A</source>
+      <translation>功率钳表 1000 A</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Pince wattmetre 1000 A (ancien)</source>
+      <translation>功率钳表 1000 A（旧款）</translation>
+    </message>
+    <message>
+      <location line="+5" />
+      <source>Fonction (0 OFF, 1 V, 2 A, 3 W, 4 ohm)</source>
+      <translation>功能（0 OFF，1 V，2 A，3 W，4 欧）</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Grandeur en W (0 P, 1 S, 2 Q, 3 PF)</source>
+      <translation>W 档的测量量（0 P，1 S，2 Q，3 PF）</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Maintien de l'affichage (HOLD)</source>
+      <translation>读数保持 (HOLD)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <location line="+212" />
+      <source>Sens de la pince (0 normal, 1 inverse)</source>
+      <translation>钳表方向（0 正常，1 反向）</translation>
+    </message>
+    <message>
+      <location line="-211" />
+      <source>Afficher la frequence (Hz)</source>
+      <translation>显示频率 (Hz)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Triphase equilibre 3F (0 = monophase, 1 = total triphase)</source>
+      <translation>三相平衡 3F（0 = 单相，1 = 三相总和）</translation>
+    </message>
+    <message>
+      <location line="+45" />
+      <source>Double-clic : reglages. Molette de la souris : fonction (OFF, V, A, W, ohm).</source>
+      <translation>双击：设置。鼠标滚轮：功能（OFF、V、A、W、欧）。</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>HOLD : fige l'affichage.</source>
+      <translation>HOLD：冻结显示。</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>1F / 3F : puissance monophasee, ou puissance totale d'un triphase equilibre (cordon rouge sur L1, noir sur L2, pince sur L3).</source>
+      <translation>1F / 3F：单相功率，或三相平衡系统的总功率（红表笔接 L1，黑表笔接 L2，钳口夹 L3）。</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Hz : affiche la frequence.</source>
+      <translation>Hz：显示频率。</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Afficheur : cliquer pour passer de W a VA, var puis PF (fonction W).</source>
+      <translation>显示屏：单击可在 W、VA、var、PF 之间切换（W 功能）。</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Commutateur : cliquer (ou molette) pour changer de fonction.</source>
+      <translation>旋钮：单击（或滚轮）切换功能。</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Gachette : retourner la pince (la fleche va de la source vers la charge par defaut).</source>
+      <translation>扳机：翻转钳表（默认箭头从电源指向负载）。</translation>
+    </message>
+    <message>
+      <location line="+28" />
+      <source>non disponible</source>
+      <translation>不可用</translation>
+    </message>
+    <message>
+      <location line="+2" />
+      <source>circuit sous tension !</source>
+      <translation>电路带电！</translation>
+    </message>
+    <message>
+      <location line="+0" />
+      <source>OHMMETRE SOUS TENSION</source>
+      <translation>欧姆表带电测量</translation>
+    </message>
+    <message>
+      <location line="+3" />
+      <source>circuit ouvert</source>
+      <translation>开路</translation>
+    </message>
+    <message>
+      <location line="+5" />
+      <location line="+141" />
+      <source>Cliquez sur l'anneau, puis sur un fil</source>
+      <translation>单击钳口，再单击导线</translation>
+    </message>
+    <message>
+      <location line="-140" />
+      <source>FIL AMBIGU</source>
+      <translation>导线不明确</translation>
+    </message>
+    <message>
+      <location line="+0" />
+      <source>ce fil double une liaison interne de l'appareil</source>
+      <translation>该导线与设备内部连接重复</translation>
+    </message>
+    <message>
+      <location line="+11" />
+      <source>
+P &lt; 0 : rouge L1, noir L2, pince L3 ?</source>
+      <translation>
+P &lt; 0：红 L1，黑 L2，钳 L3？</translation>
+    </message>
+    <message>
+      <location line="+0" />
+      <source>
+P &lt; 0 : inverser cordons ou pince</source>
+      <translation>
+P &lt; 0：请调换表笔或钳表方向</translation>
+    </message>
+    <message>
+      <location line="+9" />
+      <source>TENSION &gt; %1 V</source>
+      <translation>电压 &gt; %1 V</translation>
+    </message>
+    <message>
+      <location line="+97" />
+      <source>Pince de courant (sortie oscillo)</source>
+      <translation>电流钳（示波器输出）</translation>
+    </message>
+    <message>
+      <location line="+2" />
+      <source>Sensibilite</source>
+      <translation>灵敏度</translation>
+    </message>
+    <message>
+      <location line="+21" />
+      <source>Pince posee sur un fil</source>
+      <translation>钳表已夹在导线上</translation>
+    </message>
+    <message>
+      <location line="+48" />
+      <location line="+1530" />
+      <source>Transformateur monophase</source>
+      <translation>单相变压器</translation>
+    </message>
+    <message>
+      <location line="-1524" />
+      <location line="+197" />
+      <source>Puissance apparente</source>
+      <translation>视在功率</translation>
+    </message>
+    <message>
+      <location line="-196" />
+      <source>Tension primaire</source>
+      <translation>一次电压</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Tension secondaire</source>
+      <translation>二次电压</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <location line="+197" />
+      <source>Tension de court-circuit</source>
+      <translation>短路电压</translation>
+    </message>
+    <message>
+      <location line="-196" />
+      <location line="+197" />
+      <source>Pertes Joule nominales</source>
+      <translation>额定铜损</translation>
+    </message>
+    <message>
+      <location line="-196" />
+      <location line="+197" />
+      <source>Courant a vide</source>
+      <translation>空载电流</translation>
+    </message>
+    <message>
+      <location line="-183" />
+      <location line="+229" />
+      <source>SURCHARGE  I1 = %1 A  I2 = %2 A</source>
+      <translation>过载  I1 = %1 A  I2 = %2 A</translation>
+    </message>
+    <message>
+      <location line="-207" />
+      <source>I1 = %1 A (nom. %2)    I2 = %3 A (nom. %4)</source>
+      <translation>I1 = %1 A（额定 %2）    I2 = %3 A（额定 %4）</translation>
+    </message>
+    <message>
+      <location line="+4" />
+      <source>&lt;h3&gt;TRANSFORMATEUR MONOPHASE&lt;/h3&gt;&lt;table border='1' cellspacing='0' cellpadding='4'&gt;&lt;tr&gt;&lt;td&gt;Puissance&lt;/td&gt;&lt;td&gt;&lt;b&gt;%1 kVA&lt;/b&gt;&lt;/td&gt;&lt;td&gt;Frequence&lt;/td&gt;&lt;td&gt;&lt;b&gt;50 Hz&lt;/b&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Primaire&lt;/td&gt;&lt;td&gt;&lt;b&gt;%2 V&lt;/b&gt;&lt;/td&gt;&lt;td colspan='2'&gt;Courant nominal&lt;/td&gt;&lt;td colspan='2'&gt;&lt;b&gt;%3 A&lt;/b&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Secondaire&lt;/td&gt;&lt;td&gt;&lt;b&gt;%4 V&lt;/b&gt;&lt;/td&gt;&lt;td colspan='2'&gt;Courant nominal&lt;/td&gt;&lt;td colspan='2'&gt;&lt;b&gt;%5 A&lt;/b&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Tension de court-circuit&lt;/td&gt;&lt;td&gt;&lt;b&gt;%6 %&lt;/b&gt;&lt;/td&gt;&lt;td colspan='2'&gt;Courant a vide&lt;/td&gt;&lt;td colspan='2'&gt;&lt;b&gt;%7 %&lt;/b&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;Primaire U1 - U2, secondaire u1 - u2.&lt;/p&gt;</source>
+      <translation>&lt;h3&gt;单相变压器&lt;/h3&gt;&lt;table border='1' cellspacing='0' cellpadding='4'&gt;&lt;tr&gt;&lt;td&gt;功率&lt;/td&gt;&lt;td&gt;&lt;b&gt;%1 kVA&lt;/b&gt;&lt;/td&gt;&lt;td&gt;频率&lt;/td&gt;&lt;td&gt;&lt;b&gt;50 Hz&lt;/b&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;一次侧&lt;/td&gt;&lt;td&gt;&lt;b&gt;%2 V&lt;/b&gt;&lt;/td&gt;&lt;td colspan='2'&gt;额定电流&lt;/td&gt;&lt;td colspan='2'&gt;&lt;b&gt;%3 A&lt;/b&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;二次侧&lt;/td&gt;&lt;td&gt;&lt;b&gt;%4 V&lt;/b&gt;&lt;/td&gt;&lt;td colspan='2'&gt;额定电流&lt;/td&gt;&lt;td colspan='2'&gt;&lt;b&gt;%5 A&lt;/b&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;短路电压&lt;/td&gt;&lt;td&gt;&lt;b&gt;%6 %&lt;/b&gt;&lt;/td&gt;&lt;td colspan='2'&gt;空载电流&lt;/td&gt;&lt;td colspan='2'&gt;&lt;b&gt;%7 %&lt;/b&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;一次侧 U1 - U2，二次侧 u1 - u2。&lt;/p&gt;</translation>
+    </message>
+    <message>
+      <location line="+139" />
+      <location line="+1340" />
+      <source>Transformateur triphase</source>
+      <translation>三相变压器</translation>
+    </message>
+    <message>
+      <location line="-1326" />
+      <source>Tension primaire (enroulement complet A0-A3)</source>
+      <translation>一次电压（完整绕组 A0-A3）</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Tension par enroulement secondaire (a1-a2)</source>
+      <translation>每个二次绕组电压（a1-a2）</translation>
+    </message>
+    <message>
+      <location line="+79" />
+      <source>Secondaire</source>
+      <translation>二次侧</translation>
+    </message>
+    <message>
+      <location line="+20" />
+      <source>Primaire</source>
+      <translation>一次侧</translation>
+    </message>
+    <message>
+      <location line="+34" />
+      <source>I1 = %1 A      I2 = %2 A      indice horaire : %3</source>
+      <translation>I1 = %1 A      I2 = %2 A      时钟序数：%3</translation>
+    </message>
+    <message>
+      <location line="+2" />
+      <source>- (primaire non alimente)</source>
+      <translation>-（一次侧未供电）</translation>
+    </message>
+    <message>
+      <location line="+4" />
+      <source>&lt;h3&gt;TRANSFORMATEUR TRIPHASE (SFME)&lt;/h3&gt;&lt;table border='1' cellspacing='0' cellpadding='4'&gt;&lt;tr&gt;&lt;td&gt;Puissance&lt;/td&gt;&lt;td&gt;&lt;b&gt;%1 kVA&lt;/b&gt;&lt;/td&gt;&lt;td&gt;Phases&lt;/td&gt;&lt;td&gt;&lt;b&gt;TRI&lt;/b&gt;&lt;/td&gt;&lt;td&gt;Frequence&lt;/td&gt;&lt;td&gt;&lt;b&gt;50 Hz&lt;/b&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Primaire A0-A3 (enroulement complet)&lt;/td&gt;&lt;td&gt;&lt;b&gt;%2 V&lt;/b&gt;&lt;/td&gt;&lt;td colspan='2'&gt;Courant nominal&lt;/td&gt;&lt;td colspan='2'&gt;&lt;b&gt;%3 A&lt;/b&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Secondaire : 2 bobines de&lt;/td&gt;&lt;td&gt;&lt;b&gt;%4 V&lt;/b&gt;&lt;/td&gt;&lt;td colspan='2'&gt;soit a1-a2 + a3-a4&lt;/td&gt;&lt;td colspan='2'&gt;&lt;b&gt;%5 V&lt;/b&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Tension de court-circuit&lt;/td&gt;&lt;td&gt;&lt;b&gt;%6 %&lt;/b&gt;&lt;/td&gt;&lt;td colspan='2'&gt;Courant a vide&lt;/td&gt;&lt;td colspan='2'&gt;&lt;b&gt;%7 %&lt;/b&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;Chaque colonne reproduit le panneau du laboratoire :&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;b&gt;Primaire&lt;/b&gt; : un seul enroulement a prises, bornes &lt;b&gt;A0 A1 A2 A3&lt;/b&gt; (3 troncons en serie, les prises intermediaires permettent de changer la tension).&lt;/li&gt;&lt;li&gt;&lt;b&gt;Secondaire&lt;/b&gt; : &lt;b&gt;deux enroulements independants&lt;/b&gt;, bornes &lt;b&gt;a1-a2&lt;/b&gt; et &lt;b&gt;a3-a4&lt;/b&gt; (a2 et a3 ne sont pas relies). Ce sont eux qui permettent le &lt;b&gt;zigzag&lt;/b&gt; : une demi-bobine sur une colonne, l'autre sur la colonne voisine.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Realisez etoile, triangle ou zigzag avec des fils entre les prises : l'indice horaire n'est pas choisi, il se mesure (menu &lt;b&gt;Outils &amp;gt; Indice horaire&lt;/b&gt;).&lt;/p&gt;</source>
+      <translation>&lt;h3&gt;三相变压器 (SFME)&lt;/h3&gt;&lt;table border='1' cellspacing='0' cellpadding='4'&gt;&lt;tr&gt;&lt;td&gt;功率&lt;/td&gt;&lt;td&gt;&lt;b&gt;%1 kVA&lt;/b&gt;&lt;/td&gt;&lt;td&gt;相数&lt;/td&gt;&lt;td&gt;&lt;b&gt;三相&lt;/b&gt;&lt;/td&gt;&lt;td&gt;频率&lt;/td&gt;&lt;td&gt;&lt;b&gt;50 Hz&lt;/b&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;一次侧 A0-A3（完整绕组）&lt;/td&gt;&lt;td&gt;&lt;b&gt;%2 V&lt;/b&gt;&lt;/td&gt;&lt;td colspan='2'&gt;额定电流&lt;/td&gt;&lt;td colspan='2'&gt;&lt;b&gt;%3 A&lt;/b&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;二次侧：2 个线圈，每个&lt;/td&gt;&lt;td&gt;&lt;b&gt;%4 V&lt;/b&gt;&lt;/td&gt;&lt;td colspan='2'&gt;即 a1-a2 + a3-a4&lt;/td&gt;&lt;td colspan='2'&gt;&lt;b&gt;%5 V&lt;/b&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;短路电压&lt;/td&gt;&lt;td&gt;&lt;b&gt;%6 %&lt;/b&gt;&lt;/td&gt;&lt;td colspan='2'&gt;空载电流&lt;/td&gt;&lt;td colspan='2'&gt;&lt;b&gt;%7 %&lt;/b&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;每一柱都复现了实验室的面板：&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;b&gt;一次侧&lt;/b&gt;：一个带抽头的绕组，端子 &lt;b&gt;A0 A1 A2 A3&lt;/b&gt;（3 段串联，中间抽头可改变电压）。&lt;/li&gt;&lt;li&gt;&lt;b&gt;二次侧&lt;/b&gt;：&lt;b&gt;两个独立绕组&lt;/b&gt;，端子 &lt;b&gt;a1-a2&lt;/b&gt; 和 &lt;b&gt;a3-a4&lt;/b&gt;（a2 与 a3 不相连）。正是它们使 &lt;b&gt;曲折形&lt;/b&gt; 接法成为可能：半个线圈在一柱上，另一半在相邻柱上。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;用导线在抽头之间接成星形、三角形或曲折形：时钟序数不是选择的，而是测量得到的（菜单 &lt;b&gt;工具 &amp;gt; 时钟序数&lt;/b&gt;）。&lt;/p&gt;</translation>
+    </message>
+    <message>
+      <location line="+156" />
+      <source>alimentation : douilles MONOPHASE</source>
+      <translation>供电：单相插孔</translation>
+    </message>
+    <message>
+      <location line="+0" />
+      <source>alimentation : douilles TRIPHASE</source>
+      <translation>供电：三相插孔</translation>
+    </message>
+    <message>
+      <location line="+4" />
+      <source>COUPLAGE ACTUEL DU CHARIOT</source>
+      <translation>小车当前接法</translation>
+    </message>
+    <message>
+      <location line="+63" />
+      <source>Commutateur %1</source>
+      <translation>开关 %1</translation>
+    </message>
+    <message>
+      <location line="+15" />
+      <location line="+423" />
+      <source>ETOILE</source>
+      <translation>星形</translation>
+    </message>
+    <message>
+      <location line="-423" />
+      <location line="+423" />
+      <source>TRIANGLE</source>
+      <translation>三角形</translation>
+    </message>
+    <message>
+      <location line="-423" />
+      <location line="+370" />
+      <location line="+53" />
+      <source>MONO</source>
+      <translation>单相</translation>
+    </message>
+    <message>
+      <location line="-423" />
+      <source>non couple</source>
+      <translation>未接线</translation>
+    </message>
+    <message>
+      <location line="+94" />
+      <location line="+317" />
+      <source>TRIPHASE</source>
+      <translation>三相</translation>
+    </message>
+    <message>
+      <location line="-316" />
+      <location line="+315" />
+      <source>MONOPHASE</source>
+      <translation>单相</translation>
+    </message>
+    <message>
+      <location line="-303" />
+      <source>ETOILE  -  TRI 380 / 400 V</source>
+      <translation>星形  -  三相 380 / 400 V</translation>
+    </message>
+    <message>
+      <location line="+0" />
+      <source>TRIANGLE  -  TRI 220 / 230 V</source>
+      <translation>三角形  -  三相 220 / 230 V</translation>
+    </message>
+    <message>
+      <location line="+0" />
+      <source>MONO 220 / 230 V  (127 V, 110 V)</source>
+      <translation>单相 220 / 230 V  (127 V, 110 V)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>barrette W2 - U2 - V2</source>
+      <translation>连接片 W2 - U2 - V2</translation>
+    </message>
+    <message>
+      <location line="+0" />
+      <source>barrettes U1-W2, V1-U2, W1-V2</source>
+      <translation>连接片 U1-W2、V1-U2、W1-V2</translation>
+    </message>
+    <message>
+      <location line="+0" />
+      <source>W2 - U2 - V2 et U1 - V1 - W1</source>
+      <translation>W2 - U2 - V2 和 U1 - V1 - W1</translation>
+    </message>
+    <message>
+      <location line="+7" />
+      <source>&lt;p&gt;Les 3 elements sont branches entre U1-U2, V1-V2 et W1-W2 (220 / 230 V maximum par element). Les barrettes se posent avec des fils entre les 6 bornes grises, comme sur les dessins.&lt;/p&gt;&lt;p&gt;Commutateurs : &lt;b&gt;%1 %&lt;/b&gt; &amp;nbsp;|&amp;nbsp; %2 &amp;nbsp;|&amp;nbsp; couplage actuel : &lt;b&gt;%3&lt;/b&gt;&lt;/p&gt;</source>
+      <translation>&lt;p&gt;3 个元件分别接在 U1-U2、V1-V2 和 W1-W2 之间（每个元件最高 220 / 230 V）。按图示用导线在 6 个灰色端子之间做连接片。&lt;/p&gt;&lt;p&gt;开关：&lt;b&gt;%1 %&lt;/b&gt; &amp;nbsp;|&amp;nbsp; %2 &amp;nbsp;|&amp;nbsp; 当前接法：&lt;b&gt;%3&lt;/b&gt;&lt;/p&gt;</translation>
+    </message>
+    <message>
+      <location line="+32" />
+      <source>Commutateur : clic = cran suivant, clic droit = cran precedent, molette = tourner.</source>
+      <translation>开关：单击 = 下一档，右键 = 上一档，滚轮 = 旋转。</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Double-clic : plaque signaletique et dessins des couplages.</source>
+      <translation>双击：铭牌和接法图。</translation>
+    </message>
+    <message>
+      <location line="+10" />
+      <source>Charge resistive 4 kW</source>
+      <translation>电阻负载 4 kW</translation>
+    </message>
+    <message>
+      <location line="+22" />
+      <location line="+38" />
+      <source>SURTENSION %1 V par element : revoir le couplage</source>
+      <translation>过压：每个元件 %1 V，请检查接法</translation>
+    </message>
+    <message>
+      <location line="-32" />
+      <source>&lt;h3&gt;Charge resistive - 4 kW&lt;/h3&gt;</source>
+      <translation>&lt;h3&gt;电阻负载 - 4 kW&lt;/h3&gt;</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>puissance absorbee : &lt;b&gt;%1 W&lt;/b&gt; (element : %2 ohm)</source>
+      <translation>吸收功率：&lt;b&gt;%1 W&lt;/b&gt;（元件：%2 欧）</translation>
+    </message>
+    <message>
+      <location line="+7" />
+      <source>Charge capacitive 4 kVAR</source>
+      <translation>电容负载 4 kVAR</translation>
+    </message>
+    <message>
+      <location line="+30" />
+      <source>&lt;h3&gt;Charge capacitive - 4 kVAR&lt;/h3&gt;</source>
+      <translation>&lt;h3&gt;电容负载 - 4 kVAR&lt;/h3&gt;</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>puissance reactive fournie : &lt;b&gt;%1 var&lt;/b&gt; (element : %2 uF)</source>
+      <translation>提供的无功功率：&lt;b&gt;%1 var&lt;/b&gt;（元件：%2 uF）</translation>
+    </message>
+    <message>
+      <location line="+13" />
+      <source>Charge inductive reglable</source>
+      <translation>可调电感负载</translation>
+    </message>
+    <message>
+      <location line="+17" />
+      <source>Position du volant (0 = L min, 100 = L max)</source>
+      <translation>手轮位置（0 = L 最小，100 = L 最大）</translation>
+    </message>
+    <message>
+      <location line="+36" />
+      <source>SURCHARGE %1 A par bobinage (6,5 A permanent)</source>
+      <translation>过载：每个绕组 %1 A（持续 6.5 A）</translation>
+    </message>
+    <message>
+      <location line="+29" />
+      <source>PAR BOBINAGE</source>
+      <translation>每个绕组</translation>
+    </message>
+    <message>
+      <location line="+10" />
+      <source>MONTAGE</source>
+      <translation>接法</translation>
+    </message>
+    <message>
+      <location line="+17" />
+      <location line="+57" />
+      <location line="+34" />
+      <source>SERIE</source>
+      <translation>串联</translation>
+    </message>
+    <message>
+      <location line="-91" />
+      <location line="+57" />
+      <location line="+34" />
+      <source>PARALLELE</source>
+      <translation>并联</translation>
+    </message>
+    <message>
+      <location line="-40" />
+      <source>L min
+0 %</source>
+      <translation>L 最小
+0 %</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>L max
+100 %</source>
+      <translation>L 最大
+100 %</translation>
+    </message>
+    <message>
+      <location line="+4" />
+      <source>volant %1 %  -  L = %2 H / bobinage  -  %3  -  %4</source>
+      <translation>手轮 %1 %  -  L = %2 H / 绕组  -  %3  -  %4</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>colonnes non pontees</source>
+      <translation>各柱未跨接</translation>
+    </message>
+    <message>
+      <location line="+20" />
+      <source>barrette S6 - S2 - S4</source>
+      <translation>连接片 S6 - S2 - S4</translation>
+    </message>
+    <message>
+      <location line="+0" />
+      <source>barrettes S6-E1, S2-E3, S4-E5</source>
+      <translation>连接片 S6-E1、S2-E3、S4-E5</translation>
+    </message>
+    <message>
+      <location line="+0" />
+      <source>S6 - S2 - S4 et E1 - E3 - E5</source>
+      <translation>S6 - S2 - S4 和 E1 - E3 - E5</translation>
+    </message>
+    <message>
+      <location line="+7" />
+      <source>&lt;h3&gt;Charge inductive reglable (noyau plongeur)&lt;/h3&gt;&lt;p&gt;Chaque colonne porte 2 bobinages : E1-S1 et E2-S2, E3-S3 et E4-S4, E5-S5 et E6-S6 (douilles noires). On les met d'abord en SERIE ou en PARALLELE, puis on couple les 3 colonnes sur les douilles vertes (reliees en interne aux douilles noires de meme nom).&lt;/p&gt;&lt;p&gt;Volant : &lt;b&gt;%1 %&lt;/b&gt; &amp;nbsp;|&amp;nbsp; L = &lt;b&gt;%2 H&lt;/b&gt; par bobinage, soit %3 H en serie et %2 H en parallele &amp;nbsp;|&amp;nbsp; colonnes : &lt;b&gt;%4&lt;/b&gt; &amp;nbsp;|&amp;nbsp; couplage : &lt;b&gt;%5&lt;/b&gt; &amp;nbsp;|&amp;nbsp; courant max : %6 A par bobinage&lt;/p&gt;</source>
+      <translation>&lt;h3&gt;可调电感负载（插入式铁芯）&lt;/h3&gt;&lt;p&gt;每一柱有 2 个绕组：E1-S1 和 E2-S2、E3-S3 和 E4-S4、E5-S5 和 E6-S6（黑色插孔）。先将它们串联或并联，再在绿色插孔上连接 3 柱（绿色插孔在内部与同名黑色插孔相连）。&lt;/p&gt;&lt;p&gt;手轮：&lt;b&gt;%1 %&lt;/b&gt; &amp;nbsp;|&amp;nbsp; 每个绕组 L = &lt;b&gt;%2 H&lt;/b&gt;，即串联 %3 H、并联 %2 H &amp;nbsp;|&amp;nbsp; 柱：&lt;b&gt;%4&lt;/b&gt; &amp;nbsp;|&amp;nbsp; 接法：&lt;b&gt;%5&lt;/b&gt; &amp;nbsp;|&amp;nbsp; 最大电流：每个绕组 %6 A&lt;/p&gt;</translation>
+    </message>
+    <message>
+      <location line="+7" />
+      <source>non pontees</source>
+      <translation>未跨接</translation>
+    </message>
+    <message>
+      <location line="+38" />
+      <source>Volant : molette de la souris ou glisser pour regler l'inductance.</source>
+      <translation>手轮：用鼠标滚轮或拖动调节电感。</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Double-clic : plaques signaletiques et dessins des couplages.</source>
+      <translation>双击：铭牌和接法图。</translation>
+    </message>
+    <message>
+      <location line="+14" />
+      <location line="+458" />
+      <source>Inverseur tripolaire</source>
+      <translation>三极换向开关</translation>
+    </message>
+    <message>
+      <location line="-450" />
+      <source>Position (0 = ouvert, 1 = direct, 2 = inverse A/B)</source>
+      <translation>位置（0 = 断开，1 = 正向，2 = A/B 反向）</translation>
+    </message>
+    <message>
+      <location line="+15" />
+      <source>INVERSEUR TRIPOLAIRE</source>
+      <translation>三极换向开关</translation>
+    </message>
+    <message>
+      <location line="+14" />
+      <source>INTERDIT</source>
+      <translation>禁止</translation>
+    </message>
+    <message>
+      <location line="+20" />
+      <source>Came : clic = position suivante, clic droit = position precedente.</source>
+      <translation>凸轮：单击 = 下一位置，右键 = 上一位置。</translation>
+    </message>
+    <message>
+      <location line="+10" />
+      <location line="+391" />
+      <source>Support de batterie Li-ion</source>
+      <translation>锂离子电池座</translation>
+    </message>
+    <message>
+      <location line="-385" />
+      <source>Tension a vide</source>
+      <translation>开路电压</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Resistance interne</source>
+      <translation>内阻</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Capacite</source>
+      <translation>容量</translation>
+    </message>
+    <message>
+      <location line="+20" />
+      <source>%1 V a vide  -  Ri = %2 ohm</source>
+      <translation>开路 %1 V  -  Ri = %2 欧</translation>
+    </message>
+    <message>
+      <location line="+20" />
+      <location line="+343" />
+      <source>Panneau photovoltaique</source>
+      <translation>光伏板</translation>
+    </message>
+    <message>
+      <location line="-335" />
+      <source>Tension a vide Voc</source>
+      <translation>开路电压 Voc</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Courant de court-circuit Isc</source>
+      <translation>短路电流 Isc</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Facteur d'idealite</source>
+      <translation>理想因子</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Resistance serie</source>
+      <translation>串联电阻</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Eclairement</source>
+      <translation>辐照度</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Cellules en serie</source>
+      <translation>串联电池片数</translation>
+    </message>
+    <message>
+      <location line="+68" />
+      <source>Tension negative : le panneau est traverse a contre-sens.</source>
+      <translation>负电压：电流反向流过光伏板。</translation>
+    </message>
+    <message>
+      <location line="+18" />
+      <source>&lt;h3&gt;Panneau photovoltaique&lt;/h3&gt;&lt;p&gt;Modele a une diode (reel, non linearise a la main) : Iph - I0.(exp(Vd/nVt)-1) - Vd/Rsh, resolu par iterations de Newton a chaque calcul. Voc = %1 V, Isc = %2 A, facteur d'idealite = %3, Rs = %4 ohm.&lt;/p&gt;&lt;p&gt;Point de fonctionnement actuel : U = %5 V, I = %6 A, P = %7 W.&lt;/p&gt;</source>
+      <translation>&lt;h3&gt;光伏板&lt;/h3&gt;&lt;p&gt;单二极管模型（真实模型，未手工线性化）：Iph - I0.(exp(Vd/nVt)-1) - Vd/Rsh，每次计算用牛顿迭代求解。Voc = %1 V，Isc = %2 A，理想因子 = %3，Rs = %4 欧。&lt;/p&gt;&lt;p&gt;当前工作点：U = %5 V，I = %6 A，P = %7 W。&lt;/p&gt;</translation>
+    </message>
+    <message>
+      <location line="+25" />
+      <location line="+219" />
+      <source>Module MPPT</source>
+      <translation>MPPT 模块</translation>
+    </message>
+    <message>
+      <location line="-214" />
+      <source>Rendement</source>
+      <translation>效率</translation>
+    </message>
+    <message>
+      <location line="+65" />
+      <source>entree panneau (IN)  /  sortie batterie (OUT)</source>
+      <translation>光伏板输入 (IN)  /  电池输出 (OUT)</translation>
+    </message>
+    <message>
+      <location line="+7" />
+      <source>&lt;h3&gt;Module MPPT&lt;/h3&gt;&lt;p&gt;Recherche le point de puissance maximale du panneau branche en entree par perturbation et observation (P&amp;O), comme un vrai regulateur MPPT, puis retransfere cette puissance en sortie (rendement reglable) a la tension imposee par la batterie.&lt;/p&gt;&lt;p&gt;Point de fonctionnement actuel : Vin = %1 V, Iin = %2 A, Pin = %3 W, Pout = %4 W.&lt;/p&gt;</source>
+      <translation>&lt;h3&gt;MPPT 模块&lt;/h3&gt;&lt;p&gt;像真正的 MPPT 控制器一样，用扰动观察法 (P&amp;O) 搜索输入端光伏板的最大功率点，然后将该功率以电池决定的电压传送到输出端（效率可调）。&lt;/p&gt;&lt;p&gt;当前工作点：Vin = %1 V，Iin = %2 A，Pin = %3 W，Pout = %4 W。&lt;/p&gt;</translation>
+    </message>
+    <message>
+      <location line="+20" />
+      <location line="+123" />
+      <source>Repartiteur 3 x 12 douilles</source>
+      <translation>分配器 3 x 12 插孔</translation>
+    </message>
+    <message>
+      <location line="-94" />
+      <location line="+94" />
+      <source>Boite de connexion 2 x 4 bornes</source>
+      <translation>接线盒 2 x 4 端子</translation>
+    </message>
+    <message>
+      <location line="-73" />
+      <source>L  (reliees)          N  (reliees)</source>
+      <translation>L （相连）          N （相连）</translation>
+    </message>
+    <message>
+      <location line="+12" />
+      <location line="+61" />
+      <source>Resistance du casier</source>
+      <translation>抽屉电阻</translation>
+    </message>
+    <message>
+      <location line="-58" />
+      <source>Valeur (rang dans le casier : 10, 22, 47, 100, 220, 270, 470, 680, 1k...)</source>
+      <translation>阻值（抽屉中的档位：10、22、47、100、220、270、470、680、1k...）</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Puissance admissible</source>
+      <translation>允许功率</translation>
+    </message>
+    <message>
+      <location line="+8" />
+      <source>SURCHAUFFE : %1 W &gt; %2 W</source>
+      <translation>过热：%1 W &gt; %2 W</translation>
+    </message>
+    <message>
+      <location line="+27" />
+      <source>ohm  -  </source>
+      <translation>欧  -  </translation>
+    </message>
+    <message>
+      <location line="+13" />
+      <source>Rheostat 1400 ohm / 1 A</source>
+      <translation>变阻器 1400 欧 / 1 A</translation>
+    </message>
+    <message>
+      <location line="+0" />
+      <source>Rheostat 2000 ohm / 0,2 A</source>
+      <translation>变阻器 2000 欧 / 0.2 A</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Charge inductive</source>
+      <translation>电感负载</translation>
+    </message>
+    <message>
+      <location line="+0" />
+      <source>Condensateurs 3 x 5 uF</source>
+      <translation>电容器 3 x 5 uF</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Pince multifonction (serie)</source>
+      <translation>多功能钳表（串联）</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Bornier de distribution</source>
+      <translation>配电端子排</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Pince wattmetre 600 A (F205)</source>
+      <translation>功率钳表 600 A (F205)</translation>
+    </message>
+    <message>
+      <location line="+0" />
+      <source>Pince wattmetre 1000 A (F407)</source>
+      <translation>功率钳表 1000 A (F407)</translation>
+    </message>
+    <message>
+      <location line="+0" />
+      <source>Pince wattmetre 1000 A (F27)</source>
+      <translation>功率钳表 1000 A (F27)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Pince de courant (sortie oscilloscope)</source>
+      <translation>电流钳（示波器输出）</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Charge resistive triphasee</source>
+      <translation>三相电阻负载</translation>
+    </message>
+    <message>
+      <location line="+0" />
+      <source>Charge inductive triphasee</source>
+      <translation>三相电感负载</translation>
+    </message>
+    <message>
+      <location line="+0" />
+      <source>Charge capacitive triphasee</source>
+      <translation>三相电容负载</translation>
+    </message>
+    <message>
+      <location line="+12" />
+      <source>Le pupitre est deja sur le banc.</source>
+      <translation>控制台已在实验台上。</translation>
+    </message>
+    <message>
+      <location line="+134" />
+      <source>CHARGES (resistive, inductive, capacitive, rheostats...)</source>
+      <translation>负载（电阻、电感、电容、变阻器...）</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>TRANSFORMATEURS (monophase, triphase)</source>
+      <translation>变压器（单相、三相）</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>APPAREILS DE MESURE (poses sur la tablette du pupitre)</source>
+      <translation>测量仪表（放在控制台台面上）</translation>
+    </message>
+    <message>
+      <location line="+269" />
+      <source>%1 : %2 V  %3 deg (par rapport au neutre)</source>
+      <translation>%1：%2 V  %3 度（相对中性线）</translation>
+    </message>
+    <message>
+      <location line="+2" />
+      <source>   |   continu : %1 V</source>
+      <translation>   |   直流：%1 V</translation>
+    </message>
+    <message>
+      <location line="+5" />
+      <source>Court-circuit ou circuit non resoluble : calcul impossible.</source>
+      <translation>短路或电路无法求解：无法计算。</translation>
+    </message>
+    <message>
+      <location line="+2" />
+      <source>Circuit OK - 50 Hz</source>
+      <translation>电路正常 - 50 Hz</translation>
+    </message>
+    <message>
+      <location line="+167" />
+      <source>Loupe x %1 (chutes de tension)</source>
+      <translation>放大 x %1（电压降）</translation>
+    </message>
+    <message>
+      <location line="+12" />
+      <source>%1 = 0 (point non alimente ou mal choisi)</source>
+      <translation>%1 = 0（该点未供电或选择不当）</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>%1 = 0 : la somme est nulle (systeme equilibre)</source>
+      <translation>%1 = 0：总和为零（平衡系统）</translation>
+    </message>
+    <message>
+      <location line="+15" />
+      <source>   phi(%1/%2) = %3 deg   Fp = %4</source>
+      <translation>   phi(%1/%2) = %3 度   功率因数 = %4</translation>
+    </message>
+    <message>
+      <location line="+5" />
+      <source>%1 = %2 %3  a  %4 deg%5</source>
+      <translation>%1 = %2 %3  相角  %4 度%5</translation>
+    </message>
+    <message>
+      <location line="+6" />
+      <source>echelle tensions : rayon = %1 V</source>
+      <translation>电压刻度：半径 = %1 V</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>echelle courants : rayon = %1 A</source>
+      <translation>电流刻度：半径 = %1 A</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>      origine des phases : %1</source>
+      <translation>      相位参考：%1</translation>
+    </message>
+    <message>
+      <location line="+8" />
+      <location line="+137" />
+      <location line="+54" />
+      <source>Diagramme de Fresnel</source>
+      <translation>相量图</translation>
+    </message>
+    <message>
+      <location line="-183" />
+      <source>&lt;b&gt;Points mesures&lt;/b&gt;&lt;br&gt;Tension = difference de potentiel entre les 2 douilles choisies (laisser &amp;laquo; neutre / masse &amp;raquo; pour une tension simple).&lt;br&gt;Courant = courant entrant dans la 1ere douille choisie, depuis son fil.&lt;br&gt;&lt;i&gt;Le pupitre a plusieurs sorties de meme nom (fixe, variable, continue...) : elles sont numerotees (1), (2)... Si un vecteur reste a zero, essayez l'autre numero.&lt;/i&gt;</source>
+      <translation>&lt;b&gt;测量点&lt;/b&gt;&lt;br&gt;电压 = 所选 2 个插孔之间的电位差（测相电压时保留 &amp;laquo; 中性线 / 地 &amp;raquo;）。&lt;br&gt;电流 = 从导线流入所选第 1 个插孔的电流。&lt;br&gt;&lt;i&gt;控制台有多个同名输出（固定、可调、直流...）：它们被编号为 (1)、(2)...。如果某个矢量一直为零，请尝试另一个编号。&lt;/i&gt;</translation>
+    </message>
+    <message>
+      <location line="+9" />
+      <source>&lt;b&gt;actif&lt;/b&gt;</source>
+      <translation>&lt;b&gt;启用&lt;/b&gt;</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>&lt;b&gt;nom&lt;/b&gt;</source>
+      <translation>&lt;b&gt;名称&lt;/b&gt;</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>&lt;b&gt;grandeur&lt;/b&gt;</source>
+      <translation>&lt;b&gt;物理量&lt;/b&gt;</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>&lt;b&gt;point +&lt;/b&gt;</source>
+      <translation>&lt;b&gt;点 +&lt;/b&gt;</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>&lt;b&gt;point -&lt;/b&gt;</source>
+      <translation>&lt;b&gt;点 -&lt;/b&gt;</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>&lt;b&gt;depart&lt;/b&gt;</source>
+      <translation>&lt;b&gt;起点&lt;/b&gt;</translation>
+    </message>
+    <message>
+      <location line="+6" />
+      <source>Tension</source>
+      <translation>电压</translation>
+    </message>
+    <message>
+      <location line="+0" />
+      <source>Courant</source>
+      <translation>电流</translation>
+    </message>
+    <message>
+      <location line="+0" />
+      <source>Somme des courants</source>
+      <translation>电流之和</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Rs.I2 (Kapp)</source>
+      <translation>Rs.I2（卡普）</translation>
+    </message>
+    <message>
+      <location line="+0" />
+      <source>jXs.I2 (Kapp)</source>
+      <translation>jXs.I2（卡普）</translation>
+    </message>
+    <message>
+      <location line="+0" />
+      <source>E20 = V2 + Rs.I2 + jXs.I2</source>
+      <translation>E20 = V2 + Rs.I2 + jXs.I2</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Somme des courants : somme vectorielle des courants actifs (ex. IN = I1 + I2 + I3), construite bout a bout comme dans le cours.</source>
+      <translation>电流之和：有效电流的矢量和（例如 IN = I1 + I2 + I3），按课程中的方法首尾相接作图。</translation>
+    </message>
+    <message>
+      <location line="+6" />
+      <source>bout de la ligne %1</source>
+      <translation>第 %1 行末端</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Construction bout a bout : le vecteur part de l'extremite d'un autre (ex. U = UR + UL, ou V20 = V2 + R.I2 + jX.I2).</source>
+      <translation>首尾相接作图：矢量从另一矢量的末端出发（例如 U = UR + UL，或 V20 = V2 + R.I2 + jX.I2）。</translation>
+    </message>
+    <message>
+      <location line="+18" />
+      <source>Systeme triphase : V1 V2 V3, I1 I2 I3, IN</source>
+      <translation>三相系统：V1 V2 V3，I1 I2 I3，IN</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Monophase : V, I</source>
+      <translation>单相：V，I</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Remplit automatiquement les lignes a partir des sorties PH1 PH2 PH3 / N cablees du pupitre et des courants dans les fils qui en partent (comme le diagramme du TP charges triphasees).</source>
+      <translation>根据控制台已接线的 PH1 PH2 PH3 / N 输出及其引出导线中的电流自动填写各行（如三相负载实验的相量图）。</translation>
+    </message>
+    <message>
+      <location line="+2" />
+      <source>Transformateur (Kapp)</source>
+      <translation>变压器（卡普图）</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Diagramme de Kapp du transformateur monophase en charge, V2 en reference : V2, I2, Rs.I2 et jXs.I2 bout a bout, E20 (modele ramene au secondaire).</source>
+      <translation>单相变压器带载时的卡普图，以 V2 为参考：V2、I2、Rs.I2 和 jXs.I2 首尾相接，E20（折算到二次侧的模型）。</translation>
+    </message>
+    <message>
+      <location line="+8" />
+      <source>&lt;b&gt;Origine des phases&lt;/b&gt;</source>
+      <translation>&lt;b&gt;相位参考&lt;/b&gt;</translation>
+    </message>
+    <message>
+      <location line="+2" />
+      <location line="+60" />
+      <location line="+53" />
+      <location line="+117" />
+      <source>(aucune : phases absolues)</source>
+      <translation>（无：绝对相位）</translation>
+    </message>
+    <message>
+      <location line="-176" />
+      <source>jXs.I2</source>
+      <translation>jXs.I2</translation>
+    </message>
+    <message>
+      <location line="+13" />
+      <source>Posez un transformateur monophase sur le banc.</source>
+      <translation>请在实验台上放置一台单相变压器。</translation>
+    </message>
+    <message>
+      <location line="+55" />
+      <source>Aucune sortie %1 du pupitre n'est cablee.</source>
+      <translation>控制台的 %1 输出均未接线。</translation>
+    </message>
+    <message>
+      <location line="+0" />
+      <source>triphasee (PH1, PH2, PH3)</source>
+      <translation>三相（PH1、PH2、PH3）</translation>
+    </message>
+    <message>
+      <location line="+10" />
+      <source>(neutre / masse)</source>
+      <translation>（中性线 / 地）</translation>
+    </message>
+    <message>
+      <location line="+13" />
+      <source>Pupitre</source>
+      <translation>控制台</translation>
+    </message>
+    <message>
+      <location line="+208" />
+      <source>Pmax = %1 W  (U = %2 V, I = %3 A)</source>
+      <translation>Pmax = %1 W（U = %2 V，I = %3 A）</translation>
+    </message>
+    <message>
+      <location line="+31" />
+      <source>Caracteristiques I = f(U) et P = f(U) du panneau photovoltaique</source>
+      <translation>光伏板的 I = f(U) 和 P = f(U) 特性曲线</translation>
+    </message>
+    <message>
+      <location line="+8" />
+      <source>&lt;b&gt;Panneau&lt;/b&gt;</source>
+      <translation>&lt;b&gt;光伏板&lt;/b&gt;</translation>
+    </message>
+    <message>
+      <location line="+3" />
+      <source>Courbe tracee a partir des parametres actuels du panneau (Voc, Isc, facteur d'idealite, Rs). Le point vert est le point de fonctionnement reel du panneau tel qu'il est cable sur le banc en ce moment (avec ou sans module MPPT). Utilisez les boutons ci-dessous pour figer ce point et comparer les deux cablages sur le meme graphique.</source>
+      <translation>曲线根据光伏板当前参数（Voc、Isc、理想因子、Rs）绘制。绿点是光伏板按当前实验台接线（有或无 MPPT 模块）时的实际工作点。使用下方按钮可记录该点，并在同一图上比较两种接线。</translation>
+    </message>
+    <message>
+      <location line="+6" />
+      <source>Memoriser le point actuel (sans MPPT)</source>
+      <translation>记录当前点（无 MPPT）</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Memoriser le point actuel (avec MPPT)</source>
+      <translation>记录当前点（有 MPPT）</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Effacer les points memorises</source>
+      <translation>清除已记录的点</translation>
+    </message>
+    <message>
+      <location line="+4" />
+      <location line="+82" />
+      <source>sans MPPT</source>
+      <translation>无 MPPT</translation>
+    </message>
+    <message>
+      <location line="-81" />
+      <location line="+81" />
+      <source>avec MPPT</source>
+      <translation>有 MPPT</translation>
+    </message>
+    <message>
+      <location line="-53" />
+      <source>Panneau #%1</source>
+      <translation>光伏板 #%1</translation>
+    </message>
+    <message>
+      <location line="+2" />
+      <source>(aucun panneau sur le banc)</source>
+      <translation>（实验台上没有光伏板）</translation>
+    </message>
+    <message>
+      <location line="+51" />
+      <source>Point actuel (%1)</source>
+      <translation>当前点（%1）</translation>
+    </message>
+    <message>
+      <location line="+74" />
+      <source>%1 deg</source>
+      <translation>%1 度</translation>
+    </message>
+    <message>
+      <location line="+26" />
+      <source>U AB = minutes, U ab = heures</source>
+      <translation>U AB = 分针，U ab = 时针</translation>
+    </message>
+    <message>
+      <location line="+15" />
+      <source>Indice horaire</source>
+      <translation>时钟序数</translation>
+    </message>
+    <message>
+      <location line="+4" />
+      <source>non mesurable</source>
+      <translation>无法测量</translation>
+    </message>
+    <message>
+      <location line="+12" />
+      <source>Indice horaire du transformateur triphase</source>
+      <translation>三相变压器时钟序数</translation>
+    </message>
+    <message>
+      <location line="+8" />
+      <source>&lt;b&gt;Transformateur&lt;/b&gt;</source>
+      <translation>&lt;b&gt;变压器&lt;/b&gt;</translation>
+    </message>
+    <message>
+      <location line="+4" />
+      <source>Reference verticale : V A (methode du cours)</source>
+      <translation>竖直参考：V A（课程方法）</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Reference a 12 h : U AB (lecture directe)</source>
+      <translation>12 点参考：U AB（直接读取）</translation>
+    </message>
+    <message>
+      <location line="+5" />
+      <source>&lt;b&gt;Bornes de ligne&lt;/b&gt;</source>
+      <translation>&lt;b&gt;线路端子&lt;/b&gt;</translation>
+    </message>
+    <message>
+      <location line="+6" />
+      <source>%1 : auto</source>
+      <translation>%1：自动</translation>
+    </message>
+    <message>
+      <location line="+16" />
+      <source>Tensions composees (U)</source>
+      <translation>线电压 (U)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Tensions simples (V)</source>
+      <translation>相电压 (V)</translation>
+    </message>
+    <message>
+      <location line="+5" />
+      <source>Methode du cours : on place &lt;b&gt;V A, V B, V C&lt;/b&gt; (V A verticale), on repere sur le cablage quelle tension secondaire est en phase avec quelle tension primaire (meme colonne), puis on trace &lt;b&gt;U AB&lt;/b&gt; et &lt;b&gt;U ab&lt;/b&gt;. L'indice horaire est le retard de U ab sur U AB, en heures de 30 deg (U AB = grande aiguille sur 12 h, U ab = petite aiguille).&lt;br&gt;&lt;br&gt;&lt;b&gt;Bornes de ligne&lt;/b&gt; : en triangle chaque sommet porte deux prises (ex. a1 et c4). La borne a' est celle d'ou part le fil vers la charge ou l'appareil de mesure ; si rien n'est encore branche, choisissez-la ci-dessus comme sur votre schema de cablage (sinon : debut d'enroulement).&lt;br&gt;&lt;br&gt;Le diagramme est deduit du &lt;b&gt;cablage reel&lt;/b&gt; du banc : changez les fils entre les prises (etoile, triangle, zigzag, sens des enroulements) et l'indice suit, comme avec un dephasemetre sur le vrai transformateur.&lt;br&gt;&lt;br&gt;Primaire en bleu, secondaire en vert. Les deux systemes sont dessines a des echelles differentes pour rester lisibles : seules les &lt;i&gt;directions&lt;/i&gt; donnent l'indice.</source>
+      <translation>课程方法：画出 &lt;b&gt;V A、V B、V C&lt;/b&gt;（V A 竖直），根据接线找出哪个二次电压与哪个一次电压同相（同一柱），然后画出 &lt;b&gt;U AB&lt;/b&gt; 和 &lt;b&gt;U ab&lt;/b&gt;。时钟序数是 U ab 滞后于 U AB 的角度，以每 30 度为一小时计（U AB = 指向 12 点的分针，U ab = 时针）。&lt;br&gt;&lt;br&gt;&lt;b&gt;线路端子&lt;/b&gt;：三角形接法中每个顶点有两个抽头（例如 a1 和 c4）。端子 a' 是导线引向负载或测量仪表的那个端子；如果尚未接线，请按接线图在上方选择（否则取绕组起端）。&lt;br&gt;&lt;br&gt;相量图由实验台的&lt;b&gt;实际接线&lt;/b&gt;推导：改变抽头之间的导线（星形、三角形、曲折形、绕组方向），时钟序数随之改变，就像在真实变压器上使用相位表一样。&lt;br&gt;&lt;br&gt;一次侧为蓝色，二次侧为绿色。为便于阅读，两个系统按不同比例绘制：只有&lt;i&gt;方向&lt;/i&gt;决定时钟序数。</translation>
+    </message>
+    <message>
+      <location line="+58" />
+      <source>Transformateur triphase #%1</source>
+      <translation>三相变压器 #%1</translation>
+    </message>
+    <message>
+      <location line="+2" />
+      <source>(aucun transformateur triphase sur le banc)</source>
+      <translation>（实验台上没有三相变压器）</translation>
+    </message>
+    <message>
+      <location line="+10" />
+      <source>Posez un transformateur triphase sur le banc.</source>
+      <translation>请在实验台上放置一台三相变压器。</translation>
+    </message>
+    <message>
+      <location line="+4" />
+      <source>Cablage incomplet.</source>
+      <translation>接线不完整。</translation>
+    </message>
+    <message>
+      <location line="+4" />
+      <source>&lt;b&gt;Primaire non alimente.&lt;/b&gt;&lt;br&gt;Reliez le pupitre aux prises du primaire pour relever l'indice horaire.</source>
+      <translation>&lt;b&gt;一次侧未供电。&lt;/b&gt;&lt;br&gt;请将控制台接到一次侧抽头以测量时钟序数。</translation>
+    </message>
+    <message>
+      <location line="+43" />
+      <source>V A est en phase avec %1</source>
+      <translation>V A 与 %1 同相</translation>
+    </message>
+    <message>
+      <location line="+21" />
+      <source>&lt;table cellspacing='0' cellpadding='3'&gt;&lt;tr&gt;&lt;td&gt;Bornes primaire&lt;/td&gt;&lt;td&gt;&lt;b&gt;%1 / %2 / %3&lt;/b&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Bornes secondaire&lt;/td&gt;&lt;td&gt;&lt;b&gt;%4 / %5 / %6&lt;/b&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;U(AB) primaire&lt;/td&gt;&lt;td&gt;&lt;b&gt;%7 V&lt;/b&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;U(ab) secondaire&lt;/td&gt;&lt;td&gt;&lt;b&gt;%8 V&lt;/b&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Dephasage&lt;/td&gt;&lt;td&gt;&lt;b&gt;%9 deg&lt;/b&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Rapport m = U20/U1&lt;/td&gt;&lt;td&gt;&lt;b&gt;%10&lt;/b&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</source>
+      <translation>&lt;table cellspacing='0' cellpadding='3'&gt;&lt;tr&gt;&lt;td&gt;一次侧端子&lt;/td&gt;&lt;td&gt;&lt;b&gt;%1 / %2 / %3&lt;/b&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;二次侧端子&lt;/td&gt;&lt;td&gt;&lt;b&gt;%4 / %5 / %6&lt;/b&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;一次侧 U(AB)&lt;/td&gt;&lt;td&gt;&lt;b&gt;%7 V&lt;/b&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;二次侧 U(ab)&lt;/td&gt;&lt;td&gt;&lt;b&gt;%8 V&lt;/b&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;相位差&lt;/td&gt;&lt;td&gt;&lt;b&gt;%9 度&lt;/b&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;变比 m = U20/U1&lt;/td&gt;&lt;td&gt;&lt;b&gt;%10&lt;/b&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</translation>
+    </message>
+    <message>
+      <location line="+37" />
+      <source>Voltix - Banc virtuel d'electrotechnique</source>
+      <translation>Voltix - 电工虚拟实验台</translation>
+    </message>
+    <message>
+      <location line="+16" />
+      <source>Banc</source>
+      <translation>实验台</translation>
+    </message>
+    <message>
+      <location line="+2" />
+      <source>  Couleur du fil : </source>
+      <translation>  导线颜色：</translation>
+    </message>
+    <message>
+      <location line="+3" />
+      <source>Rouge</source>
+      <translation>红色</translation>
+    </message>
+    <message>
+      <location line="+0" />
+      <source>Noir</source>
+      <translation>黑色</translation>
+    </message>
+    <message>
+      <location line="+0" />
+      <source>Bleu</source>
+      <translation>蓝色</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Vert</source>
+      <translation>绿色</translation>
+    </message>
+    <message>
+      <location line="+0" />
+      <source>Jaune</source>
+      <translation>黄色</translation>
+    </message>
+    <message>
+      <location line="+0" />
+      <source>Marron</source>
+      <translation>棕色</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Gris</source>
+      <translation>灰色</translation>
+    </message>
+    <message>
+      <location line="+0" />
+      <source>Cavalier (shunt rigide)</source>
+      <translation>跳线（硬短接片）</translation>
+    </message>
+    <message>
+      <location line="+4" />
+      <source>&amp;Ajouter un module</source>
+      <translation>添加模块</translation>
+    </message>
+    <message>
+      <location line="+2" />
+      <source>&amp;Banc</source>
+      <translation>实验台</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Supprimer la selection (Suppr)</source>
+      <translation>删除所选内容 (Del)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Ouvrir un banc...</source>
+      <translation>打开实验台...</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Ouvrir un banc</source>
+      <translation>打开实验台</translation>
+    </message>
+    <message>
+      <location line="+0" />
+      <location line="+4" />
+      <source>Banc Voltix (*.banc)</source>
+      <translation>Voltix 实验台 (*.banc)</translation>
+    </message>
+    <message>
+      <location line="-3" />
+      <source>Impossible de lire ce banc.</source>
+      <translation>无法读取此实验台。</translation>
+    </message>
+    <message>
+      <location line="+2" />
+      <source>Enregistrer le banc...</source>
+      <translation>保存实验台...</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Enregistrer le banc</source>
+      <translation>保存实验台</translation>
+    </message>
+    <message>
+      <location line="+3" />
+      <source>Impossible d'ecrire le fichier.</source>
+      <translation>无法写入文件。</translation>
+    </message>
+    <message>
+      <location line="+3" />
+      <source>Ranger les modules sur la table</source>
+      <translation>整理桌上的模块</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Nouveau banc (tout effacer)</source>
+      <translation>新建实验台（全部清除）</translation>
+    </message>
+    <message>
+      <location line="+2" />
+      <source>Vue : pupitre</source>
+      <translation>视图：控制台</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Vue : console (gros plan)</source>
+      <translation>视图：控制台（特写）</translation>
+    </message>
+    <message>
+      <location line="+2" />
+      <source>Vue : banc entier</source>
+      <translation>视图：整个实验台</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Zoom +</source>
+      <translation>放大</translation>
+    </message>
+    <message>
+      <location line="+3" />
+      <source>Zoom -</source>
+      <translation>缩小</translation>
+    </message>
+    <message>
+      <location line="+4" />
+      <source>&amp;Outils</source>
+      <translation>工具</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Diagramme de Fresnel...</source>
+      <translation>相量图...</translation>
+    </message>
+    <message>
+      <location line="+5" />
+      <source>Courbe I-V du panneau photovoltaique...</source>
+      <translation>光伏板 I-V 曲线...</translation>
+    </message>
+    <message>
+      <location line="+5" />
+      <source>Indice horaire du transformateur...</source>
+      <translation>变压器时钟序数...</translation>
+    </message>
+    <message>
+      <location line="+6" />
+      <source>&amp;Aide</source>
+      <translation>帮助</translation>
+    </message>
+    <message>
+      <location line="+0" />
+      <source>Mode d'emploi</source>
+      <translation>使用说明</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Glisser d'une douille a une autre = fil. Clic droit sur un fil = le retirer. Double-clic sur un module = reglages. Molette = reglage principal. Pupitre : cliquer sur le sectionneur, les boutons et les commutateurs ; tourner les molettes a la molette de la souris ou en les faisant glisser. Pince wattmetre : cliquer sur HOLD, 1F/3F, Hz, l'afficheur (W, VA, var, PF) et la gachette (sens). Charges : cliquer sur les commutateurs, double-clic = plaques et dessins des couplages.</source>
+      <translation>从一个插孔拖到另一个插孔 = 导线。右键单击导线 = 删除。双击模块 = 设置。滚轮 = 主要调节。控制台：单击隔离开关、按钮和选择开关；用鼠标滚轮或拖动来旋转旋钮。功率钳表：单击 HOLD、1F/3F、Hz、显示屏（W、VA、var、PF）和扳机（方向）。负载：单击开关，双击 = 铭牌和接法图。</translation>
+    </message>
+  </context>
+  <context>
+    <name>Lib</name>
+    <message>
+      <location filename="lib_i18n.h" line="+8" />
+      <source>--- M Bobine</source>
+      <translation>--- M 线圈</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>--- M Contacteur</source>
+      <translation>--- M 接触器</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>--- M Relais</source>
+      <translation>--- M 继电器</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>--- M Sectionneur</source>
+      <translation>--- M 隔离开关</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>--- X Contact</source>
+      <translation>--- X 触点</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>--- X Contact contacteur</source>
+      <translation>--- X 接触器触点</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>--- X Contact temporisé</source>
+      <translation>--- X 延时触点</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>--- X Contact thermique</source>
+      <translation>--- X 热继电器触点</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>--- X Disjoncteur</source>
+      <translation>--- X 断路器</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Actionneur et verrouillage</source>
+      <translation>执行器与联锁</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Alimentation et terre</source>
+      <translation>电源与接地</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Alimentations</source>
+      <translation>电源</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Arrivées Réseau Triphasé</source>
+      <translation>三相电网进线</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Automate</source>
+      <translation>PLC</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Automates programmables</source>
+      <translation>可编程控制器</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>BP &amp; Commut &amp; Voyants</source>
+      <translation>按钮、选择开关与指示灯</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Blocs de commande</source>
+      <translation>控制模块</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Bobines</source>
+      <translation>线圈</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Bornes - Divers</source>
+      <translation>端子 - 其他</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Bornes - Point</source>
+      <translation>端子 - 圆点</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Bornes - Standard</source>
+      <translation>端子 - 标准</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Borniers</source>
+      <translation>端子排</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Capteurs</source>
+      <translation>传感器</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Circuits intégrés</source>
+      <translation>集成电路</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Commande et signalisation</source>
+      <translation>控制与信号</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Composants passifs</source>
+      <translation>无源元件</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Compteurs</source>
+      <translation>计数器</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Condensateurs</source>
+      <translation>电容器</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Connecteurs</source>
+      <translation>连接器</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Contacteurs</source>
+      <translation>接触器</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Contacteurs et relais</source>
+      <translation>接触器与继电器</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Contacts Auxiliaires</source>
+      <translation>辅助触点</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Contacts Capteurs</source>
+      <translation>传感器触点</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Contacts Fin de course et rupteurs</source>
+      <translation>行程开关与断续器触点</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Contacts Horloge</source>
+      <translation>时钟触点</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Contacts NO NF</source>
+      <translation>常开 / 常闭触点</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Contacts Relais Thermique</source>
+      <translation>热继电器触点</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Contacts Sélecteurs</source>
+      <translation>选择开关触点</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Contacts Temporisés</source>
+      <translation>延时触点</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Contrôle</source>
+      <translation>监控</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Disjoncteurs</source>
+      <translation>断路器</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Disjoncteurs C60</source>
+      <translation>C60 断路器</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Disjoncteurs C60H</source>
+      <translation>C60H 断路器</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Disjoncteurs C60LMA</source>
+      <translation>C60LMA 断路器</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Disjoncteurs C60N</source>
+      <translation>C60N 断路器</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Disjoncteurs C60a</source>
+      <translation>C60a 断路器</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Disjoncteurs Magnéto-Thermiques</source>
+      <translation>热磁断路器</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Disjoncteurs Moteurs</source>
+      <translation>电动机断路器</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Détecteurs de proximité</source>
+      <translation>接近开关</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Détecteurs optiques</source>
+      <translation>光电传感器</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Electrofreins</source>
+      <translation>电磁制动器</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Electrovannes</source>
+      <translation>电磁阀</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Entrées / sorties logiques</source>
+      <translation>逻辑输入 / 输出</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Fusibles</source>
+      <translation>熔断器</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Instruments de mesure</source>
+      <translation>测量仪表</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Integral 32</source>
+      <translation>Integral 32</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Inter Différentiel</source>
+      <translation>剩余电流开关</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Interrupteurs - Sectionneurs</source>
+      <translation>负荷隔离开关</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Masse - Terre</source>
+      <translation>机壳 - 接地</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Mesure</source>
+      <translation>测量</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Moteurs (norme IEC60617)</source>
+      <translation>电动机 (IEC 60617)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Moteurs Triphasés</source>
+      <translation>三相电动机</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Moteurs et charges</source>
+      <translation>电动机与负载</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Moteurs à Courant Continu</source>
+      <translation>直流电动机</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Photovoltaïque</source>
+      <translation>光伏</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Piles et batterie</source>
+      <translation>电池</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Poussoirs et commutateurs</source>
+      <translation>按钮与选择开关</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Prises de courant</source>
+      <translation>插座</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Protection</source>
+      <translation>保护</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Protections électriques</source>
+      <translation>电气保护</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Raccordement</source>
+      <translation>连接</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Relais magnétiques</source>
+      <translation>电磁继电器</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Relais thermiques</source>
+      <translation>热继电器</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Renvois de folio</source>
+      <translation>图页跳转</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Semi-conducteurs</source>
+      <translation>半导体</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Semiconducteurs</source>
+      <translation>半导体</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Sondes</source>
+      <translation>探头</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Sources commandées</source>
+      <translation>受控源</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Sources et repères</source>
+      <translation>电源与参考点</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Transformateurs</source>
+      <translation>变压器</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Unifilaire - Conducteurs</source>
+      <translation>单线图 - 导线</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Unifilaire - Haute Tension</source>
+      <translation>单线图 - 高压</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Alimentation 400 Vac / 24 Vdc</source>
+      <translation>电源 400 VAC / 24 VDC</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Alimentation AC/DC</source>
+      <translation>AC/DC 电源</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Alimentation AC/DC (N L / 0V 24V)</source>
+      <translation>AC/DC 电源 (N L / 0V 24V)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Alimentation AC/DC avec terre</source>
+      <translation>带接地的 AC/DC 电源</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Alimentation redressée 0-230-400 V</source>
+      <translation>整流电源 0-230-400 V</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Alternateur triphasé GS</source>
+      <translation>三相交流发电机 GS</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Ampli-op</source>
+      <translation>运算放大器</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Ampèremètre</source>
+      <translation>电流表</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Arrivée réseau 2P (L1 L2 PE)</source>
+      <translation>电网进线 2P (L1 L2 PE)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Arrivée réseau 2P - cadre plein</source>
+      <translation>电网进线 2P - 实心框</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Arrivée réseau 3P (L1 L2 L3 PE)</source>
+      <translation>电网进线 3P (L1 L2 L3 PE)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Arrivée réseau 3P + N (L1 L2 L3 N PE)</source>
+      <translation>电网进线 3P + N (L1 L2 L3 N PE)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Arrivée réseau 3P + N verticale</source>
+      <translation>电网进线 3P + N（竖向）</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Arrivée réseau 3P - cadre plein</source>
+      <translation>电网进线 3P - 实心框</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Arrêt d'urgence</source>
+      <translation>急停</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Arrêt d'urgence à clé</source>
+      <translation>钥匙复位急停</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Arrêt d'urgence à câble</source>
+      <translation>拉绳急停</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Automate 16 E/S (9 E / 7 S relais)</source>
+      <translation>PLC 16 点 (9 入 / 7 继电器出)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Automate 24 E/S (14 E / 10 S relais)</source>
+      <translation>PLC 24 点 (14 入 / 10 继电器出)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Automate 40 E/S (24 E / 16 S relais)</source>
+      <translation>PLC 40 点 (24 入 / 16 继电器出)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Automate programmable</source>
+      <translation>可编程控制器</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Autotransformateur à prises</source>
+      <translation>带抽头自耦变压器</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Avertisseur sonore</source>
+      <translation>声响报警器</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Barrette de coupure de terre</source>
+      <translation>接地断开连接片</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Batterie (boîtier)</source>
+      <translation>电池（外壳）</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Bloc d'association 3 conducteurs</source>
+      <translation>3 线组合块</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Bobine</source>
+      <translation>线圈</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Bobine (grand modèle)</source>
+      <translation>线圈（大号）</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Bobine de contacteur</source>
+      <translation>接触器线圈</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Bobine de contacteur KM</source>
+      <translation>接触器线圈 KM</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Bobine de contacteur avec commande Auto / 0 / 1</source>
+      <translation>带 Auto / 0 / 1 控制的接触器线圈</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Bobine de relais</source>
+      <translation>继电器线圈</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Bobine de relais KA</source>
+      <translation>继电器线圈 KA</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Bobine de relais polarisé</source>
+      <translation>极化继电器线圈</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Bobine de relais à impulsion</source>
+      <translation>脉冲继电器线圈</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Bobine temporisée au repos</source>
+      <translation>断电延时线圈</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Bobine temporisée au travail</source>
+      <translation>通电延时线圈</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Bobine temporisée travail et repos</source>
+      <translation>通断电延时线圈</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Bobine à accrochage</source>
+      <translation>自锁线圈</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Bobine à accrochage avec remise à zéro</source>
+      <translation>带复位的自锁线圈</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Bobine à case diagonale</source>
+      <translation>斜线框线圈</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Bobine à case triangle</source>
+      <translation>三角框线圈</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Borne carrée - 3 broches</source>
+      <translation>方形端子 - 3 引脚</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Borne carrée - 3 broches (gauche)</source>
+      <translation>方形端子 - 3 引脚（左）</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Borne carrée - 4 broches</source>
+      <translation>方形端子 - 4 引脚</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Borne carrée - broche en bas</source>
+      <translation>方形端子 - 引脚在下</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Borne carrée - broche en haut</source>
+      <translation>方形端子 - 引脚在上</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Borne carrée - traversante</source>
+      <translation>方形端子 - 贯通</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Borne de terre</source>
+      <translation>接地端子</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Borne point - 3 broches (gauche, haut, bas)</source>
+      <translation>圆点端子 - 3 引脚（左、上、下）</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Borne point - 3 broches (haut, droite, bas)</source>
+      <translation>圆点端子 - 3 引脚（上、右、下）</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Borne point - 4 broches</source>
+      <translation>圆点端子 - 4 引脚</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Borne point - broche en bas</source>
+      <translation>圆点端子 - 引脚在下</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Borne point - broche en haut</source>
+      <translation>圆点端子 - 引脚在上</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Borne point - broche à droite</source>
+      <translation>圆点端子 - 引脚在右</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Borne point - broche à gauche</source>
+      <translation>圆点端子 - 引脚在左</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Borne point - traversante horizontale</source>
+      <translation>圆点端子 - 水平贯通</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Borne point - traversante verticale</source>
+      <translation>圆点端子 - 竖直贯通</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Borne ronde - broche en bas</source>
+      <translation>圆形端子 - 引脚在下</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Borne ronde - broche en haut</source>
+      <translation>圆形端子 - 引脚在上</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Borne ronde - broche à droite</source>
+      <translation>圆形端子 - 引脚在右</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Borne ronde - broche à gauche</source>
+      <translation>圆形端子 - 引脚在左</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Borne sectionnable</source>
+      <translation>可断开端子</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Borne standard - 3 broches (gauche, haut, bas)</source>
+      <translation>标准端子 - 3 引脚（左、上、下）</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Borne standard - 3 broches (haut, droite, bas)</source>
+      <translation>标准端子 - 3 引脚（上、右、下）</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Borne standard - 4 broches</source>
+      <translation>标准端子 - 4 引脚</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Borne standard - broche en bas</source>
+      <translation>标准端子 - 引脚在下</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Borne standard - broche en haut</source>
+      <translation>标准端子 - 引脚在上</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Borne standard - broche à droite</source>
+      <translation>标准端子 - 引脚在右</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Borne standard - broche à gauche</source>
+      <translation>标准端子 - 引脚在左</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Borne standard - traversante horizontale</source>
+      <translation>标准端子 - 水平贯通</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Borne standard - traversante verticale</source>
+      <translation>标准端子 - 竖直贯通</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Borne à couteau sectionnable</source>
+      <translation>刀闸式可断开端子</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Borne à fusible</source>
+      <translation>熔断器端子</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Borne à voyant</source>
+      <translation>带指示灯端子</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Bornier</source>
+      <translation>端子排</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Bornier (1 borne, vue de face)</source>
+      <translation>端子排（1 个端子，正视图）</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Bornier 10 bornes</source>
+      <translation>10 位端子排</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Bornier 3 bornes</source>
+      <translation>3 位端子排</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Bornier 4 bornes</source>
+      <translation>4 位端子排</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Bouton coup de poing</source>
+      <translation>蘑菇头按钮</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Bouton poussoir</source>
+      <translation>按钮</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Bouton poussoir lumineux</source>
+      <translation>带灯按钮</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Bouton tournant</source>
+      <translation>旋钮</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Bouton à tirette</source>
+      <translation>拉式按钮</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Capteur capacitif (3 fils)</source>
+      <translation>电容式传感器（三线）</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Capteur inductif (3 fils)</source>
+      <translation>电感式传感器（三线）</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Capteur photoélectrique (3 fils)</source>
+      <translation>光电传感器（三线）</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Cellule HT - repère bas droit</source>
+      <translation>高压柜 - 右下标记</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Cellule HT - repère bas gauche</source>
+      <translation>高压柜 - 左下标记</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Cellule HT - repère haut droit</source>
+      <translation>高压柜 - 右上标记</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Cellule HT - repère haut gauche</source>
+      <translation>高压柜 - 左上标记</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Chaîne de modules (raccordement en Y)</source>
+      <translation>组件串（Y 形连接）</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Commande par volant</source>
+      <translation>手轮操作</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Commutateur 2 positions</source>
+      <translation>两位选择开关</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Commutateur 3 positions</source>
+      <translation>三位选择开关</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Commutateur 3 positions P1 - 0 - P2 (commun + 2 sorties)</source>
+      <translation>三位选择开关 P1 - 0 - P2（公共端 + 2 输出）</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Commutateur à clé</source>
+      <translation>钥匙开关</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Commutateur à clé / sélecteur</source>
+      <translation>钥匙开关 / 选择开关</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Comparateur</source>
+      <translation>比较器</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Compteur (bornes 1 et 4)</source>
+      <translation>计数器（端子 1 和 4）</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Compteur d'impulsions (L N, RAZ)</source>
+      <translation>脉冲计数器（L N，复位）</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Condensateur</source>
+      <translation>电容器</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Condensateur polarisé</source>
+      <translation>极性电容器</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Condensateur variable</source>
+      <translation>可变电容器</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Conducteur - 1 fil</source>
+      <translation>导线 - 1 根</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Conducteur neutre</source>
+      <translation>中性线</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Conducteurs - 2 fils</source>
+      <translation>导线 - 2 根</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Conducteurs - 2 fils dont neutre</source>
+      <translation>导线 - 2 根（含中性线）</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Conducteurs - 3 fils</source>
+      <translation>导线 - 3 根</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Conducteurs - 3 fils dont neutre</source>
+      <translation>导线 - 3 根（含中性线）</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Conducteurs - 4 fils</source>
+      <translation>导线 - 4 根</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Conducteurs - 4 fils dont neutre</source>
+      <translation>导线 - 4 根（含中性线）</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Conducteurs - 5 fils dont neutre</source>
+      <translation>导线 - 5 根（含中性线）</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Connecteur photovoltaïque</source>
+      <translation>光伏连接器</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Contact</source>
+      <translation>触点</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Contact NC de contacteur</source>
+      <translation>接触器常闭触点</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Contact NC temporisé</source>
+      <translation>延时常闭触点</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Contact NC temporisé au repos</source>
+      <translation>断电延时常闭触点</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Contact NC temporisé au travail</source>
+      <translation>通电延时常闭触点</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Contact NO de contacteur</source>
+      <translation>接触器常开触点</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Contact NO temporisé</source>
+      <translation>延时常开触点</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Contact NO temporisé au repos</source>
+      <translation>断电延时常开触点</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Contact NO temporisé au travail</source>
+      <translation>通电延时常开触点</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Contact auxiliaire</source>
+      <translation>辅助触点</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Contact auxiliaire NC temporisé au repos</source>
+      <translation>断电延时辅助常闭触点</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Contact auxiliaire NC temporisé au travail</source>
+      <translation>通电延时辅助常闭触点</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Contact auxiliaire NO temporisé au repos</source>
+      <translation>断电延时辅助常开触点</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Contact auxiliaire NO temporisé au travail</source>
+      <translation>通电延时辅助常开触点</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Contact de déclenchement magnétique</source>
+      <translation>磁脱扣触点</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Contact de position Auto / O</source>
+      <translation>Auto / O 位置触点</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Contact de signalisation de défaut</source>
+      <translation>故障信号触点</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Contact de sélecteur NC (horizontal)</source>
+      <translation>选择开关常闭触点（水平）</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Contact de sélecteur NO (horizontal)</source>
+      <translation>选择开关常开触点（水平）</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Contact double</source>
+      <translation>双触点</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Contact femelle</source>
+      <translation>母触点</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Contact femelle (horizontal)</source>
+      <translation>母触点（水平）</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Contact inverseur</source>
+      <translation>转换触点</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Contact inverseur de détecteur (WH BK GY)</source>
+      <translation>传感器转换触点 (WH BK GY)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Contact inverseur temporisé</source>
+      <translation>延时转换触点</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Contact mâle</source>
+      <translation>公触点</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Contact mâle + femelle (horizontal)</source>
+      <translation>公 + 母触点（水平）</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Contact mâle + femelle (vertical)</source>
+      <translation>公 + 母触点（竖直）</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Contact thermique</source>
+      <translation>热继电器触点</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Contact thermique (NC)</source>
+      <translation>热继电器触点 (NC)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Contacteur</source>
+      <translation>接触器</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Contacteur (pôles de puissance)</source>
+      <translation>接触器（主触点）</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Contacteur 3P (contacts renforcés)</source>
+      <translation>接触器 3P（加强触点）</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Contacteur 3P (sans repères)</source>
+      <translation>接触器 3P（无标号）</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Contacteur 4P (2 NO + 2 NC)</source>
+      <translation>接触器 4P（2 NO + 2 NC）</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Contrôleur permanent d'isolement</source>
+      <translation>绝缘监测仪</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Diac</source>
+      <translation>双向触发二极管</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Diode</source>
+      <translation>二极管</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Diode Schottky</source>
+      <translation>肖特基二极管</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Diode Zener</source>
+      <translation>稳压二极管</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Diode bidirectionnelle (transil)</source>
+      <translation>双向二极管 (TVS)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Diode tunnel</source>
+      <translation>隧道二极管</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Diode à capacité variable</source>
+      <translation>变容二极管</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Diode électroluminescente</source>
+      <translation>发光二极管</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Disjoncteur</source>
+      <translation>断路器</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Disjoncteur 2P à commande manuelle</source>
+      <translation>手动操作断路器 2P</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Disjoncteur 3P à commande manuelle</source>
+      <translation>手动操作断路器 3P</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Disjoncteur HT</source>
+      <translation>高压断路器</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Disjoncteur courant continu</source>
+      <translation>直流断路器</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Disjoncteur différentiel</source>
+      <translation>剩余电流断路器</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Disjoncteur différentiel 2P (déclencheurs liés)</source>
+      <translation>剩余电流断路器 2P（联动脱扣）</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Disjoncteur différentiel 2P sectionnable</source>
+      <translation>可隔离剩余电流断路器 2P</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Disjoncteur différentiel 2P à commande manuelle</source>
+      <translation>手动操作剩余电流断路器 2P</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Disjoncteur différentiel 3P (déclencheurs liés)</source>
+      <translation>剩余电流断路器 3P（联动脱扣）</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Disjoncteur différentiel 3P sectionnable</source>
+      <translation>可隔离剩余电流断路器 3P</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Disjoncteur différentiel 4P (déclencheurs liés)</source>
+      <translation>剩余电流断路器 4P（联动脱扣）</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Disjoncteur différentiel 4P sectionnable</source>
+      <translation>可隔离剩余电流断路器 4P</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Disjoncteur différentiel courant continu</source>
+      <translation>直流剩余电流断路器</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Disjoncteur magnétique</source>
+      <translation>电磁断路器</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Disjoncteur magnétique C60LMA</source>
+      <translation>电磁断路器 C60LMA</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Disjoncteur magnéto-thermique</source>
+      <translation>热磁断路器</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Disjoncteur magnéto-thermique 1P (déclencheurs liés)</source>
+      <translation>热磁断路器 1P（联动脱扣）</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Disjoncteur magnéto-thermique 2P (déclencheurs liés)</source>
+      <translation>热磁断路器 2P（联动脱扣）</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Disjoncteur magnéto-thermique 2P sectionnable</source>
+      <translation>可隔离热磁断路器 2P</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Disjoncteur magnéto-thermique 2P à commande manuelle</source>
+      <translation>手动操作热磁断路器 2P</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Disjoncteur magnéto-thermique 3P (déclencheurs liés)</source>
+      <translation>热磁断路器 3P（联动脱扣）</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Disjoncteur magnéto-thermique 3P à commande manuelle</source>
+      <translation>手动操作热磁断路器 3P</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Disjoncteur magnéto-thermique 4P (déclencheurs liés)</source>
+      <translation>热磁断路器 4P（联动脱扣）</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Disjoncteur magnétothermique</source>
+      <translation>热磁断路器</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Disjoncteur moteur</source>
+      <translation>电动机断路器</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Disjoncteur moteur 3P (magnétique I&gt;&gt;)</source>
+      <translation>电动机断路器 3P（电磁 I&gt;&gt;）</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Disjoncteur moteur magnéto-thermique</source>
+      <translation>热磁电动机断路器</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Disjoncteur moteur magnéto-thermique 3P à commande manuelle</source>
+      <translation>手动操作热磁电动机断路器 3P</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Double bobine couplée</source>
+      <translation>耦合双线圈</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Double bobine à verrouillage mécanique</source>
+      <translation>带机械联锁的双线圈</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Dynamo tachymétrique</source>
+      <translation>测速发电机</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Départ câble HT</source>
+      <translation>高压电缆出线</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Dérivation de conducteurs</source>
+      <translation>导线分支</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Détecteur capacitif</source>
+      <translation>电容式传感器</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Détecteur capacitif 2 fils</source>
+      <translation>二线电容式传感器</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Détecteur capacitif 3 fils</source>
+      <translation>三线电容式传感器</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Détecteur capacitif 4 fils</source>
+      <translation>四线电容式传感器</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Détecteur de niveau</source>
+      <translation>液位开关</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Détecteur de proximité</source>
+      <translation>接近开关</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Détecteur de vérin</source>
+      <translation>气缸传感器</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Détecteur inductif</source>
+      <translation>电感式传感器</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Détecteur inductif 2 fils</source>
+      <translation>二线电感式传感器</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Détecteur inductif 3 fils</source>
+      <translation>三线电感式传感器</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Détecteur magnétique 2 fils (contact NO)</source>
+      <translation>二线磁性传感器（常开触点）</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Détecteur magnétique 3 fils (inverseur)</source>
+      <translation>三线磁性传感器（转换）</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Détecteur magnétique NC (BN / BU)</source>
+      <translation>磁性传感器 NC (BN / BU)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Détecteur magnétique NO (BN / BU)</source>
+      <translation>磁性传感器 NO (BN / BU)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Détecteur optique reflex</source>
+      <translation>反射式光电传感器</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Détecteur photoélectrique (BN BK, sortie PK)</source>
+      <translation>光电传感器（BN BK，PK 输出）</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Détecteur photoélectrique 2 fils (BN BU)</source>
+      <translation>二线光电传感器 (BN BU)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Détecteur photoélectrique 4 fils (BN BU BK WH)</source>
+      <translation>四线光电传感器 (BN BU BK WH)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Détecteur à came</source>
+      <translation>凸轮开关</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Détecteur à flotteur</source>
+      <translation>浮球开关</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Entrée logique (0/1)</source>
+      <translation>逻辑输入 (0/1)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Fiche 4P femelle</source>
+      <translation>4P 母插头</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Fiche 4P mâle</source>
+      <translation>4P 公插头</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Fin de course</source>
+      <translation>行程开关</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Fin de course NC 21-22 (butée)</source>
+      <translation>行程开关 NC 21-22（限位）</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Fin de course NO 13-14 (butée)</source>
+      <translation>行程开关 NO 13-14（限位）</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Frein à disque</source>
+      <translation>盘式制动器</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Fréquencemètre</source>
+      <translation>频率表</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Fusible</source>
+      <translation>熔断器</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Fusible HT</source>
+      <translation>高压熔断器</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Fusible à percuteur</source>
+      <translation>带撞击器熔断器</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Gain</source>
+      <translation>增益</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Galvanomètre</source>
+      <translation>检流计</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Génératrice à courant continu</source>
+      <translation>直流发电机</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Génératrice à courant continu à excitation séparée</source>
+      <translation>他励直流发电机</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Haut-parleur</source>
+      <translation>扬声器</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Horloge</source>
+      <translation>时钟</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Horloge 7-8 avec contact inverseur</source>
+      <translation>时钟 7-8 带转换触点</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Horloge 7-8 à deux contacts inverseurs</source>
+      <translation>时钟 7-8 带两个转换触点</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Horloge L-N avec contact inverseur</source>
+      <translation>时钟 L-N 带转换触点</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>IGBT (interrupteur commandé)</source>
+      <translation>IGBT（受控开关）</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Inductance</source>
+      <translation>电感</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Inductance variable</source>
+      <translation>可变电感</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Inductance à noyau de fer</source>
+      <translation>铁芯电感</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Inductance à noyau fractionné</source>
+      <translation>分段铁芯电感</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Inducteur (enroulement d'excitation)</source>
+      <translation>励磁绕组</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Inducteur série</source>
+      <translation>串励绕组</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Interrupteur</source>
+      <translation>开关</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Interrupteur 2P à positions maintenues</source>
+      <translation>2P 保持位置开关</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Interrupteur commandé</source>
+      <translation>受控开关</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Interrupteur de position</source>
+      <translation>位置开关</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Interrupteur de position NC (horizontal)</source>
+      <translation>位置开关 NC（水平）</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Interrupteur de position NO (horizontal)</source>
+      <translation>位置开关 NO（水平）</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Interrupteur différentiel</source>
+      <translation>剩余电流开关</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Interrupteur différentiel 2P avec circuit de test</source>
+      <translation>带测试回路的剩余电流开关 2P</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Interrupteur différentiel 4P avec circuit de test</source>
+      <translation>带测试回路的剩余电流开关 4P</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Interrupteur-sectionneur</source>
+      <translation>负荷隔离开关</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Interrupteur-sectionneur 3P (horizontal)</source>
+      <translation>负荷隔离开关 3P（水平）</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Interrupteur-sectionneur 4P (horizontal)</source>
+      <translation>负荷隔离开关 4P（水平）</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Interrupteur-sectionneur courant continu</source>
+      <translation>直流负荷隔离开关</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Inverseur 2 x 3P à verrouillage mécanique</source>
+      <translation>带机械联锁的 2 x 3P 换向开关</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>JFET canal N</source>
+      <translation>N 沟道 JFET</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>JFET canal P</source>
+      <translation>P 沟道 JFET</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>LED</source>
+      <translation>LED</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Lampe</source>
+      <translation>灯</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>MOSFET canal N</source>
+      <translation>N 沟道 MOSFET</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>MOSFET canal P</source>
+      <translation>P 沟道 MOSFET</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Masse</source>
+      <translation>接地（信号）</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Masse (châssis)</source>
+      <translation>机壳地</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Module photovoltaïque</source>
+      <translation>光伏组件</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Moteur monophasé</source>
+      <translation>单相电动机</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Moteur monophasé 4 bornes</source>
+      <translation>单相电动机（4 端子）</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Moteur monophasé série</source>
+      <translation>单相串励电动机</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Moteur monophasé à enroulement auxiliaire</source>
+      <translation>带辅助绕组的单相电动机</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Moteur synchrone monophasé</source>
+      <translation>单相同步电动机</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Moteur triphasé</source>
+      <translation>三相电动机</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Moteur triphasé (1 2 3)</source>
+      <translation>三相电动机 (1 2 3)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Moteur triphasé (U V W)</source>
+      <translation>三相电动机 (U V W)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Moteur triphasé (simple cercle)</source>
+      <translation>三相电动机（单圆）</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Moteur triphasé 1 2 3 + terre (4)</source>
+      <translation>三相电动机 1 2 3 + 接地 (4)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Moteur triphasé 6 bornes (1U 1V 1W / 2U 2V 2W)</source>
+      <translation>三相电动机 6 端子 (1U 1V 1W / 2U 2V 2W)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Moteur triphasé U V W</source>
+      <translation>三相电动机 U V W</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Moteur à courant continu</source>
+      <translation>直流电动机</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Onduleur photovoltaïque</source>
+      <translation>光伏逆变器</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Optocoupleur</source>
+      <translation>光耦</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Parafoudre</source>
+      <translation>浪涌保护器</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Parafoudre (quadripôle)</source>
+      <translation>浪涌保护器（四端）</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Parafoudre N - L1 avec terre</source>
+      <translation>浪涌保护器 N - L1 带接地</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Photodiode</source>
+      <translation>光电二极管</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Photorésistance (LDR)</source>
+      <translation>光敏电阻 (LDR)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Pile (1 élément)</source>
+      <translation>电池（1 节）</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Pile (2 éléments)</source>
+      <translation>电池（2 节）</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Pont de sectionnement</source>
+      <translation>隔离连接片</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Pont redresseur</source>
+      <translation>整流桥</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Porte-fusible</source>
+      <translation>熔断器座</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Potentiomètre</source>
+      <translation>电位器</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Potentiomètre de consigne</source>
+      <translation>设定电位器</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Pressostat</source>
+      <translation>压力开关</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Prise</source>
+      <translation>插座</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Prise de courant HT (embrochable)</source>
+      <translation>高压插拔式接口</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Prise ronde</source>
+      <translation>圆形插座</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Prise ronde 3 broches</source>
+      <translation>圆形插座（3 针）</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Pédale</source>
+      <translation>脚踏开关</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Quartz</source>
+      <translation>晶振</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Relais de contrôle de phases (L1 L2 L3, contact 15-16-18)</source>
+      <translation>相序监测继电器（L1 L2 L3，触点 15-16-18）</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Relais magnétique</source>
+      <translation>电磁继电器</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Relais magnétique (1-3-5 / 2-4-6)</source>
+      <translation>电磁继电器 (1-3-5 / 2-4-6)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Relais temporisé (bobine)</source>
+      <translation>时间继电器（线圈）</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Relais thermique (1-3-5 / 2-4-6)</source>
+      <translation>热继电器 (1-3-5 / 2-4-6)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Relais thermique (puissance)</source>
+      <translation>热继电器（主回路）</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Relais thermique tripolaire</source>
+      <translation>三极热继电器</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Relais à maximum de courant</source>
+      <translation>过电流继电器</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Relais à minimum de courant</source>
+      <translation>欠电流继电器</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Renvoi de folio</source>
+      <translation>图页跳转</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Rupteur</source>
+      <translation>断续器</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Rupteur NC 21-22 (butée)</source>
+      <translation>断续器 NC 21-22（限位）</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Rupteur NO 13-14 (butée)</source>
+      <translation>断续器 NO 13-14（限位）</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Réseau triphasé</source>
+      <translation>三相电网</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Résistance</source>
+      <translation>电阻</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Résistance chauffante</source>
+      <translation>加热电阻</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Résistance variable (rhéostat)</source>
+      <translation>可变电阻（变阻器）</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Sectionneur</source>
+      <translation>隔离开关</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Sectionneur HT</source>
+      <translation>高压隔离开关</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Sectionneur de mise à la terre</source>
+      <translation>接地开关</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Sectionneur porte-fusible</source>
+      <translation>熔断器式隔离开关</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Sectionneur porte-fusibles</source>
+      <translation>熔断器式隔离开关</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Sectionneur porte-fusibles 3P à poignée</source>
+      <translation>带手柄的熔断器式隔离开关 3P</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Sectionneur porte-fusibles 4P à poignée</source>
+      <translation>带手柄的熔断器式隔离开关 4P</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Shunt de mesure E1 - M</source>
+      <translation>测量分流器 E1 - M</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Shunt de mesure E2 - M</source>
+      <translation>测量分流器 E2 - M</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Shunt de mesure E3 - M</source>
+      <translation>测量分流器 E3 - M</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Socle de prise 2P + T (vue de face)</source>
+      <translation>插座 2P + E（正视图）</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Sommateur</source>
+      <translation>加法器</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Sonde logique</source>
+      <translation>逻辑探头</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Sonde résistive 3 fils</source>
+      <translation>三线热电阻探头</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Sonde à deux électrodes</source>
+      <translation>双电极探头</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Sonnerie</source>
+      <translation>电铃</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Source courant / courant</source>
+      <translation>电流控制电流源</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Source courant / tension</source>
+      <translation>电流控制电压源</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Source de courant DC</source>
+      <translation>直流电流源</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Source de tension DC</source>
+      <translation>直流电压源</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Source impulsion</source>
+      <translation>脉冲源</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Source sinus</source>
+      <translation>正弦源</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Source tension / courant</source>
+      <translation>电压控制电流源</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Source tension / tension</source>
+      <translation>电压控制电压源</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Source triangle</source>
+      <translation>三角波源</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Sélecteur 2 positions</source>
+      <translation>两位选择开关</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Sélecteur à clé</source>
+      <translation>钥匙选择开关</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>TL431</source>
+      <translation>TL431</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Temporisateur</source>
+      <translation>定时器</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Temporisateur 555</source>
+      <translation>555 定时器</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Terre</source>
+      <translation>接地</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Terre (PE)</source>
+      <translation>保护接地 (PE)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Thermistance</source>
+      <translation>热敏电阻</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Thermistance CTN</source>
+      <translation>NTC 热敏电阻</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Thermocouple</source>
+      <translation>热电偶</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Thermostat</source>
+      <translation>温控器</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Thyristor</source>
+      <translation>晶闸管</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Transformateur</source>
+      <translation>变压器</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Transformateur (deux cercles)</source>
+      <translation>变压器（双圆）</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Transformateur (secondaire en opposition de phase)</source>
+      <translation>变压器（次级反相）</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Transformateur (secondaire en phase)</source>
+      <translation>变压器（次级同相）</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Transformateur de courant</source>
+      <translation>电流互感器</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Transformateur de courant (tore)</source>
+      <translation>电流互感器（环形）</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Transformateur monophasé (1 2 / 3 4)</source>
+      <translation>单相变压器 (1 2 / 3 4)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Transformateur monophasé avec écran à la terre</source>
+      <translation>带接地屏蔽的单相变压器</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Transformateur redresseur 0-230-400 V</source>
+      <translation>整流变压器 0-230-400 V</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Transformateur triangle / étoile</source>
+      <translation>三角形 / 星形变压器</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Transformateur triangle / étoile neutre sorti</source>
+      <translation>三角形 / 星形变压器（引出中性线）</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Transformateur triphasé (A1 B1 C1 / A2 B2 C2)</source>
+      <translation>三相变压器 (A1 B1 C1 / A2 B2 C2)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Transformateur triphasé (A1 B1 C1 / N A2 B2 C2)</source>
+      <translation>三相变压器 (A1 B1 C1 / N A2 B2 C2)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Transformateur à enroulements séparés (noyau)</source>
+      <translation>分离绕组变压器（铁芯）</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Transformateur à trois enroulements</source>
+      <translation>三绕组变压器</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Transformateur étoile / triangle</source>
+      <translation>星形 / 三角形变压器</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Transistor NPN</source>
+      <translation>NPN 晶体管</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Transistor PNP</source>
+      <translation>PNP 晶体管</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Triac</source>
+      <translation>双向晶闸管</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Vanne motorisée</source>
+      <translation>电动阀</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Verrouillage mécanique (triangle bas)</source>
+      <translation>机械联锁（三角向下）</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Verrouillage mécanique (triangle droite)</source>
+      <translation>机械联锁（三角向右）</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Verrouillage mécanique (triangle gauche)</source>
+      <translation>机械联锁（三角向左）</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Verrouillage mécanique (triangle haut)</source>
+      <translation>机械联锁（三角向上）</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Voltmètre</source>
+      <translation>电压表</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Voyant</source>
+      <translation>指示灯</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Voyant X1-X2 (bloc lumineux)</source>
+      <translation>指示灯 X1-X2（灯组件）</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Voyant blanc</source>
+      <translation>白色指示灯</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Voyant orange</source>
+      <translation>橙色指示灯</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Voyant rouge</source>
+      <translation>红色指示灯</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Voyant vert</source>
+      <translation>绿色指示灯</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Wattmètre (I1 I2 U1 U2)</source>
+      <translation>功率表 (I1 I2 U1 U2)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Éclateur</source>
+      <translation>放电间隙</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Éclateur double</source>
+      <translation>双放电间隙</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Électrofrein (frein desserré)</source>
+      <translation>电磁制动器（松闸）</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Électrofrein (frein serré)</source>
+      <translation>电磁制动器（抱闸）</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Électrovanne</source>
+      <translation>电磁阀</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Électrovanne (grand modèle)</source>
+      <translation>电磁阀（大号）</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Électrovanne (vanne à droite)</source>
+      <translation>电磁阀（阀在右）</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Électrovanne (vanne à gauche)</source>
+      <translation>电磁阀（阀在左）</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Électrovanne 2 bobines (Y1 Y2 / N)</source>
+      <translation>双线圈电磁阀 (Y1 Y2 / N)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Électrovanne proportionnelle (0/10 V, +24 V, 0)</source>
+      <translation>比例电磁阀 (0/10 V, +24 V, 0)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Émetteur optique (BN / BU)</source>
+      <translation>光发射器 (BN / BU)</translation>
+    </message>
+  </context>
+  <context>
+    <name>MainWindow</name>
+    <message>
+      <location filename="mainwindow.cpp" line="+237" />
+      <source>%1 : double-cliquez dans le schéma pour le poser.</source>
+      <translation>%1：在图纸中双击以放置。</translation>
+    </message>
+    <message>
+      <location line="+2" />
+      <source>Bibliothèque</source>
+      <translation>元件库</translation>
+    </message>
+    <message>
+      <location line="+7" />
+      <source>Fils</source>
+      <translation>导线</translation>
+    </message>
+    <message>
+      <location line="+2" />
+      <source> Fil : </source>
+      <translation> 导线：</translation>
+    </message>
+    <message>
+      <location line="+5" />
+      <source>  Section : </source>
+      <translation>  截面：</translation>
+    </message>
+    <message>
+      <location line="+27" />
+      <source>&amp;Fichier</source>
+      <translation>文件</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <location line="+43" />
+      <source>&amp;Nouveau</source>
+      <translation>新建</translation>
+    </message>
+    <message>
+      <location line="-42" />
+      <source>&amp;Ouvrir…</source>
+      <translation>打开…</translation>
+    </message>
+    <message>
+      <location line="+2" />
+      <source>&amp;Enregistrer</source>
+      <translation>保存</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Enregistrer &amp;sous…</source>
+      <translation>另存为…</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>&amp;Fermer</source>
+      <translation>关闭</translation>
+    </message>
+    <message>
+      <location line="+2" />
+      <source>E&amp;xporter en PDF…</source>
+      <translation>导出为 PDF…</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <location line="+89" />
+      <source>&amp;Cadre, cartouche et format de feuille…</source>
+      <translation>图框、标题栏和图纸尺寸…</translation>
+    </message>
+    <message>
+      <location line="-87" />
+      <source>Écran d'&amp;accueil</source>
+      <translation>主页</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>&amp;Quitter</source>
+      <translation>退出</translation>
+    </message>
+    <message>
+      <location line="+3" />
+      <source>&amp;Édition</source>
+      <translation>编辑</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>&amp;Annuler</source>
+      <translation>撤销</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>&amp;Rétablir</source>
+      <translation>重做</translation>
+    </message>
+    <message>
+      <location line="+2" />
+      <source>Co&amp;uper</source>
+      <translation>剪切</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>&amp;Copier</source>
+      <translation>复制</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>C&amp;oller</source>
+      <translation>粘贴</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>&amp;Supprimer</source>
+      <translation>删除</translation>
+    </message>
+    <message>
+      <location line="+4" />
+      <source>&amp;Tout sélectionner</source>
+      <translation>全选</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>&amp;Pivoter de 90°  (R)</source>
+      <translation>旋转 90°  (R)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Re&amp;placer les textes déplacés (symboles sélectionnés)</source>
+      <translation>复位已移动的文字（所选符号）</translation>
+    </message>
+    <message>
+      <location line="+3" />
+      <source>Placer un &amp;conducteur  (W)</source>
+      <translation>绘制导线  (W)</translation>
+    </message>
+    <message>
+      <location line="+2" />
+      <source>Placer un &amp;renvoi de folio</source>
+      <translation>放置图页跳转</translation>
+    </message>
+    <message>
+      <location line="+9" />
+      <source>F&amp;olio</source>
+      <translation>图页</translation>
+    </message>
+    <message>
+      <location line="+3" />
+      <source>&amp;Insérer (après le folio courant)</source>
+      <translation>插入（在当前图页之后）</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>&amp;Renommer…</source>
+      <translation>重命名…</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>&amp;Classer</source>
+      <translation>排序</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Déplacer vers la &amp;gauche (avant)</source>
+      <translation>向左移动（之前）</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Déplacer vers la &amp;droite (après)</source>
+      <translation>向右移动（之后）</translation>
+    </message>
+    <message>
+      <location line="+2" />
+      <source>&amp;Effacer (vider le folio)</source>
+      <translation>清空图页</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Effacer tout le contenu de ce folio ?
+(Ctrl+Z pour annuler)</source>
+      <translation>清空此图页的全部内容？
+（Ctrl+Z 撤销）</translation>
+    </message>
+    <message>
+      <location line="+3" />
+      <source>&amp;Supprimer…</source>
+      <translation>删除…</translation>
+    </message>
+    <message>
+      <location line="+2" />
+      <source>Le projet doit garder au moins un folio.</source>
+      <translation>项目至少要保留一个图页。</translation>
+    </message>
+    <message>
+      <location line="+3" />
+      <source>Supprimer définitivement ce folio ?</source>
+      <translation>永久删除此图页？</translation>
+    </message>
+    <message>
+      <location line="+4" />
+      <source>&amp;Dupliquer</source>
+      <translation>复制图页</translation>
+    </message>
+    <message>
+      <location line="+2" />
+      <source>Co&amp;pier à partir de…</source>
+      <translation>从…复制</translation>
+    </message>
+    <message>
+      <location line="+9" />
+      <source>Il n'y a pas d'autre folio dans le projet.</source>
+      <translation>项目中没有其他图页。</translation>
+    </message>
+    <message>
+      <location line="+4" />
+      <source>Copier à partir de</source>
+      <translation>从…复制</translation>
+    </message>
+    <message>
+      <location line="+0" />
+      <source>Ajouter à ce folio le contenu du folio :</source>
+      <translation>将以下图页的内容添加到本图页：</translation>
+    </message>
+    <message>
+      <location line="+4" />
+      <source>&amp;Afficher le folio</source>
+      <translation>显示图页</translation>
+    </message>
+    <message>
+      <location line="+10" />
+      <source>Folio &amp;précédent</source>
+      <translation>上一图页</translation>
+    </message>
+    <message>
+      <location line="+2" />
+      <source>Folio &amp;suivant</source>
+      <translation>下一图页</translation>
+    </message>
+    <message>
+      <location line="+6" />
+      <source>O&amp;ptimisation</source>
+      <translation>优化</translation>
+    </message>
+    <message>
+      <location line="+2" />
+      <source>&amp;Numéroter le schéma…</source>
+      <translation>图纸编号…</translation>
+    </message>
+    <message>
+      <location line="+2" />
+      <source>&amp;Liste des objets…</source>
+      <translation>对象列表…</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Liste des &amp;références croisées…</source>
+      <translation>交叉引用列表…</translation>
+    </message>
+    <message>
+      <location line="+2" />
+      <source>&amp;Vérification du schéma</source>
+      <translation>图纸检查</translation>
+    </message>
+    <message>
+      <location line="+3" />
+      <source>&amp;Affichage</source>
+      <translation>视图</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>&amp;Rafraîchir l'écran</source>
+      <translation>刷新屏幕</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Vue du &amp;folio entier</source>
+      <translation>整页视图</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Vue du &amp;schéma entier</source>
+      <translation>整个图纸视图</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>&amp;Effacer les surbrillances (désélectionner)</source>
+      <translation>清除高亮（取消选择）</translation>
+    </message>
+    <message>
+      <location line="+2" />
+      <source>&amp;Module</source>
+      <translation>模块</translation>
+    </message>
+    <message>
+      <location line="+11" />
+      <source>Panneau &amp;bibliothèque</source>
+      <translation>元件库面板</translation>
+    </message>
+    <message>
+      <location line="+3" />
+      <source>Afficher l'écran d'accueil au démarrage</source>
+      <translation>启动时显示主页</translation>
+    </message>
+    <message>
+      <location line="+7" />
+      <source>Fe&amp;nêtre</source>
+      <translation>窗口</translation>
+    </message>
+    <message>
+      <location line="+4" />
+      <source>Journal</source>
+      <translation>日志</translation>
+    </message>
+    <message>
+      <location line="+6" />
+      <source>Afficher le &amp;journal</source>
+      <translation>显示日志</translation>
+    </message>
+    <message>
+      <location line="+2" />
+      <source>Barre d'&amp;outils</source>
+      <translation>工具栏</translation>
+    </message>
+    <message>
+      <location line="+6" />
+      <source>Outils</source>
+      <translation>工具</translation>
+    </message>
+    <message>
+      <location line="+18" />
+      <source>Sélection (Échap)</source>
+      <translation>选择 (Esc)</translation>
+    </message>
+    <message>
+      <location line="+11" />
+      <source>Couper (Ctrl+X)</source>
+      <translation>剪切 (Ctrl+X)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Copier (Ctrl+C)</source>
+      <translation>复制 (Ctrl+C)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Coller (Ctrl+V)</source>
+      <translation>粘贴 (Ctrl+V)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Supprimer (Suppr)</source>
+      <translation>删除 (Del)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Pivoter de 90° (R)</source>
+      <translation>旋转 90° (R)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Placer un conducteur (W) : clic = coin, clic sur une broche = fin, Échap = terminer</source>
+      <translation>绘制导线 (W)：单击 = 拐角，单击引脚 = 结束，Esc = 完成</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Placer un renvoi de folio : sélectionnez d'abord les fils (clic, Ctrl+clic ou cadre), puis choisissez le folio où ils réapparaissent</source>
+      <translation>放置图页跳转：先选择导线（单击、Ctrl+单击或框选），再选择导线出现的图页</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Nouveau folio</source>
+      <translation>新建图页</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <location line="+364" />
+      <source>Numéroter le schéma</source>
+      <translation>图纸编号</translation>
+    </message>
+    <message>
+      <location line="-363" />
+      <source>Vue du folio entier (Ctrl+0)</source>
+      <translation>整页视图 (Ctrl+0)</translation>
+    </message>
+    <message>
+      <location line="+3" />
+      <source>&amp;Simulation</source>
+      <translation>仿真</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Point de fonctionnement &amp;DC</source>
+      <translation>直流工作点</translation>
+    </message>
+    <message>
+      <location line="+2" />
+      <source>&amp;Transitoire…</source>
+      <translation>瞬态分析…</translation>
+    </message>
+    <message>
+      <location line="+2" />
+      <source>&amp;Balayage DC…</source>
+      <translation>直流扫描…</translation>
+    </message>
+    <message>
+      <location line="+2" />
+      <source>Analyse &amp;AC (Bode)…</source>
+      <translation>交流分析（波特图）…</translation>
+    </message>
+    <message>
+      <location line="+3" />
+      <source>▶  &amp;Simuler le schéma (mode animé)</source>
+      <translation>▶  仿真图纸（动画模式）</translation>
+    </message>
+    <message>
+      <location line="+6" />
+      <source>Alimentation du schéma (bornes d'arrivée)…</source>
+      <translation>图纸电源（进线端子）…</translation>
+    </message>
+    <message>
+      <location line="+3" />
+      <source>Banc &amp;virtuel d'électrotechnique…</source>
+      <translation>电工虚拟实验台…</translation>
+    </message>
+    <message>
+      <location line="+4" />
+      <source>&amp;Outils</source>
+      <translation>工具</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>&amp;Vérifier le projet</source>
+      <translation>检查项目</translation>
+    </message>
+    <message>
+      <location line="+4" />
+      <source>Banc virtuel d'électrotechnique…</source>
+      <translation>电工虚拟实验台…</translation>
+    </message>
+    <message>
+      <location line="+4" />
+      <source>&amp;Aide</source>
+      <translation>帮助</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Rechercher des mises à jour…</source>
+      <translation>检查更新…</translation>
+    </message>
+    <message>
+      <location line="+2" />
+      <source>Vérifier automatiquement les mises à jour</source>
+      <translation>自动检查更新</translation>
+    </message>
+    <message>
+      <location line="+7" />
+      <source>&amp;Langues</source>
+      <translation>语言</translation>
+    </message>
+    <message>
+      <location line="+16" />
+      <source>Langues</source>
+      <translation>语言</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>La nouvelle langue sera utilisée au prochain démarrage de Voltix.
+Redémarrer Voltix maintenant ?</source>
+      <translation>新语言将在下次启动 Voltix 时生效。
+现在重新启动 Voltix 吗？</translation>
+    </message>
+    <message>
+      <location line="+9" />
+      <source>À &amp;propos de Voltix</source>
+      <translation>关于 Voltix</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>À propos de Voltix</source>
+      <translation>关于 Voltix</translation>
+    </message>
+    <message>
+      <location line="+2" />
+      <source>Éditeur de schémas avec simulation.&lt;br&gt;&lt;br&gt;Simulation : &lt;a href='https://ngspice.sourceforge.io'&gt;ngspice&lt;/a&gt; (licence BSD).&lt;br&gt;Interface : &lt;a href='https://www.qt.io'&gt;Qt&lt;/a&gt; (LGPL).&lt;br&gt;Les textes de licence sont dans le dossier « licenses ».</source>
+      <translation>带仿真功能的电路图编辑器。&lt;br&gt;&lt;br&gt;仿真：&lt;a href='https://ngspice.sourceforge.io'&gt;ngspice&lt;/a&gt;（BSD 许可）。&lt;br&gt;界面：&lt;a href='https://www.qt.io'&gt;Qt&lt;/a&gt;（LGPL）。&lt;br&gt;许可证文本位于“licenses”文件夹中。</translation>
+    </message>
+    <message>
+      <location line="+11" />
+      <source>■  Arrêter</source>
+      <translation>■  停止</translation>
+    </message>
+    <message>
+      <location line="+0" />
+      <location line="+8" />
+      <source>▶  Simuler</source>
+      <translation>▶  仿真</translation>
+    </message>
+    <message>
+      <location line="+2" />
+      <source>Simulation animée du schéma : cliquez sur les boutons poussoirs, commutateurs et disjoncteurs ; les contacteurs, voyants, moteurs et automates réagissent (Ctrl+F5).</source>
+      <translation>图纸动画仿真：单击按钮、选择开关和断路器，接触器、指示灯、电机和 PLC 会随之动作 (Ctrl+F5)。</translation>
+    </message>
+    <message>
+      <location line="+104" />
+      <source>Renommer le folio</source>
+      <translation>重命名图页</translation>
+    </message>
+    <message>
+      <location line="+0" />
+      <source>Titre du folio :</source>
+      <translation>图页标题：</translation>
+    </message>
+    <message>
+      <location line="+19" />
+      <source>Exporter en PDF</source>
+      <translation>导出为 PDF</translation>
+    </message>
+    <message>
+      <location line="+0" />
+      <source>PDF (*.pdf)</source>
+      <translation>PDF (*.pdf)</translation>
+    </message>
+    <message>
+      <location line="+6" />
+      <source>PDF exporté : </source>
+      <translation>已导出 PDF：</translation>
+    </message>
+    <message>
+      <location line="+2" />
+      <source>Impossible d'écrire le PDF.</source>
+      <translation>无法写入 PDF。</translation>
+    </message>
+    <message>
+      <location line="+5" />
+      <source>Sans titre</source>
+      <translation>未命名</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Voltix - %1%2</source>
+      <translation>Voltix - %1%2</translation>
+    </message>
+    <message>
+      <location line="+12" />
+      <source>Le projet a été modifié. Voulez-vous l'enregistrer ?</source>
+      <translation>项目已修改。是否保存？</translation>
+    </message>
+    <message>
+      <location line="+31" />
+      <location line="+23" />
+      <source>Impossible de lire ce fichier.</source>
+      <translation>无法读取此文件。</translation>
+    </message>
+    <message>
+      <location line="-16" />
+      <source>Ce schéma a été créé dans le module %1.
+Il ne peut pas être ouvert dans le module %2.
+
+Basculer vers le module %1 pour l'ouvrir ?</source>
+      <translation>此图纸是在 %1 模块中创建的。
+无法在 %2 模块中打开。
+
+切换到 %1 模块以打开它吗？</translation>
+    </message>
+    <message>
+      <location line="+29" />
+      <source>Ouvrir un schéma</source>
+      <translation>打开图纸</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <location line="+20" />
+      <source>Schéma Voltix (*.voltix)</source>
+      <translation>Voltix 图纸 (*.voltix)</translation>
+    </message>
+    <message>
+      <location line="-10" />
+      <location line="+184" />
+      <source>Impossible d'écrire le fichier.</source>
+      <translation>无法写入文件。</translation>
+    </message>
+    <message>
+      <location line="-175" />
+      <source>Enregistrer le schéma</source>
+      <translation>保存图纸</translation>
+    </message>
+    <message>
+      <location line="+37" />
+      <source>Méthode</source>
+      <translation>方法</translation>
+    </message>
+    <message>
+      <location line="+0" />
+      <location line="+73" />
+      <source>Folio</source>
+      <translation>图页</translation>
+    </message>
+    <message>
+      <location line="-63" />
+      <source>Méthode de numérotation</source>
+      <translation>编号方法</translation>
+    </message>
+    <message>
+      <location line="+2" />
+      <source>Par préfixe (KM, KA, Q, F, S, H, X...), dans l'ordre des folios,
+puis des colonnes, puis de haut en bas</source>
+      <translation>按前缀（KM、KA、Q、F、S、H、X...），依次按图页、
+列、从上到下的顺序</translation>
+    </message>
+    <message>
+      <location line="+4" />
+      <source>Un contacteur garde un seul repère pour sa bobine et tous ses contacts : le repère est donné d'après l'emplacement de la bobine. Les champs « Bobine » des contacts et les bornes d'arrivée de la simulation suivent la nouvelle numérotation.</source>
+      <translation>接触器的线圈及其所有触点共用一个标号，标号按线圈位置确定。触点的“线圈”字段和仿真的进线端子会随新编号更新。</translation>
+    </message>
+    <message>
+      <location line="+12" />
+      <source>Folio concerné</source>
+      <translation>相关图页</translation>
+    </message>
+    <message>
+      <location line="+3" />
+      <source>Le folio actuellement visible   ( %1 - %2 )</source>
+      <translation>当前显示的图页   ( %1 - %2 )</translation>
+    </message>
+    <message>
+      <location line="+2" />
+      <source>Tous les folios   ( %1 )</source>
+      <translation>所有图页   ( %1 )</translation>
+    </message>
+    <message>
+      <location line="+4" />
+      <source>Avec « folio actuellement visible », les repères utilisés dans les autres folios sont conservés et ne sont pas réattribués.</source>
+      <translation>选择“当前显示的图页”时，其他图页中已用的标号保持不变，不会重新分配。</translation>
+    </message>
+    <message>
+      <location line="+17" />
+      <source>Numérotation terminée : %1 repère(s) modifié(s).</source>
+      <translation>编号完成：已修改 %1 个标号。</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Numérotation : les repères étaient déjà dans l'ordre.</source>
+      <translation>编号：标号已按顺序排列。</translation>
+    </message>
+    <message>
+      <location line="+10" />
+      <source>Liste des références croisées</source>
+      <translation>交叉引用列表</translation>
+    </message>
+    <message>
+      <location line="+0" />
+      <source>Liste des objets</source>
+      <translation>对象列表</translation>
+    </message>
+    <message>
+      <location line="+8" />
+      <source>Colonne</source>
+      <translation>列</translation>
+    </message>
+    <message>
+      <location line="+0" />
+      <location line="+26" />
+      <source>Repère</source>
+      <translation>标号</translation>
+    </message>
+    <message>
+      <location line="-26" />
+      <source>Désignation</source>
+      <translation>名称</translation>
+    </message>
+    <message>
+      <location line="+0" />
+      <source>Valeur</source>
+      <translation>数值</translation>
+    </message>
+    <message>
+      <location line="+0" />
+      <source>Bobine</source>
+      <translation>线圈</translation>
+    </message>
+    <message>
+      <location line="+26" />
+      <source>Bobine / relais</source>
+      <translation>线圈 / 继电器</translation>
+    </message>
+    <message>
+      <location line="+0" />
+      <source>Emplacement</source>
+      <translation>位置</translation>
+    </message>
+    <message>
+      <location line="+0" />
+      <source>Pôles de puissance</source>
+      <translation>主触点</translation>
+    </message>
+    <message>
+      <location line="+0" />
+      <source>Contacts NO</source>
+      <translation>常开触点</translation>
+    </message>
+    <message>
+      <location line="+0" />
+      <source>Contacts NF</source>
+      <translation>常闭触点</translation>
+    </message>
+    <message>
+      <location line="+3" />
+      <source>(pas de bobine !)</source>
+      <translation>（无线圈！）</translation>
+    </message>
+    <message>
+      <location line="+18" />
+      <source>%1 ligne(s). Double-clic sur une ligne : afficher son folio.</source>
+      <translation>%1 行。双击某行可显示其图页。</translation>
+    </message>
+    <message>
+      <location line="+3" />
+      <source>Exporter le tableau (CSV)…</source>
+      <translation>导出表格 (CSV)…</translation>
+    </message>
+    <message>
+      <location line="+10" />
+      <source>Exporter le tableau</source>
+      <translation>导出表格</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>CSV (*.csv)</source>
+      <translation>CSV (*.csv)</translation>
+    </message>
+    <message>
+      <location line="+18" />
+      <source>Tableau exporté : </source>
+      <translation>已导出表格：</translation>
+    </message>
+  </context>
+  <context>
+    <name>Plc</name>
+    <message>
+      <location filename="plceditor.cpp" line="+54" />
+      <source>Contact à fermeture</source>
+      <translation>常开触点</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Contact à ouverture</source>
+      <translation>常闭触点</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Front montant</source>
+      <translation>上升沿</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Front descendant</source>
+      <translation>下降沿</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <location line="+1703" />
+      <source>Bobine</source>
+      <translation>线圈</translation>
+    </message>
+    <message>
+      <location line="-1702" />
+      <location line="+1703" />
+      <source>Bobine inverse</source>
+      <translation>取反线圈</translation>
+    </message>
+    <message>
+      <location line="-1702" />
+      <location line="+1703" />
+      <source>Bobine Set (mise à 1)</source>
+      <translation>置位线圈（置 1）</translation>
+    </message>
+    <message>
+      <location line="-1702" />
+      <location line="+1703" />
+      <source>Bobine Reset (mise à 0)</source>
+      <translation>复位线圈（置 0）</translation>
+    </message>
+    <message>
+      <location line="-1702" />
+      <source>Temporisateur TON</source>
+      <translation>TON 定时器</translation>
+    </message>
+    <message>
+      <location line="+601" />
+      <source>Variable (mnémonique ou adresse) :</source>
+      <translation>变量（符号或地址）：</translation>
+    </message>
+    <message>
+      <location line="+8" />
+      <source>Consigne (temps) :</source>
+      <translation>预设值（时间）：</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>La sortie du temporisateur se lit avec un contact « %TMn.Q ».</source>
+      <translation>定时器输出用“%TMn.Q”触点读取。</translation>
+    </message>
+    <message>
+      <location line="+653" />
+      <source>  (visualisation dynamique)</source>
+      <translation>  （动态监视）</translation>
+    </message>
+    <message>
+      <location line="+18" />
+      <source>Tâches</source>
+      <translation>任务</translation>
+    </message>
+    <message>
+      <location line="+10" />
+      <source>Objets d'E/S</source>
+      <translation>I/O 对象</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Entrées numériques</source>
+      <translation>数字量输入</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Sorties numériques</source>
+      <translation>数字量输出</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Objets mémoire</source>
+      <translation>存储器对象</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Bits mémoire (%M)</source>
+      <translation>存储位 (%M)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Objets logiciels</source>
+      <translation>软件对象</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Temporisateurs (%TM)</source>
+      <translation>定时器 (%TM)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Étapes Grafcet (%X)</source>
+      <translation>Grafcet 步 (%X)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <location line="+1207" />
+      <source>Liste de symboles</source>
+      <translation>符号表</translation>
+    </message>
+    <message>
+      <location line="-1204" />
+      <source>Outils</source>
+      <translation>工具</translation>
+    </message>
+    <message>
+      <location line="+12" />
+      <source>&lt;b&gt;Table des mnémoniques&lt;/b&gt; - donnez un nom aux entrées, sorties et mémoires (ex. %I0.12 = DCY « Lancement du système »). Les noms s'utilisent ensuite dans le Ladder.</source>
+      <translation>&lt;b&gt;符号表&lt;/b&gt; - 为输入、输出和存储位命名（例如 %I0.12 = DCY“系统启动”）。之后可在梯形图中使用这些名称。</translation>
+    </message>
+    <message>
+      <location line="+3" />
+      <location line="+482" />
+      <source>Adresse</source>
+      <translation>地址</translation>
+    </message>
+    <message>
+      <location line="-482" />
+      <location line="+482" />
+      <source>Symbole</source>
+      <translation>符号</translation>
+    </message>
+    <message>
+      <location line="-482" />
+      <location line="+482" />
+      <location line="+239" />
+      <source>Commentaire</source>
+      <translation>注释</translation>
+    </message>
+    <message>
+      <location line="-714" />
+      <source>Ajouter une mémoire (%M)</source>
+      <translation>添加存储位 (%M)</translation>
+    </message>
+    <message>
+      <location line="+30" />
+      <source>Ajouter une étape</source>
+      <translation>添加步</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <location line="+907" />
+      <source>Supprimer l'étape</source>
+      <translation>删除步</translation>
+    </message>
+    <message>
+      <location line="-906" />
+      <source>Ajouter une transition</source>
+      <translation>添加转换</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <location line="+935" />
+      <source>Supprimer la transition</source>
+      <translation>删除转换</translation>
+    </message>
+    <message>
+      <location line="-934" />
+      <source>Réceptivité…</source>
+      <translation>转换条件…</translation>
+    </message>
+    <message>
+      <location line="+3" />
+      <source>  Double-clic dans une case = nouvelle étape ; tirer du bas d'une étape vers une autre = liaison ; double-clic sur une barre = OU / ET ; clic droit = réglages.</source>
+      <translation>  双击格子 = 新建步；从一个步的底部拖到另一个步 = 连接；双击横线 = 或 / 与；右键 = 设置。</translation>
+    </message>
+    <message>
+      <location line="+21" />
+      <source>&lt;b&gt;Étapes&lt;/b&gt; (N°, initiale, action / commentaire)</source>
+      <translation>&lt;b&gt;步&lt;/b&gt;（编号、初始、动作 / 注释）</translation>
+    </message>
+    <message>
+      <location line="+2" />
+      <source>Initiale</source>
+      <translation>初始</translation>
+    </message>
+    <message>
+      <location line="+0" />
+      <source>Action</source>
+      <translation>动作</translation>
+    </message>
+    <message>
+      <location line="+6" />
+      <source>&lt;b&gt;Transitions&lt;/b&gt; (étapes amont → aval ; « 4, 5 » = ET)</source>
+      <translation>&lt;b&gt;转换&lt;/b&gt;（前级步 → 后级步；“4, 5” = 与）</translation>
+    </message>
+    <message>
+      <location line="+2" />
+      <source>Amont</source>
+      <translation>前级</translation>
+    </message>
+    <message>
+      <location line="+0" />
+      <source>Aval</source>
+      <translation>后级</translation>
+    </message>
+    <message>
+      <location line="+5" />
+      <source>Double-cliquez une transition pour écrire sa réceptivité en Ladder.</source>
+      <translation>双击转换以用梯形图编写其转换条件。</translation>
+    </message>
+    <message>
+      <location line="+110" />
+      <source>OU  (barre simple : une seule branche active)</source>
+      <translation>或  （单横线：仅一个分支有效）</translation>
+    </message>
+    <message>
+      <location line="+0" />
+      <source>ET  (double barre : toutes les branches en même temps)</source>
+      <translation>与  （双横线：所有分支同时）</translation>
+    </message>
+    <message>
+      <location line="+2" />
+      <source>Divergence</source>
+      <translation>分支</translation>
+    </message>
+    <message>
+      <location line="+0" />
+      <source>Convergence</source>
+      <translation>合并</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Type de divergence :</source>
+      <translation>分支类型：</translation>
+    </message>
+    <message>
+      <location line="+0" />
+      <source>Type de convergence :</source>
+      <translation>合并类型：</translation>
+    </message>
+    <message>
+      <location line="+69" />
+      <location line="+552" />
+      <location line="+121" />
+      <source>Étape %1</source>
+      <translation>步 %1</translation>
+    </message>
+    <message>
+      <location line="-673" />
+      <source>Action / commentaire :</source>
+      <translation>动作 / 注释：</translation>
+    </message>
+    <message>
+      <location line="+70" />
+      <source>Ajouter un nouveau réseau</source>
+      <translation>添加新梯级</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Insérer un réseau avant le réseau sélectionné</source>
+      <translation>在所选梯级之前插入梯级</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Supprimer le réseau sélectionné</source>
+      <translation>删除所选梯级</translation>
+    </message>
+    <message>
+      <location line="+3" />
+      <location line="+816" />
+      <source>Supprimer le réseau %1 ?</source>
+      <translation>删除梯级 %1？</translation>
+    </message>
+    <message>
+      <location line="-810" />
+      <source>Copier le réseau sélectionné</source>
+      <translation>复制所选梯级</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Coller le réseau copié après le réseau sélectionné</source>
+      <translation>将复制的梯级粘贴到所选梯级之后</translation>
+    </message>
+    <message>
+      <location line="+4" />
+      <source>Couper les cases sélectionnées</source>
+      <translation>剪切所选格子</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Copier les cases sélectionnées (glisser ou Maj + clic pour en sélectionner plusieurs)</source>
+      <translation>复制所选格子（拖动或 Shift + 单击可多选）</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Coller à partir de la case sélectionnée</source>
+      <translation>从所选格子开始粘贴</translation>
+    </message>
+    <message>
+      <location line="+19" />
+      <source>Sélection</source>
+      <translation>选择</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Dessiner une ligne avec la souris (clic sur le bord droit d'une case = liaison verticale) ou au clavier avec Ctrl + flèches</source>
+      <translation>用鼠标画线（单击格子右边缘 = 竖直连线），或用键盘 Ctrl + 方向键</translation>
+    </message>
+    <message>
+      <location line="+2" />
+      <source>Gomme : efface l'élément ou la liaison cliqués</source>
+      <translation>橡皮擦：删除所单击的元素或连线</translation>
+    </message>
+    <message>
+      <location line="+2" />
+      <source>Contact à fermeture (NO)</source>
+      <translation>常开触点 (NO)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Contact à ouverture (NC)</source>
+      <translation>常闭触点 (NC)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Contact front montant (P)</source>
+      <translation>上升沿触点 (P)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Contact front descendant (N)</source>
+      <translation>下降沿触点 (N)</translation>
+    </message>
+    <message>
+      <location line="+3" />
+      <source>Bloc temporisateur TON (%TMn, sortie %TMn.Q)</source>
+      <translation>TON 定时器块（%TMn，输出 %TMn.Q）</translation>
+    </message>
+    <message>
+      <location line="+8" />
+      <source>Liaison verticale : relie la case sélectionnée à la ligne du dessous (branche parallèle, OU)</source>
+      <translation>竖直连线：将所选格子连到下一行（并联分支，或）</translation>
+    </message>
+    <message>
+      <location line="+2" />
+      <source>Ajouter une ligne (branche parallèle)</source>
+      <translation>添加一行（并联分支）</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Supprimer la dernière ligne</source>
+      <translation>删除最后一行</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Effacer la case sélectionnée (Suppr)</source>
+      <translation>清除所选格子 (Del)</translation>
+    </message>
+    <message>
+      <location line="+14" />
+      <source>Réceptivité : contacts en série = ET, branches en parallèle = OU. La transition est franchie quand le courant arrive sur ENDT et que les étapes amont sont actives.</source>
+      <translation>转换条件：串联触点 = 与，并联分支 = 或。当电流到达 ENDT 且前级步处于活动状态时，转换被触发。</translation>
+    </message>
+    <message>
+      <location line="+14" />
+      <source>← Retour au Grafcet</source>
+      <translation>← 返回 Grafcet</translation>
+    </message>
+    <message>
+      <location line="+15" />
+      <source>&lt;b&gt;Réseaux Ladder&lt;/b&gt; - exécutés à chaque cycle après le Grafcet. Les étapes se lisent avec des contacts %Xn (ex. %X3 active la sortie de l'étape 3). Ctrl + molette : zoom.</source>
+      <translation>&lt;b&gt;梯形图梯级&lt;/b&gt; - 每个周期在 Grafcet 之后执行。步用 %Xn 触点读取（例如 %X3 驱动步 3 的输出）。Ctrl + 滚轮：缩放。</translation>
+    </message>
+    <message>
+      <location line="+19" />
+      <source>Ajouter un réseau</source>
+      <translation>添加梯级</translation>
+    </message>
+    <message>
+      <location line="+28" />
+      <source>Utilisé</source>
+      <translation>已使用</translation>
+    </message>
+    <message>
+      <location line="+9" />
+      <source>Double-cliquez une case Symbole ou Commentaire pour la modifier. « Utilisé » : l'adresse apparaît dans le Grafcet ou le Ladder.</source>
+      <translation>双击“符号”或“注释”单元格可修改。“已使用”：该地址出现在 Grafcet 或梯形图中。</translation>
+    </message>
+    <message>
+      <location line="+6" />
+      <source>Appliquer</source>
+      <translation>应用</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Annuler</source>
+      <translation>取消</translation>
+    </message>
+    <message>
+      <location line="+20" />
+      <source>Visualisation dynamique : étapes actives et contacts passants en vert. Arrêtez la simulation pour modifier le programme.</source>
+      <translation>动态监视：活动步和导通触点显示为绿色。停止仿真后才能修改程序。</translation>
+    </message>
+    <message>
+      <location line="+132" />
+      <source>Mnémoniques (variables)</source>
+      <translation>符号（变量）</translation>
+    </message>
+    <message>
+      <location line="+2" />
+      <source>Tâche maître</source>
+      <translation>主任务</translation>
+    </message>
+    <message>
+      <location line="+7" />
+      <location line="+212" />
+      <source>Étape %1%2</source>
+      <translation>步 %1%2</translation>
+    </message>
+    <message>
+      <location line="-208" />
+      <source>Transitions</source>
+      <translation>转换</translation>
+    </message>
+    <message>
+      <location line="+33" />
+      <source>Tr%1   -   étape(s) %2  →  %3</source>
+      <translation>Tr%1   -   步 %2  →  %3</translation>
+    </message>
+    <message>
+      <location line="+28" />
+      <source>Monter le réseau</source>
+      <translation>上移梯级</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Descendre le réseau</source>
+      <translation>下移梯级</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <location line="+424" />
+      <source>Supprimer le réseau</source>
+      <translation>删除梯级</translation>
+    </message>
+    <message>
+      <location line="-400" />
+      <source>Supprimer ce réseau ?</source>
+      <translation>删除此梯级？</translation>
+    </message>
+    <message>
+      <location line="+69" />
+      <source>Numéro de l'étape :</source>
+      <translation>步编号：</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Étape initiale (active au démarrage de l'automate)</source>
+      <translation>初始步（PLC 启动时激活）</translation>
+    </message>
+    <message>
+      <location line="+5" />
+      <source>Nom / action :</source>
+      <translation>名称 / 动作：</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Dans le Ladder, l'étape se lit avec le contact %X%1.</source>
+      <translation>在梯形图中，用触点 %X%1 读取该步。</translation>
+    </message>
+    <message>
+      <location line="+5" />
+      <source>L'étape %1 existe déjà.</source>
+      <translation>步 %1 已存在。</translation>
+    </message>
+    <message>
+      <location line="+27" />
+      <source>Transition Tr%1</source>
+      <translation>转换 Tr%1</translation>
+    </message>
+    <message>
+      <location line="+3" />
+      <source>Cochez les étapes reliées à la transition. Plusieurs étapes amont = convergence en ET, plusieurs étapes aval = divergence en ET.</source>
+      <translation>勾选与该转换相连的步。多个前级步 = 与合并，多个后级步 = 与分支。</translation>
+    </message>
+    <message>
+      <location line="+20" />
+      <source>Étapes amont</source>
+      <translation>前级步</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Étapes aval</source>
+      <translation>后级步</translation>
+    </message>
+    <message>
+      <location line="+24" />
+      <source>Modifier l'étape %1…</source>
+      <translation>编辑步 %1…</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Accéder au code des actions (Ladder, contacts %X</source>
+      <translation>转到动作代码（梯形图，触点 %X</translation>
+    </message>
+    <message>
+      <location line="+2" />
+      <source>Annuler la définition d'étape initiale</source>
+      <translation>取消初始步设置</translation>
+    </message>
+    <message>
+      <location line="+0" />
+      <source>Définir comme étape initiale</source>
+      <translation>设为初始步</translation>
+    </message>
+    <message>
+      <location line="+5" />
+      <location line="+221" />
+      <source>Couper</source>
+      <translation>剪切</translation>
+    </message>
+    <message>
+      <location line="-220" />
+      <location line="+221" />
+      <source>Copier</source>
+      <translation>复制</translation>
+    </message>
+    <message>
+      <location line="-220" />
+      <location line="+78" />
+      <location line="+144" />
+      <source>Coller</source>
+      <translation>粘贴</translation>
+    </message>
+    <message>
+      <location line="-218" />
+      <source>Insérer une étape au-dessus</source>
+      <translation>在上方插入步</translation>
+    </message>
+    <message>
+      <location line="+6" />
+      <source>Insérer une étape au-dessous</source>
+      <translation>在下方插入步</translation>
+    </message>
+    <message>
+      <location line="+6" />
+      <source>Ajouter une transition en sortie (divergence en OU)…</source>
+      <translation>添加输出转换（或分支）…</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>(nouvelle étape)</source>
+      <translation>（新步）</translation>
+    </message>
+    <message>
+      <location line="+4" />
+      <source>Nouvelle transition</source>
+      <translation>新建转换</translation>
+    </message>
+    <message>
+      <location line="+0" />
+      <source>Depuis l'étape %1, vers :</source>
+      <translation>从步 %1 到：</translation>
+    </message>
+    <message>
+      <location line="+9" />
+      <source>Supprimer l'étape %1 ?</source>
+      <translation>删除步 %1？</translation>
+    </message>
+    <message>
+      <location line="+9" />
+      <source>Accéder au code de la transition Tr%1 (réceptivité)</source>
+      <translation>转到转换 Tr%1 的代码（转换条件）</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Modifier les étapes amont / aval…</source>
+      <translation>编辑前级 / 后级步…</translation>
+    </message>
+    <message>
+      <location line="+2" />
+      <source>Copier le contenu du code de transition</source>
+      <translation>复制转换代码内容</translation>
+    </message>
+    <message>
+      <location line="+3" />
+      <source>Coller le contenu du code de transition</source>
+      <translation>粘贴转换代码内容</translation>
+    </message>
+    <message>
+      <location line="+5" />
+      <source>Insérer une étape au-dessous (après la transition)</source>
+      <translation>在下方插入步（转换之后）</translation>
+    </message>
+    <message>
+      <location line="+10" />
+      <source>Supprimer la transition Tr%1 ?</source>
+      <translation>删除转换 Tr%1？</translation>
+    </message>
+    <message>
+      <location line="+11" />
+      <source>Ajouter une étape ici</source>
+      <translation>在此添加步</translation>
+    </message>
+    <message>
+      <location line="+11" />
+      <source>Ajouter une étape à la suite</source>
+      <translation>在后面添加步</translation>
+    </message>
+    <message>
+      <location line="+6" />
+      <source>Ajouter une étape initiale isolée</source>
+      <translation>添加独立的初始步</translation>
+    </message>
+    <message>
+      <location line="+2" />
+      <source>Replacer automatiquement toutes les étapes</source>
+      <translation>自动重新排列所有步</translation>
+    </message>
+    <message>
+      <location line="+4" />
+      <source>(presse-papiers : un code de transition est copié)</source>
+      <translation>（剪贴板：已复制一段转换代码）</translation>
+    </message>
+    <message>
+      <location line="+131" />
+      <source>Supprimer les éléments sélectionnés</source>
+      <translation>删除所选元素</translation>
+    </message>
+    <message>
+      <location line="+3" />
+      <source>Copier le réseau</source>
+      <translation>复制梯级</translation>
+    </message>
+    <message>
+      <location line="+2" />
+      <source>Coller le réseau (après celui-ci)</source>
+      <translation>粘贴梯级（在此之后）</translation>
+    </message>
+    <message>
+      <location line="+3" />
+      <source>Insérer un réseau avant</source>
+      <translation>在之前插入梯级</translation>
+    </message>
+    <message>
+      <location line="+38" />
+      <source>Propriétés Entrée numérique</source>
+      <translation>数字量输入属性</translation>
+    </message>
+    <message>
+      <location line="+0" />
+      <source>Propriétés Sortie numérique</source>
+      <translation>数字量输出属性</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Propriétés Bits mémoire</source>
+      <translation>存储位属性</translation>
+    </message>
+    <message>
+      <location line="+0" />
+      <source>Propriétés Temporisateurs</source>
+      <translation>定时器属性</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Étapes du Grafcet</source>
+      <translation>Grafcet 步</translation>
+    </message>
+    <message>
+      <location line="+58" />
+      <source>%1 : « %2 » (pas d'espace, pas de %)</source>
+      <translation>%1：“%2”（不能有空格和 %）</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>%1 : « %2 » est déjà le symbole de %3</source>
+      <translation>%1：“%2”已是 %3 的符号</translation>
+    </message>
+    <message>
+      <location line="+4" />
+      <source>Symboles</source>
+      <translation>符号</translation>
+    </message>
+    <message>
+      <location line="+0" />
+      <source>À corriger :
+</source>
+      <translation>需要修正：
+</translation>
+    </message>
+    <message>
+      <location line="+60" />
+      <source>Ajuster</source>
+      <translation>适应窗口</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Afficher tout le Grafcet dans la fenêtre</source>
+      <translation>在窗口中显示整个 Grafcet</translation>
+    </message>
+    <message>
+      <location line="+0" />
+      <source>Afficher toute la largeur des réseaux</source>
+      <translation>显示梯级的全部宽度</translation>
+    </message>
+    <message>
+      <location line="+6" />
+      <source>Dézoomer (Ctrl + molette)</source>
+      <translation>缩小（Ctrl + 滚轮）</translation>
+    </message>
+    <message>
+      <location line="+7" />
+      <source>Zoomer (Ctrl + molette)</source>
+      <translation>放大（Ctrl + 滚轮）</translation>
+    </message>
+  </context>
+  <context>
+    <name>Schema</name>
+    <message>
+      <location filename="schemaview.cpp" line="+86" />
+      <location line="+632" />
+      <location line="+159" />
+      <source>Folio 1</source>
+      <translation>图页 1</translation>
+    </message>
+    <message>
+      <location line="-629" />
+      <location line="+622" />
+      <location filename="schemaview_edit.cpp" line="+394" />
+      <location line="+267" />
+      <source>Folio %1</source>
+      <translation>图页 %1</translation>
+    </message>
+    <message>
+      <location line="+45" />
+      <source>Schéma Voltix</source>
+      <translation>Voltix 图纸</translation>
+    </message>
+    <message>
+      <location line="+546" />
+      <source>%1 net(s)
+
+</source>
+      <translation>%1 个网络
+
+</translation>
+    </message>
+    <message>
+      <location line="+2" />
+      <source>Net %1 : %2
+</source>
+      <translation>网络 %1：%2
+</translation>
+    </message>
+    <message>
+      <location line="+2" />
+      <source>
+Non connectées : %1</source>
+      <translation>
+未连接：%1</translation>
+    </message>
+    <message>
+      <location line="+2" />
+      <source>Netlist (folio courant)</source>
+      <translation>网表（当前图页）</translation>
+    </message>
+    <message>
+      <location line="+28" />
+      <source>Folio %1 : broches non connectées : %2</source>
+      <translation>图页 %1：未连接的引脚：%2</translation>
+    </message>
+    <message>
+      <location line="+17" />
+      <source>Folio %1 : un même net mélange %2.</source>
+      <translation>图页 %1：同一网络混合了 %2。</translation>
+    </message>
+    <message>
+      <location line="+12" />
+      <source>Bobine « %1 » en double.</source>
+      <translation>线圈“%1”重复。</translation>
+    </message>
+    <message>
+      <location line="+14" />
+      <source>Contact sans bobine associée (%1).</source>
+      <translation>触点没有关联的线圈 (%1)。</translation>
+    </message>
+    <message>
+      <location line="+9" />
+      <source>Contact « %1 » : aucun repère « %2 » dans le projet.</source>
+      <translation>触点“%1”：项目中没有标号“%2”。</translation>
+    </message>
+    <message>
+      <location line="+8" />
+      <source>Bobine « %1 » : aucun contact ni pôle de puissance associé.</source>
+      <translation>线圈“%1”：没有关联的触点或主触点。</translation>
+    </message>
+    <message>
+      <location line="+2" />
+      <source>Relais thermique « %1 » : aucun contact thermique associé.</source>
+      <translation>热继电器“%1”：没有关联的热继电器触点。</translation>
+    </message>
+    <message>
+      <location line="+3" />
+      <source>Vérification du projet</source>
+      <translation>项目检查</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Aucun problème détecté.</source>
+      <translation>未发现问题。</translation>
+    </message>
+    <message>
+      <location line="+89" />
+      <location filename="schemaview_sim.cpp" line="+277" />
+      <location line="+6" />
+      <location line="+42" />
+      <location line="+4" />
+      <location line="+21" />
+      <location line="+6" />
+      <location line="+11" />
+      <location line="+7" />
+      <location line="+15" />
+      <location line="+4" />
+      <location line="+5" />
+      <location line="+26" />
+      <location line="+7" />
+      <location line="+12" />
+      <location line="+7" />
+      <location line="+15" />
+      <location line="+4" />
+      <location line="+6" />
+      <location line="+23" />
+      <location line="+8" />
+      <location line="+15" />
+      <location line="+8" />
+      <source>Simulation</source>
+      <translation>仿真</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Le schéma n'a pas de source : rien ne pourra être alimenté.
+
+Ajoutez un symbole « Arrivée réseau » (bibliothèque Sources : L1 L2 L3 N PE), une alimentation ou une batterie, ou un bornier d'arrivée dont un côté est libre.</source>
+      <translation>图纸没有电源：无法给任何元件供电。
+
+请添加“电网进线”符号（电源库：L1 L2 L3 N PE）、电源或电池，或一侧空闲的进线端子排。</translation>
+    </message>
+    <message>
+      <location line="+9" />
+      <source>Simulation en cours : cliquez sur les boutons, commutateurs et disjoncteurs (bleu). Échap pour arrêter.</source>
+      <translation>仿真运行中：单击按钮、选择开关和断路器（蓝色）。按 Esc 停止。</translation>
+    </message>
+    <message>
+      <location line="+25" />
+      <source>Simulation arrêtée.</source>
+      <translation>仿真已停止。</translation>
+    </message>
+    <message>
+      <location line="+33" />
+      <source>Alimentation du schéma</source>
+      <translation>图纸电源</translation>
+    </message>
+    <message>
+      <location line="+3" />
+      <source>&lt;b&gt;Bornes d'arrivée&lt;/b&gt; : le schéma n'a pas de symbole « Arrivée réseau », il est alimenté par ses borniers. Indiquez le potentiel amené sur chaque borne libre d'un côté (comme le réseau du pupitre dans Schémaplic).</source>
+      <translation>&lt;b&gt;进线端子&lt;/b&gt;：图纸没有“电网进线”符号，由端子排供电。请为每个一侧空闲的端子指定所接入的电位（类似 Schémaplic 中的实验台电源）。</translation>
+    </message>
+    <message>
+      <location line="+7" />
+      <source>(non raccordée)</source>
+      <translation>（未接线）</translation>
+    </message>
+    <message>
+      <location line="+7" />
+      <source>Bornier %1, borne %2</source>
+      <translation>端子排 %1，端子 %2</translation>
+    </message>
+    <message>
+      <location line="+4" />
+      <source>Aucun bornier d'arrivée (borne reliée d'un seul côté) n'a été trouvé.</source>
+      <translation>未找到进线端子排（仅一侧接线的端子）。</translation>
+    </message>
+    <message>
+      <location filename="schemaview_edit.cpp" line="-470" />
+      <source>Voltix : %1 symbole(s), %2 fil(s)</source>
+      <translation>Voltix：%1 个符号，%2 根导线</translation>
+    </message>
+    <message>
+      <location line="+3" />
+      <source>Copié : %1 symbole(s), %2 fil(s).</source>
+      <translation>已复制：%1 个符号，%2 根导线。</translation>
+    </message>
+    <message>
+      <location line="+169" />
+      <source>Collé.</source>
+      <translation>已粘贴。</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Collé ; nouveaux repères : %1.</source>
+      <translation>已粘贴；新标号：%1。</translation>
+    </message>
+    <message>
+      <location line="+19" />
+      <source>%1 : cliquez dans le folio pour le placer (Échap pour annuler).</source>
+      <translation>%1：在图页中单击以放置（Esc 取消）。</translation>
+    </message>
+    <message>
+      <location line="+26" />
+      <source> (copie)</source>
+      <translation>（副本）</translation>
+    </message>
+    <message>
+      <location line="+321" />
+      <location line="+34" />
+      <source>Renvoi de folio</source>
+      <translation>图页跳转</translation>
+    </message>
+    <message>
+      <location line="-27" />
+      <source>Nom du signal :</source>
+      <translation>信号名称：</translation>
+    </message>
+    <message>
+      <location line="+2" />
+      <source>Départ (le conducteur quitte ce folio)</source>
+      <translation>去向（导线离开本图页）</translation>
+    </message>
+    <message>
+      <location line="+0" />
+      <source>Arrivée (le conducteur vient d'un autre folio)</source>
+      <translation>来向（导线来自其他图页）</translation>
+    </message>
+    <message>
+      <location line="+2" />
+      <source>Sens :</source>
+      <translation>方向：</translation>
+    </message>
+    <message>
+      <location line="+2" />
+      <source>(aucun : je le placerai moi-même)</source>
+      <translation>（无：我自己放置）</translation>
+    </message>
+    <message>
+      <location line="+3" />
+      <location line="+80" />
+      <source>Folio </source>
+      <translation>图页 </translation>
+    </message>
+    <message>
+      <location line="-79" />
+      <location line="+80" />
+      <source>Nouveau folio</source>
+      <translation>新建图页</translation>
+    </message>
+    <message>
+      <location line="-78" />
+      <source>Faire apparaître dans :</source>
+      <translation>显示在：</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Afficher la référence (folio - colonne) à côté du renvoi</source>
+      <translation>在跳转符号旁显示参考（图页 - 列）</translation>
+    </message>
+    <message>
+      <location line="+3" />
+      <source>Replacer le texte de référence à sa position d'origine</source>
+      <translation>将参考文字复位到原始位置</translation>
+    </message>
+    <message>
+      <location line="+3" />
+      <source>Les renvois de même nom sont reliés électriquement, d'un folio à l'autre. Le texte de référence se déplace à la souris (cliquer-glisser sur le texte).</source>
+      <translation>同名的图页跳转在各图页之间电气相连。参考文字可用鼠标移动（在文字上单击并拖动）。</translation>
+    </message>
+    <message>
+      <location line="+8" />
+      <source>Donnez un nom au signal (par exemple L1, N, 24V, 0V...).</source>
+      <translation>请为信号命名（例如 L1、N、24V、0V...）。</translation>
+    </message>
+    <message>
+      <location line="+29" />
+      <source>Renvoi de folio : cliquez dans le folio. Astuce : sélectionnez d'abord des fils pour leur mettre un renvoi à chacun.</source>
+      <translation>图页跳转：在图页中单击。提示：先选择导线，可为每根导线各放置一个跳转。</translation>
+    </message>
+    <message>
+      <location line="+9" />
+      <source>Renvois de folio sur les fils sélectionnés</source>
+      <translation>为所选导线放置图页跳转</translation>
+    </message>
+    <message>
+      <location line="+3" />
+      <source>%1 fil(s) sélectionné(s). Un renvoi « départ » est posé au bout libre de chaque fil, et un renvoi « arrivée » du même nom dans le folio choisi.</source>
+      <translation>已选择 %1 根导线。在每根导线的空闲端放置“去向”跳转，并在所选图页放置同名的“来向”跳转。</translation>
+    </message>
+    <message>
+      <location line="+3" />
+      <source>Fil</source>
+      <translation>导线</translation>
+    </message>
+    <message>
+      <location line="+0" />
+      <source>Nom du signal</source>
+      <translation>信号名称</translation>
+    </message>
+    <message>
+      <location line="+0" />
+      <source>Faire apparaître dans</source>
+      <translation>显示在</translation>
+    </message>
+    <message>
+      <location line="+16" />
+      <source>(aucun)</source>
+      <translation>（无）</translation>
+    </message>
+    <message>
+      <location line="+14" />
+      <source>Même folio pour tous</source>
+      <translation>全部使用同一图页</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Afficher les références (folio - colonne)</source>
+      <translation>显示参考（图页 - 列）</translation>
+    </message>
+    <message>
+      <location line="+14" />
+      <source>ligne %1 : nom vide</source>
+      <translation>第 %1 行：名称为空</translation>
+    </message>
+    <message>
+      <location line="+2" />
+      <source>lignes %1 et %2 : même nom « %3 » (ces fils seraient reliés entre eux)</source>
+      <translation>第 %1 行和第 %2 行：名称相同“%3”（这些导线会被连在一起）</translation>
+    </message>
+    <message>
+      <location line="+4" />
+      <source>Renvois de folio</source>
+      <translation>图页跳转</translation>
+    </message>
+    <message>
+      <location line="+0" />
+      <source>À corriger :
+</source>
+      <translation>需要修正：
+</translation>
+    </message>
+    <message>
+      <location line="+64" />
+      <source>%1 renvoi(s) posé(s).</source>
+      <translation>已放置 %1 个跳转。</translation>
+    </message>
+    <message>
+      <location line="+2" />
+      <source> Ignoré(s), fil relié aux deux bouts : %1.</source>
+      <translation> 已跳过（导线两端均已连接）：%1。</translation>
+    </message>
+    <message>
+      <location filename="schemaview_sim.cpp" line="-451" />
+      <source>ngspice est introuvable.</source>
+      <translation>找不到 ngspice。</translation>
+    </message>
+    <message>
+      <location line="+5" />
+      <source>Impossible de créer un dossier temporaire.</source>
+      <translation>无法创建临时文件夹。</translation>
+    </message>
+    <message>
+      <location line="+5" />
+      <source>Impossible d'écrire la netlist.</source>
+      <translation>无法写入网表。</translation>
+    </message>
+    <message>
+      <location line="+20" />
+      <source>ngspice n'a pas pu démarrer (bloqué par Windows ou un antivirus ?).</source>
+      <translation>ngspice 无法启动（被 Windows 或杀毒软件阻止？）。</translation>
+    </message>
+    <message>
+      <location line="+4" />
+      <source>ngspice ne répond pas (délai dépassé).</source>
+      <translation>ngspice 无响应（超时）。</translation>
+    </message>
+    <message>
+      <location line="+81" />
+      <source>ampèremètre</source>
+      <translation>电流表</translation>
+    </message>
+    <message>
+      <location line="+0" />
+      <source>voltmètre</source>
+      <translation>电压表</translation>
+    </message>
+    <message>
+      <location line="+12" />
+      <source>Courbes à tracer :</source>
+      <translation>要绘制的曲线：</translation>
+    </message>
+    <message>
+      <location line="+97" />
+      <source>=== Mesures ===
+</source>
+      <translation>=== 测量 ===
+</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>=== Nœuds ===
+</source>
+      <translation>=== 节点 ===
+</translation>
+    </message>
+    <message>
+      <location line="+0" />
+      <source>
+=== Netlist ===
+</source>
+      <translation>
+=== 网表 ===
+</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>
+=== Résultat ngspice ===
+</source>
+      <translation>
+=== ngspice 结果 ===
+</translation>
+    </message>
+    <message>
+      <location line="+3" />
+      <source>Simulation : point de fonctionnement DC</source>
+      <translation>仿真：直流工作点</translation>
+    </message>
+    <message>
+      <location line="+22" />
+      <location line="+69" />
+      <location line="+77" />
+      <source>Aucun nœud à tracer.</source>
+      <translation>没有可绘制的节点。</translation>
+    </message>
+    <message>
+      <location line="-141" />
+      <location line="+44" />
+      <source>Simulation transitoire</source>
+      <translation>瞬态仿真</translation>
+    </message>
+    <message>
+      <location line="-40" />
+      <source>Durée (ex. 5m, 500u) :</source>
+      <translation>时长（例如 5m、500u）：</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Pas (ex. 1u) :</source>
+      <translation>步长（例如 1u）：</translation>
+    </message>
+    <message>
+      <location line="+11" />
+      <location line="+74" />
+      <location line="+74" />
+      <source>Cochez au moins une courbe.</source>
+      <translation>请至少勾选一条曲线。</translation>
+    </message>
+    <message>
+      <location line="-142" />
+      <source>Valeur invalide. Exemples : 5m, 500u, 1u, 0.001</source>
+      <translation>数值无效。示例：5m、500u、1u、0.001</translation>
+    </message>
+    <message>
+      <location line="+18" />
+      <location line="+76" />
+      <location line="+79" />
+      <source>Aucun résultat.
+
+</source>
+      <translation>没有结果。
+
+</translation>
+    </message>
+    <message>
+      <location line="-135" />
+      <source>Le balayage DC a besoin d'une source de tension DC dans le schéma.</source>
+      <translation>直流扫描需要图纸中有直流电压源。</translation>
+    </message>
+    <message>
+      <location line="+9" />
+      <source>Balayage DC</source>
+      <translation>直流扫描</translation>
+    </message>
+    <message>
+      <location line="+7" />
+      <source>Source à faire varier :</source>
+      <translation>要扫描的电源：</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Début (V) :</source>
+      <translation>起始 (V)：</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Fin (V) :</source>
+      <translation>结束 (V)：</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Pas (V) :</source>
+      <translation>步长 (V)：</translation>
+    </message>
+    <message>
+      <location line="+19" />
+      <source>Valeur invalide. Exemples : 0, 5, -2, 0.1 (le pas doit être positif).</source>
+      <translation>数值无效。示例：0、5、-2、0.1（步长必须为正）。</translation>
+    </message>
+    <message>
+      <location line="+22" />
+      <source>Balayage DC : </source>
+      <translation>直流扫描：</translation>
+    </message>
+    <message>
+      <location line="+16" />
+      <source>L'analyse AC a besoin d'une source sinusoïdale : c'est l'entrée du circuit (1 V en AC).</source>
+      <translation>交流分析需要正弦电源：它是电路的输入（1 V 交流）。</translation>
+    </message>
+    <message>
+      <location line="+10" />
+      <source>Analyse AC (Bode)</source>
+      <translation>交流分析（波特图）</translation>
+    </message>
+    <message>
+      <location line="+5" />
+      <source>Fréquence de début (Hz) :</source>
+      <translation>起始频率 (Hz)：</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Fréquence de fin (Hz) :</source>
+      <translation>结束频率 (Hz)：</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Points par décade :</source>
+      <translation>每十倍频程点数：</translation>
+    </message>
+    <message>
+      <location line="+20" />
+      <source>Valeur invalide. Exemples : 10, 100k, 1meg ; points par décade : 20.</source>
+      <translation>数值无效。示例：10、100k、1meg；每十倍频程点数：20。</translation>
+    </message>
+    <message>
+      <location line="+47" />
+      <source>Analyse AC : gain (dB) et phase (°)</source>
+      <translation>交流分析：增益 (dB) 和相位 (°)</translation>
+    </message>
+    <message>
+      <location filename="elecsim.cpp" line="+386" />
+      <source>%1 : position %2</source>
+      <translation>%1：位置 %2</translation>
+    </message>
+    <message>
+      <location line="+6" />
+      <source>%1 enfoncé</source>
+      <translation>%1 已按下</translation>
+    </message>
+    <message>
+      <location line="+4" />
+      <source>actionné</source>
+      <translation>已动作</translation>
+    </message>
+    <message>
+      <location line="+0" />
+      <source>relâché</source>
+      <translation>已释放</translation>
+    </message>
+    <message>
+      <location line="+6" />
+      <source>ouvert</source>
+      <translation>断开</translation>
+    </message>
+    <message>
+      <location line="+0" />
+      <source>fermé</source>
+      <translation>闭合</translation>
+    </message>
+    <message>
+      <location line="+5" />
+      <source>Relais thermique %1 %2</source>
+      <translation>热继电器 %1 %2</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>déclenché (surcharge simulée)</source>
+      <translation>已脱扣（模拟过载）</translation>
+    </message>
+    <message>
+      <location line="+0" />
+      <source>réarmé</source>
+      <translation>已复位</translation>
+    </message>
+    <message>
+      <location line="+264" />
+      <source>Le circuit ne se stabilise pas (relais qui battent) : vérifiez les auto-maintiens et verrouillages.</source>
+      <translation>电路无法稳定（继电器抖动）：请检查自锁和互锁回路。</translation>
+    </message>
+    <message>
+      <location line="+2" />
+      <source>COURT-CIRCUIT : deux potentiels différents sont reliés directement (fils en orange).</source>
+      <translation>短路：两个不同电位被直接相连（橙色导线）。</translation>
+    </message>
+    <message>
+      <location line="+56" />
+      <source>étoile</source>
+      <translation>星形</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>triangle</source>
+      <translation>三角形</translation>
+    </message>
+    <message>
+      <location line="+7" />
+      <source>sens 1</source>
+      <translation>转向 1</translation>
+    </message>
+    <message>
+      <location line="+0" />
+      <source>sens 2</source>
+      <translation>转向 2</translation>
+    </message>
+    <message>
+      <location line="+2" />
+      <source>couplage ?</source>
+      <translation>接法？</translation>
+    </message>
+    <message>
+      <location line="+0" />
+      <source>manque une phase</source>
+      <translation>缺相</translation>
+    </message>
+    <message>
+      <location line="+28" />
+      <source>déclenché</source>
+      <translation>已脱扣</translation>
+    </message>
+    <message>
+      <location line="+12" />
+      <source>ordre des phases !</source>
+      <translation>相序错误！</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>phases OK</source>
+      <translation>相序正常</translation>
+    </message>
+    <message>
+      <location line="+0" />
+      <source>absence de phase</source>
+      <translation>缺相</translation>
+    </message>
+  </context>
+  <context>
+    <name>Voltix</name>
+    <message>
+      <location filename="librarypanel.h" line="+38" />
+      <source>Rechercher un composant…</source>
+      <translation>搜索元件…</translation>
+    </message>
+    <message>
+      <location line="+4" />
+      <source>Afficher tous les modules</source>
+      <translation>显示所有模块</translation>
+    </message>
+    <message>
+      <location filename="catalog.h" line="+257" />
+      <source>Électronique</source>
+      <translation>电子</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Électrotechnique</source>
+      <translation>电工</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Électromagnétique</source>
+      <translation>电磁</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Tous les modules</source>
+      <translation>所有模块</translation>
+    </message>
+    <message>
+      <location filename="welcomepage.h" line="+112" />
+      <source>SÉLECTIONNEZ UN MODULE</source>
+      <translation>请选择模块</translation>
+    </message>
+    <message>
+      <location line="+16" />
+      <source>ÉLECTRONIQUE</source>
+      <translation>电子</translation>
+    </message>
+    <message>
+      <location line="+0" />
+      <source>Circuits, composants et simulation SPICE</source>
+      <translation>电路、元件与 SPICE 仿真</translation>
+    </message>
+    <message>
+      <location line="+2" />
+      <source>ÉLECTROTECHNIQUE</source>
+      <translation>电工</translation>
+    </message>
+    <message>
+      <location line="+0" />
+      <source>Puissance, commande, contacteurs (CEI 60617)</source>
+      <translation>动力、控制、接触器 (IEC 60617)</translation>
+    </message>
+    <message>
+      <location line="+2" />
+      <source>ÉLECTROMAGNÉTIQUE</source>
+      <translation>电磁</translation>
+    </message>
+    <message>
+      <location line="+0" />
+      <source>Bobines et transformateurs</source>
+      <translation>线圈与变压器</translation>
+    </message>
+    <message>
+      <location line="+109" />
+      <source>COMMENCER</source>
+      <translation>开始</translation>
+    </message>
+  </context>
+</TS>

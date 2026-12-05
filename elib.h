@@ -18,6 +18,7 @@
 #include "symbolitem.h"
 
 #include <QFont>
+#include <QLineF>
 #include <QHash>
 #include <QPainter>
 #include <QPolygonF>
@@ -36,10 +37,24 @@ inline const LibSpec *libFind(const QString &id)
 }
 
 // Rôle d'un symbole pour la vérification du projet (bobine, contact, pôles de puissance...)
+// disjoncteurs, disjoncteurs-moteurs, interrupteurs-sectionneurs : maîtres de leurs contacts auxiliaires
+// (un contact dont le champ « Nom » vaut Q1 renvoie au disjoncteur Q1, comme dans WinRelais)
+inline bool isBreakerKind(const QString &kind)
+{
+    if (!kind.startsWith("e_")) return false;
+    const QString id = kind.mid(2);
+    for (const char *p : {"xd_", "dj_", "c60", "dm_", "dmo_", "ms_", "is_", "id_", "pv_dj", "pv_dd", "pv_sec", "ht_dj", "ht_sec"})
+        if (id.startsWith(QLatin1String(p))) return true;
+    return false;
+}
+
 inline QString electroRole(const QString &kind)
 {
-    if (const LibSpec *s = libFind(kind))
-        return QString::fromUtf8(s->role);
+    if (const LibSpec *s = libFind(kind)) {
+        const QString r = QString::fromUtf8(s->role);
+        if (r.isEmpty() && isBreakerKind(kind)) return "breaker";
+        return r;
+    }
     if (kind == "coil" || kind == "relay" || kind == "timer_coil") return "coil";
     if (kind == "thermal_nc") return "thcontact";
     if (kind == "contact_no" || kind == "contact_nc" || kind == "contact_co"
@@ -54,6 +69,8 @@ class LibItem : public SymbolItem
 public:
     explicit LibItem(const LibSpec &s) : m_s(s), m_role(QString::fromUtf8(s.role))
     {
+        if (m_role.isEmpty() && isBreakerKind(QString::fromUtf8(s.id)))
+            m_role = "breaker";
         for (const QString &pp : QString::fromUtf8(s.pins).split(';', Qt::SkipEmptyParts)) {
             const QStringList xy = pp.split(',');
             if (xy.size() == 2)
@@ -120,7 +137,7 @@ public:
     QString role() const { return m_role; }
     QString folder() const { return QString::fromUtf8(m_s.group); }
     bool isSlave() const { return m_role == "contact" || m_role == "thcontact" || m_role == "power"; }
-    bool isMaster() const { return m_role == "coil" || m_role == "thermal"; }
+    bool isMaster() const { return m_role == "coil" || m_role == "thermal" || m_role == "breaker"; }
     QRectF body() const { return m_rect; }
 
     // Champs affichés près du symbole : Nom, Valeur, Champ 3, Champ 4 (ceux dont « Vis. » est coché).
@@ -150,24 +167,37 @@ public:
         return lines;
     }
 
+    // tableau « NO | NC » des références croisées d'un maître (aligné sur la scène, origine = pos())
+    static constexpr qreal kXrefHalf = 70, kXrefRow = 12;
+    QRectF xrefRect() const override
+    {
+        if (!isMaster() || (xrefNo.isEmpty() && xrefNc.isEmpty()))
+            return QRectF();
+        QTransform t;
+        t.rotate(rotation());
+        const QRectF rb = t.mapRect(bodyRect());
+        qreal top = rb.bottom() + 4;
+        if (rb.height() <= rb.width() && labelOff.isNull())
+            top += 15.0 * labelLines().size();          // le texte est déjà sous le symbole
+        const int rows = qMax(xrefNo.size(), xrefNc.size());
+        return QRectF(-kXrefHalf - 30, top, 2 * kXrefHalf + 60, kXrefRow * (rows + 1) + 4).translated(xrefOff);
+    }
+
     void paint(QPainter *p, const QStyleOptionGraphicsItem *o, QWidget *w) override
     {
         SymbolItem::paint(p, o, w);
         if (!isMaster() || (xrefNo.isEmpty() && xrefNc.isEmpty()))
             return;
 
-        // Maître : tableau des références croisées « NO | NC » sous le symbole
-        QTransform t;
-        t.rotate(rotation());
-        const QRectF rb = t.mapRect(bodyRect());
-        qreal top = rb.bottom() + 4;
-        if (rb.height() <= rb.width())
-            top += 15.0 * labelLines().size();          // le texte est déjà sous le symbole
+        // Maître : tableau des références croisées « NO | NC » sous le symbole (déplaçable)
+        const QRectF xr = xrefRect();
+        const qreal top = xr.top();
         const int rows = qMax(xrefNo.size(), xrefNc.size());
-        const qreal rh = 12, half = 62;
+        const qreal rh = kXrefRow, half = kXrefHalf;
 
         p->save();
         p->rotate(-rotation());
+        p->translate(xrefOff.x(), 0);
         QFont f = p->font();
         f.setPixelSize(10);
         p->setFont(f);
@@ -199,7 +229,16 @@ protected:
                 pen.setColor(op.s == "-" || isSelected() ? base.color() : QColor(op.s));
                 p->setPen(pen);
             } else if (op.t == "L") {
-                p->drawLine(QPointF(n(0), n(1)), QPointF(n(2), n(3)));
+                QPointF a(n(0), n(1)), b(n(2), n(3));
+                if (simMode && (simFlags & SimActuated)) {
+                    if (kind() == "e_cs_3p") {         // commutateur 3 positions : seule la lame de la position choisie
+                        const qreal px = simText == "P1" ? -20 : 20;
+                        if (qAbs(a.x() - px) < 0.5 || qAbs(b.x() - px) < 0.5) swingBlade(a, b);
+                    } else {
+                        swingBlade(a, b);             // simulation : lame dessinée dans l'autre position
+                    }
+                }
+                p->drawLine(a, b);
             } else if (op.t == "D" || op.t == "DD" || op.t == "DP") {
                 p->save();
                 QPen dp = pen;
@@ -255,7 +294,73 @@ protected:
         p->setPen(base);
     }
 
+public:
+    // Nom d'une broche : texte du symbole le plus proche (L1, N, A1, 24V, +...), vide sinon
+    QString pinName(int i) const
+    {
+        const QPointF pin = m_pins.value(i);
+        QString best;
+        qreal bd = 26;
+        for (const Op &op : m_ops) {
+            if (!isText(op.t) || op.s.startsWith('$'))
+                continue;
+            const QPointF t(op.v.value(0), op.v.value(1));
+            qreal d = QLineF(pin, t).length();
+            if (op.t == "TL") d = QLineF(pin, t - QPointF(5, 0)).length();
+            if (op.t == "TR") d = QLineF(pin, t + QPointF(6, 0)).length();
+            if (d < bd) { bd = d; best = QString(op.s).replace('_', ' '); }
+        }
+        return best;
+    }
+    QString propValue(const QString &name) const { return prop(name); }
+
+    // Pôle (broches a et b sur une même verticale) : contact dessiné fermé ? found = lame trouvée
+    bool poleDrawnClosed(int a, int b, bool *found = nullptr) const
+    {
+        if (found) *found = false;
+        const QPointF pa = m_pins.value(a), pb = m_pins.value(b);
+        if (qAbs(pa.x() - pb.x()) > 0.5)
+            return false;
+        const qreal x = pa.x(), y0 = qMin(pa.y(), pb.y()), y1 = qMax(pa.y(), pb.y());
+        for (const Op &op : m_ops) {
+            if (op.t != "L")
+                continue;
+            QPointF p1(op.v.value(0), op.v.value(1)), p2(op.v.value(2), op.v.value(3));
+            if (qAbs(p1.x() - p2.x()) < 0.5 || qAbs(p1.y() - p2.y()) < 0.5)
+                continue;                              // trait horizontal ou vertical : pas une lame
+            if (qAbs(p2.x() - x) < 0.5) std::swap(p1, p2);
+            if (qAbs(p1.x() - x) > 0.5 || p1.y() < y0 || p1.y() > y1)
+                continue;
+            if (found) *found = true;
+            return p2.x() > p1.x() + 1;                // lame qui dépasse à droite = contact NF dessiné fermé
+        }
+        return false;
+    }
+
 private:
+    // pivot sur la verticale d'une broche : la lame bascule (ouverte <-> fermée)
+    void swingBlade(QPointF &a, QPointF &b) const
+    {
+        if (qAbs(a.x() - b.x()) < 0.5 || qAbs(a.y() - b.y()) < 0.5)
+            return;
+        bool onPin = false;
+        for (const QPointF &pn : m_pins)
+            if (qAbs(pn.x() - a.x()) < 0.5 || qAbs(pn.x() - b.x()) < 0.5) { onPin = true; break; }
+        if (!onPin)
+            return;
+        QPointF pv = a, tip = b;
+        bool pivotIsA = false;
+        for (const QPointF &pn : m_pins)
+            if (qAbs(pn.x() - a.x()) < 0.5) { pivotIsA = true; break; }
+        if (!pivotIsA) { pv = b; tip = a; }
+        QPointF nt;
+        if (tip.x() < pv.x())                          // dessinée ouverte -> fermée : lame verticale
+            nt = QPointF(pv.x(), tip.y());
+        else                                           // dessinée fermée -> ouverte
+            nt = QPointF(pv.x() - (tip.x() - pv.x()) * 1.15, tip.y() + 6);
+        if (pivotIsA) b = nt; else a = nt;
+    }
+
     struct Op {
         QString t;
         QVector<qreal> v;

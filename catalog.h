@@ -1,4 +1,7 @@
 #pragma once
+#include <QCoreApplication>
+#include <QHash>
+#include <QRegularExpression>
 #include "elib_spec.h"
 #include "elib_data.h"
 #include <QList>
@@ -192,9 +195,52 @@ inline const QList<CatalogEntry> &catalog()
         for (int i = 0; i < kLibCount; ++i)
             v.append({QString::fromUtf8(kLib[i].id), QString::fromUtf8(kLib[i].name),
                       QString::fromUtf8(kLib[i].group), ModElectrotech});
+        // automates programmables (programme Grafcet + Ladder, double-clic pour programmer) et renvois de folio,
+        // rangés à leur place alphabétique dans la liste des groupes (le panneau garde l'ordre du catalogue)
+        auto insertGroup = [&v](const QString &g, const QList<CatalogEntry> &items) {
+            int at = int(v.size());
+            for (int k = 0; k < v.size(); ++k)
+                if (v[k].id.startsWith("e_") && !v[k].group.startsWith('-')
+                    && QString::localeAwareCompare(v[k].group, g) > 0) { at = k; break; }
+            for (int i = int(items.size()) - 1; i >= 0; --i)
+                v.insert(at, items[i]);
+        };
+        insertGroup("Automates programmables", {
+            {"e_plc_16", "Automate 16 E/S (9 E / 7 S relais)", "Automates programmables", ModElectrotech},
+            {"e_plc_24", "Automate 24 E/S (14 E / 10 S relais)", "Automates programmables", ModElectrotech},
+            {"e_plc_40", "Automate 40 E/S (24 E / 16 S relais)", "Automates programmables", ModElectrotech}});
+        insertGroup("Renvois de folio", {
+            {"e_renvoi", "Renvoi de folio", "Renvois de folio", ModElectrotech}});
         return v;
     }();
     return c;
+}
+
+// Nom d'un groupe ou d'un composant de la bibliothèque dans la langue de l'interface (contexte « Lib »).
+// Les repères en fin de nom (bornes 13-14, 3P, + N, NO, NC…) ne se traduisent pas : on les retire un à un
+// jusqu'à trouver une traduction, puis on les remet tels quels (« Contact NO 13-14 » -> « Contact » + « NO 13-14 »).
+inline QString libTr(const QString &s)
+{
+    static QHash<QString, QString> cache;
+    const auto it = cache.constFind(s);
+    if (it != cache.constEnd())
+        return it.value();
+    auto tr = [](const QString &t) { return QCoreApplication::translate("Lib", t.toUtf8().constData()); };
+    QString res = tr(s);
+    if (res == s) {
+        static const QRegularExpression code(R"(^(?=.*\d)[0-9A-Za-z+/\-]+$|^\+$|^(N|Ph|PE|T|NO|NC)$)");
+        const QStringList w = s.split(' ');
+        for (int k = int(w.size()) - 1; k >= 1 && code.match(w[k]).hasMatch(); --k) {
+            const QString head = w.mid(0, k).join(' ');
+            const QString t = tr(head);
+            if (t != head) {
+                res = t + ' ' + w.mid(k).join(' ');
+                break;
+            }
+        }
+    }
+    cache.insert(s, res);
+    return res;
 }
 
 inline QString entryName(const QString &id)
@@ -208,9 +254,9 @@ inline QString entryName(const QString &id)
 inline QString moduleTitle(int m)
 {
     switch (m) {
-    case ModElectronics: return "Électronique";
-    case ModElectrotech: return "Électrotechnique";
-    case ModElectromag:  return "Électromagnétique";
-    default:             return "Tous les modules";
+    case ModElectronics: return QCoreApplication::translate("Voltix", "Électronique");
+    case ModElectrotech: return QCoreApplication::translate("Voltix", "Électrotechnique");
+    case ModElectromag:  return QCoreApplication::translate("Voltix", "Électromagnétique");
+    default:             return QCoreApplication::translate("Voltix", "Tous les modules");
     }
 }

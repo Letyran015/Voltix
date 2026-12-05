@@ -1,4 +1,5 @@
 #include "elib.h"
+#include "catalog.h"
 #include "electrodialog.h"
 #include "schemaview.h"
 #include "symbolitem.h"
@@ -7,9 +8,21 @@
 #include "propertiesdialog.h"
 #include "sheet.h"
 #include "spice.h"
+#include <QCoreApplication>
+#include <QDialog>
+#include <QDialogButtonBox>
+#include <QFormLayout>
+#include <QComboBox>
+#include <QLabel>
+#include <QVBoxLayout>
 #include "core.h"
+#include "elecsim.h"
+#include "plcitem.h"
+#include "plceditor.h"
+#include "foliolink.h"
 
 #include <QTimer>
+#include <QRegularExpression>
 #include <QDate>
 #include <QFile>
 #include <QGraphicsScene>
@@ -70,7 +83,7 @@ SchemaView::SchemaView(QWidget *parent) : QGraphicsView(parent)
     setVerticalScrollBarPolicy(Qt::ScrollBarAlwaysOff);
 
     Folio f;
-    f.title = "Folio 1";
+    f.title = QCoreApplication::translate("Schema", "Folio 1");
     m_folios.append(f);
     ensureSheet();
     m_currentState = serialize();
@@ -107,7 +120,6 @@ void SchemaView::drawJunctions(QPainter *p) const
         }
 
     p->setPen(Qt::NoPen);
-    p->setBrush(QColor(0, 110, 0));
     QList<QPointF> done;
     for (const End &e : std::as_const(ends)) {
         bool junction = false;
@@ -125,7 +137,11 @@ void SchemaView::drawJunctions(QPainter *p) const
             if (QLineF(d, e.pt).length() < 1) { already = true; break; }
         if (already) continue;
         done << e.pt;
-        p->drawEllipse(e.pt, 4.5, 4.5);
+        // point de connexion de la couleur du conducteur (vert pour la terre PE)
+        QColor c = e.w->nature() == "PE" ? QColor(0, 150, 60) : e.w->color();
+        if (e.w->isSelected()) c = QColor(0, 120, 215);
+        p->setBrush(c);
+        p->drawEllipse(e.pt, 4, 4);
     }
 }
 
@@ -214,9 +230,12 @@ void SchemaView::setFolio(int i)
 {
     if (i < 0 || i >= m_folios.size() || i == m_folio)
         return;
-    commit();
+    if (!m_simOn)
+        commit();
     storeCurrent();
     loadFolio(i);
+    if (m_simOn)
+        simRebuild();
     emit foliosChanged();
     emit stateChanged();
 }
@@ -226,7 +245,7 @@ void SchemaView::addFolio()
     commit();
     storeCurrent();
     Folio f;
-    f.title = QString("Folio %1").arg(m_folios.size() + 1);
+    f.title = QString(QCoreApplication::translate("Schema", "Folio %1")).arg(m_folios.size() + 1);
     f.state = emptyState();
     m_folios.append(f);
     m_dirty = true;
@@ -339,6 +358,8 @@ QByteArray SchemaView::serialize() const
         o["y"] = s->pos().y();
         o["rotation"] = s->rotation();
         o["showRef"] = s->showRef;
+        if (!s->labelOff.isNull()) { o["lx"] = s->labelOff.x(); o["ly"] = s->labelOff.y(); }
+        if (!s->xrefOff.isNull()) { o["tx"] = s->xrefOff.x(); o["ty"] = s->xrefOff.y(); }
         QJsonArray pa;
         for (const Prop &pr : std::as_const(s->props)) {
             QJsonObject po;
@@ -436,6 +457,8 @@ bool SchemaView::deserialize(const QByteArray &data, bool recenter)
         s->ref = o["ref"].toString();
         s->index = o["index"].toInt();
         s->showRef = o["showRef"].toBool(s->showRef);
+        s->labelOff = QPointF(o["lx"].toDouble(), o["ly"].toDouble());
+        s->xrefOff = QPointF(o["tx"].toDouble(), o["ty"].toDouble());
         const QJsonArray pa = o["props"].toArray();
         for (const QJsonValue &pv : pa) {
             const QJsonObject po = pv.toObject();
@@ -498,6 +521,10 @@ bool SchemaView::deserialize(const QByteArray &data, bool recenter)
         w->setMark(o["mark"].toString());
         scene()->addItem(w);
         w->setEnds(sa, pa, sb, pb);
+        // symboles dont les broches ont été remises sur la grille (automates, relais de contrôle de phases...) :
+        // les bouts reliés suivent
+        if ((sa && QLineF(sa->pinScene(pa), poly.first()).length() > 0.5) || (sb && QLineF(sb->pinScene(pb), poly.last()).length() > 0.5))
+            w->syncEnds();
     }
 
     updateCrossRefs();
@@ -511,13 +538,23 @@ bool SchemaView::deserialize(const QByteArray &data, bool recenter)
 void SchemaView::updateCrossRefs()
 {
     struct Rec { QString role, kind, ref, bobine; int folio; qreal x; };
+    struct Link { QString name; int folio, index; qreal x; };
     QList<Rec> recs;
+    QList<Link> links;
     for (int f = 0; f < m_folios.size(); ++f) {
         const QByteArray &st = (f == m_folio) ? m_currentState : m_folios[f].state;
         const QJsonArray comps = QJsonDocument::fromJson(st).object()["components"].toArray();
         for (const QJsonValue &v : comps) {
             const QJsonObject o = v.toObject();
             const QString kind = o["kind"].toString();
+            if (kind == "e_renvoi") {
+                QString nm;
+                for (const QJsonValue &pv : o["props"].toArray())
+                    if (pv.toObject()["name"].toString() == "Nom")
+                        nm = pv.toObject()["value"].toString().trimmed();
+                links.append({nm.toUpper(), f, o["index"].toInt(), o["x"].toDouble()});
+                continue;
+            }
             const QString role = electroRole(kind);
             if (role.isEmpty())
                 continue;
@@ -531,19 +568,56 @@ void SchemaView::updateCrossRefs()
     auto where = [this](const Rec &r) {
         return QString("( %1 - %2 )").arg(r.folio + 1, 2, 10, QChar('0')).arg(SheetItem::columnOf(m_pi, r.x));
     };
-    auto isMaster = [](const QString &role) { return role == "coil" || role == "thermal"; };
+    auto isMaster = [](const QString &role) { return role == "coil" || role == "thermal" || role == "breaker"; };
 
     QHash<QString, QString> masterAt;                       // repère -> emplacement du maître
     QHash<QString, QStringList> no, nc;                     // repère du maître -> emplacements des esclaves
     for (const Rec &r : std::as_const(recs))
         if (isMaster(r.role) && !masterAt.contains(r.ref.toLower()))
             masterAt.insert(r.ref.toLower(), where(r));
+    // bornes de chaque contact (13-14, 1-2 / 3-4 / 5-6...) d'après les repères de broches du symbole
+    static QHash<QString, QStringList> pinCache;
+    auto pinsOf = [](const QString &kind) -> QStringList {
+        if (!pinCache.contains(kind)) {
+            QStringList l;
+            if (SymbolItem *t = makeSymbol(kind)) {
+                if (auto *li = dynamic_cast<LibItem *>(t))
+                    for (int i = 0; i < li->pinCount(); ++i)
+                        l << li->pinName(i).trimmed().section('/', 0, 0);   // « 1/L1 » -> « 1 »
+                delete t;
+            }
+            // repères absents du dessin : d'après le nom du symbole (« ..._13_14 »)
+            bool missing = l.isEmpty();
+            for (const QString &n : l) if (n.isEmpty()) missing = true;
+            static const QRegularExpression re("_(\\d+)_(\\d+)$");
+            const auto m = re.match(kind);
+            if (missing && m.hasMatch() && l.size() <= 2) l = QStringList{m.captured(1), m.captured(2)};
+            pinCache.insert(kind, l);
+        }
+        return pinCache.value(kind);
+    };
+    auto compact = [](const Rec &r, const ProjectInfo &pi) {
+        return QString("%1-%2").arg(r.folio + 1, 2, 10, QChar('0')).arg(SheetItem::columnOf(pi, r.x));
+    };
     for (const Rec &r : std::as_const(recs)) {
         if (isMaster(r.role))
             continue;
         const QString key = (r.bobine.isEmpty() ? r.ref : r.bobine).toLower();
-        const QString w = (r.role == "power" ? "P" : "") + where(r);
-        (r.kind.contains("_nc") ? nc : no)[key] << w;
+        const QStringList pins = pinsOf(r.kind);
+        const QString at = compact(r, m_pi);
+        bool allNamed = !pins.isEmpty() && pins.size() % 2 == 0;
+        for (const QString &n : pins) if (n.isEmpty()) allNamed = false;
+        if (!allNamed) {                                     // repli : emplacement seul
+            const QString w = (r.role == "power" ? "P" : "") + where(r);
+            (r.kind.contains("_nc") ? nc : no)[key] << w;
+            continue;
+        }
+        // une ligne par pôle : « 1-2  01-G » ; contacts NF dans la colonne NC
+        for (int i = 0; i + 1 < pins.size(); i += 2) {
+            const QString line = QString("%1-%2  %3").arg(pins[i], pins[i + 1], at);
+            const bool isNc = r.kind.contains("_nc") || (pins[i].endsWith('1') && pins[i + 1].endsWith('2') && r.role != "power");
+            (isNc ? nc : no)[key] << line;
+        }
     }
 
     const QList<QGraphicsItem *> items = scene()->items();
@@ -551,6 +625,20 @@ void SchemaView::updateCrossRefs()
         auto *s = dynamic_cast<SymbolItem *>(it);
         if (!s)
             continue;
+        if (auto *rv = dynamic_cast<FolioLinkItem *>(s)) {    // renvoi : emplacements des autres renvois du même nom
+            QStringList to;
+            const QString nm = rv->name().toUpper();
+            for (const Link &l : std::as_const(links))
+                if (!nm.isEmpty() && l.name == nm && !(l.folio == m_folio && l.index == rv->index))
+                    to << QString("%1 - %2").arg(l.folio + 1, 2, 10, QChar('0')).arg(SheetItem::columnOf(m_pi, l.x));
+            const QString x = to.join(" / ");
+            if (rv->xref != x) {
+                rv->propsChanged();                       // (prépare le changement de géométrie)
+                rv->xref = x;
+                rv->update();
+            }
+            continue;
+        }
         const QString role = electroRole(s->kind());
         QString x;
         QStringList a, b;
@@ -625,8 +713,9 @@ void SchemaView::clearAll()
     m_pi.logo = old.logo;
 
     m_folios.clear();
+    m_simSupply.clear();
     Folio f;
-    f.title = "Folio 1";
+    f.title = QCoreApplication::translate("Schema", "Folio 1");
     f.state = emptyState();
     m_folios.append(f);
     m_folio = 0;
@@ -674,6 +763,12 @@ bool SchemaView::saveToFile(const QString &path)
     QJsonObject root;
     root["format"] = "voltix";
     root["version"] = 2;
+    root["module"] = m_module;
+    if (!m_simSupply.isEmpty()) {
+        QJsonObject sup;
+        for (auto it = m_simSupply.cbegin(); it != m_simSupply.cend(); ++it) sup[it.key()] = it.value();
+        root["simSupply"] = sup;
+    }
     root["project"] = pj;
     root["folios"] = fl;
     root["current"] = m_folio;
@@ -686,6 +781,47 @@ bool SchemaView::saveToFile(const QString &path)
     m_dirty = false;
     emit stateChanged();
     return true;
+}
+
+int SchemaView::fileModule(const QString &path)
+{
+    QFile file(path);
+    if (!file.open(QIODevice::ReadOnly))
+        return 0;
+    const QJsonDocument doc = QJsonDocument::fromJson(file.readAll());
+    if (!doc.isObject() || doc.object()["format"].toString() != "voltix")
+        return 0;
+    const QJsonObject root = doc.object();
+    const int m = root["module"].toInt(0);
+    if (m == ModElectronics || m == ModElectrotech || m == ModElectromag)
+        return m;
+
+    // anciens fichiers sans champ « module » : on regarde les composants
+    QJsonArray comps;
+    if (root.contains("folios")) {
+        for (const QJsonValue &f : root["folios"].toArray())
+            for (const QJsonValue &c : f.toObject()["data"].toObject()["components"].toArray())
+                comps.append(c);
+        if (root["folios"].toArray().size() > 1)
+            return ModElectrotech;                        // plusieurs folios : seul l'électrotechnique en a
+    } else {
+        comps = root["components"].toArray();
+    }
+    int mask = ModAll;
+    for (const QJsonValue &v : comps) {
+        const QString kind = v.toObject()["kind"].toString();
+        if (kind.startsWith("e_"))
+            return ModElectrotech;
+        for (const CatalogEntry &e : catalog())
+            if (e.id == kind && e.modules != 0) {
+                mask &= e.modules;
+                break;
+            }
+    }
+    if (mask & ModElectronics) return ModElectronics;
+    if (mask & ModElectromag) return ModElectromag;
+    if (mask & ModElectrotech) return ModElectrotech;
+    return ModElectronics;
 }
 
 bool SchemaView::loadFromFile(const QString &path)
@@ -701,6 +837,11 @@ bool SchemaView::loadFromFile(const QString &path)
     const QJsonObject root = doc.object();
     if (root["format"].toString() != "voltix")
         return false;
+    m_simSupply.clear();
+    {
+        const QJsonObject sup = root["simSupply"].toObject();
+        for (auto it = sup.begin(); it != sup.end(); ++it) m_simSupply.insert(it.key(), it.value().toString());
+    }
 
     QList<Folio> folios;
     ProjectInfo pi;
@@ -726,14 +867,14 @@ bool SchemaView::loadFromFile(const QString &path)
             QJsonObject data = fo["data"].toObject();
             data["format"] = "voltix";
             Folio f;
-            f.title = fo["title"].toString(QString("Folio %1").arg(folios.size() + 1));
+            f.title = fo["title"].toString(QString(QCoreApplication::translate("Schema", "Folio %1")).arg(folios.size() + 1));
             f.state = QJsonDocument(data).toJson();
             folios.append(f);
         }
         cur = root["current"].toInt(0);
     } else {                                                // ancien format : un seul folio
         Folio f;
-        f.title = "Folio 1";
+        f.title = QCoreApplication::translate("Schema", "Folio 1");
         f.state = raw;
         folios.append(f);
     }
@@ -771,7 +912,7 @@ bool SchemaView::exportPdf(const QString &path)
     w.setPageOrientation(m_pi.portrait ? QPageLayout::Portrait : QPageLayout::Landscape);
     w.setPageMargins(QMarginsF(0, 0, 0, 0));
     w.setResolution(300);
-    w.setTitle(m_pi.title.isEmpty() ? QString("Schéma Voltix") : m_pi.title);
+    w.setTitle(m_pi.title.isEmpty() ? QString(QCoreApplication::translate("Schema", "Schéma Voltix")) : m_pi.title);
     w.setCreator("Voltix");
 
     QPainter painter(&w);
@@ -842,14 +983,83 @@ bool SchemaView::onWire(const QPointF &p) const
 void SchemaView::setWireMode(bool on)
 {
     finishWire();
+    const bool was = m_wireMode;
     m_wireMode = on;
     setDragMode(on ? NoDrag : RubberBandDrag);
     viewport()->setCursor(on ? Qt::CrossCursor : Qt::ArrowCursor);
+    if (was != on)
+        emit wireToolChanged(on);
+}
+
+// texte déplaçable sous le point : 0 = référence d'un renvoi, 1 = repère / valeur, 2 = tableau des contacts
+SymbolItem *SchemaView::textAt(const QPointF &sp, int *what) const
+{
+    if (auto *top = dynamic_cast<SymbolItem *>(itemAt(mapFromScene(sp))))   // le corps d'un symbole passe avant
+        if (top->shape().contains(top->mapFromScene(sp)))
+            return nullptr;
+    const auto all = scene()->items();
+    for (QGraphicsItem *it : all) {
+        auto *s = dynamic_cast<SymbolItem *>(it);
+        if (!s || !s->isVisible()) continue;
+        if (auto *rv = dynamic_cast<FolioLinkItem *>(s)) {
+            if (rv->textVisible() && rv->labelSceneRect().contains(sp)) { *what = 0; return s; }
+            continue;
+        }
+        const QRectF lr = s->labelRect();
+        if (!lr.isNull() && lr.translated(s->pos()).contains(sp)) { *what = 1; return s; }
+        const QRectF xr = s->xrefRect();
+        if (!xr.isNull() && xr.translated(s->pos()).contains(sp)) { *what = 2; return s; }
+    }
+    return nullptr;
+}
+
+void SchemaView::resetTexts()
+{
+    for (QGraphicsItem *it : scene()->selectedItems())
+        if (auto *s = dynamic_cast<SymbolItem *>(it)) {
+            s->setLabelOff(QPointF());
+            s->setXrefOff(QPointF());
+            if (auto *rv = dynamic_cast<FolioLinkItem *>(s)) rv->resetLabelPos();
+        }
+    commit();
+}
+
+void SchemaView::zoomAll()
+{
+    QRectF r;
+    for (QGraphicsItem *it : scene()->items())
+        if (dynamic_cast<SymbolItem *>(it) || dynamic_cast<WireItem *>(it))
+            r |= it->sceneBoundingRect();
+    if (r.isEmpty()) {
+        zoomFit();
+        return;
+    }
+    fitInView(r.adjusted(-40, -40, 40, 40), Qt::KeepAspectRatio);
+}
+
+// broche la plus proche du point cliqué (aimant de 10 px), même hors de la grille
+bool SchemaView::nearPin(const QPointF &p, QPointF &pin) const
+{
+    qreal best = 10.0;
+    bool found = false;
+    for (QGraphicsItem *it : scene()->items(QRectF(p - QPointF(12, 12), QSizeF(24, 24)), Qt::IntersectsItemBoundingRect)) {
+        auto *s = dynamic_cast<SymbolItem *>(it);
+        if (!s) continue;
+        for (int i = 0; i < s->pinCount(); ++i) {
+            if (!s->pinActive(i)) continue;
+            const qreal d = QLineF(s->pinScene(i), p).length();
+            if (d < best) { best = d; pin = s->pinScene(i); found = true; }
+        }
+    }
+    return found;
 }
 
 void SchemaView::wireClick(const QPointF &scenePos)
 {
-    const QPointF p = snap(scenePos);
+    QPointF p = snap(scenePos);
+    QPointF pinPt;
+    if (nearPin(scenePos, pinPt))
+        p = pinPt;
 
     if (!m_current) {
         m_pts.clear();
@@ -931,6 +1141,38 @@ void SchemaView::mousePressEvent(QMouseEvent *e)
         setCursor(Qt::ClosedHandCursor);
         return;
     }
+    if (m_simOn) {                                    // simulation : on manoeuvre, on n'édite pas
+        if (e->button() == Qt::LeftButton) {
+            const QList<QGraphicsItem *> hits = items(e->position().toPoint());
+            for (QGraphicsItem *it : hits)
+                if (auto *s = dynamic_cast<SymbolItem *>(it))
+                    if (s->shape().contains(s->mapFromScene(mapToScene(e->position().toPoint()))) && m_sim->press(s)) {
+                        m_simHeld = true;
+                        break;
+                    }
+        }
+        return;
+    }
+    if (!m_placeKind.isEmpty()) {                     // outil de placement (barre d'outils) : un clic pose
+        const QString kind = m_placeKind;
+        m_placeKind.clear();
+        viewport()->setCursor(Qt::ArrowCursor);
+        if (e->button() != Qt::LeftButton)
+            return;
+        if (SymbolItem *s = makeSymbol(kind)) {
+            s->index = ++m_total;
+            s->ref = s->prefix() + QString::number(++m_counts[s->prefix()]);
+            s->setPos(snap(mapToScene(e->position().toPoint())));
+            scene()->addItem(s);
+            if (auto *rv = dynamic_cast<FolioLinkItem *>(s))
+                if (!editRenvoi(rv, true)) {
+                    delete rv;
+                    return;
+                }
+            commit();
+        }
+        return;
+    }
     if (m_wireMode) {
         if (e->button() == Qt::LeftButton)
             wireClick(mapToScene(e->position().toPoint()));
@@ -938,7 +1180,85 @@ void SchemaView::mousePressEvent(QMouseEvent *e)
             finishWire();
         return;
     }
+    if (e->button() == Qt::LeftButton) {              // textes des symboles : cliquer-glisser pour les déplacer
+        const QPointF sp = mapToScene(e->position().toPoint());
+        int what = -1;
+        if (SymbolItem *s = textAt(sp, &what)) {
+            m_dragSym = s;
+            m_dragWhat = what;
+            m_dragStart = sp;
+            m_dragOrig = what == 0 ? static_cast<FolioLinkItem *>(s)->labelRect().topLeft()
+                         : what == 1 ? s->labelOff : s->xrefOff;
+            viewport()->setCursor(Qt::SizeAllCursor);
+            return;
+        }
+    }
+    // début d'un éventuel déplacement : on note la géométrie de tous les fils (scène) pour garder les noeuds
+    m_wireGeom.clear();
+    if (e->button() == Qt::LeftButton)
+        for (QGraphicsItem *it : scene()->items())
+            if (auto *w = dynamic_cast<WireItem *>(it))
+                m_wireGeom.insert(w, w->points().translated(w->pos()));
     QGraphicsView::mousePressEvent(e);
+}
+
+static bool onPolyline(const QPolygonF &pts, const QPointF &p)
+{
+    for (int i = 0; i + 1 < pts.size(); ++i) {
+        const QPointF a = pts[i], b = pts[i + 1];
+        if (qAbs(a.x() - b.x()) < 0.01 && qAbs(p.x() - a.x()) < 0.6 && p.y() >= qMin(a.y(), b.y()) - 0.6 && p.y() <= qMax(a.y(), b.y()) + 0.6) return true;
+        if (qAbs(a.y() - b.y()) < 0.01 && qAbs(p.y() - a.y()) < 0.6 && p.x() >= qMin(a.x(), b.x()) - 0.6 && p.x() <= qMax(a.x(), b.x()) + 0.6) return true;
+    }
+    return false;
+}
+
+// Après un déplacement à la souris : les noeuds (bouts de fil piqués sur un autre fil) restent raccordés.
+//  - un fil déplacé garde accroché le bout qui était posé sur un fil resté en place ;
+//  - un fil resté en place dont un bout était posé sur un fil déplacé suit ce fil.
+void SchemaView::keepJunctions()
+{
+    if (m_wireGeom.isEmpty()) return;
+    QSet<WireItem *> alive;                           // fils encore présents (un fil a pu être supprimé entre-temps)
+    for (QGraphicsItem *it : scene()->items())
+        if (auto *w = dynamic_cast<WireItem *>(it)) alive.insert(w);
+    for (auto it = m_wireGeom.begin(); it != m_wireGeom.end();)
+        it = alive.contains(it.key()) ? std::next(it) : m_wireGeom.erase(it);
+    QHash<WireItem *, QPointF> delta;
+    for (auto it = m_wireGeom.cbegin(); it != m_wireGeom.cend(); ++it)
+        if (!it.key()->pos().isNull()) delta.insert(it.key(), it.key()->pos());
+    for (auto it = delta.cbegin(); it != delta.cend(); ++it) {
+        WireItem *w = it.key();
+        const QPolygonF old = m_wireGeom.value(w);
+        w->bake();
+        for (int e = 0; e < 2; ++e) {
+            const bool first = e == 0;
+            if (!w->hasFreeEnd(first)) continue;
+            const QPointF p0 = first ? old.first() : old.last();
+            for (auto o = m_wireGeom.cbegin(); o != m_wireGeom.cend(); ++o)
+                if (o.key() != w && !delta.contains(o.key()) && onPolyline(o.value(), p0)) {
+                    w->moveFreeEnd(first, p0);            // le noeud reste sur le fil fixe
+                    break;
+                }
+        }
+    }
+    for (auto it = m_wireGeom.cbegin(); it != m_wireGeom.cend(); ++it) {
+        WireItem *u = it.key();
+        if (delta.contains(u) || u->points().size() < 2) continue;
+        for (int e = 0; e < 2; ++e) {
+            const bool first = e == 0;
+            if (!u->hasFreeEnd(first)) continue;
+            const QPointF p0 = first ? it.value().first() : it.value().last();
+            const QPointF now = first ? u->points().first() : u->points().last();
+            if (QLineF(p0, now).length() > 0.5) continue;  // bout déjà déplacé par ailleurs
+            for (auto m = delta.cbegin(); m != delta.cend(); ++m)
+                if (onPolyline(m_wireGeom.value(m.key()), p0)) {
+                    const QPointF np = p0 + m.value();
+                    if (onPolyline(m.key()->points(), np)) u->moveFreeEnd(first, np);
+                    break;
+                }
+        }
+    }
+    m_wireGeom.clear();
 }
 
 void SchemaView::mouseMoveEvent(QMouseEvent *e)
@@ -951,8 +1271,27 @@ void SchemaView::mouseMoveEvent(QMouseEvent *e)
         verticalScrollBar()->setValue(verticalScrollBar()->value() - d.y());
         return;
     }
+    if (m_dragSym) {
+        const QPointF d = mapToScene(e->position().toPoint()) - m_dragStart;
+        const QPointF o(qRound(m_dragOrig.x() + d.x()), qRound(m_dragOrig.y() + d.y()));
+        if (m_dragWhat == 0) static_cast<FolioLinkItem *>(m_dragSym)->setLabelPos(o);
+        else if (m_dragWhat == 1) m_dragSym->setLabelOff(o);
+        else m_dragSym->setXrefOff(o);
+        return;
+    }
+    if (!m_panning && !m_wireMode && e->buttons() == Qt::NoButton) {   // curseur « déplacer » au-dessus d'un texte
+        int what = -1;
+        const bool onText = textAt(mapToScene(e->position().toPoint()), &what) != nullptr;
+        if (onText != m_hoverText) {
+            m_hoverText = onText;
+            viewport()->setCursor(onText ? Qt::SizeAllCursor : (m_placeKind.isEmpty() ? Qt::ArrowCursor : Qt::CrossCursor));
+        }
+    }
     if (m_wireMode && m_current) {
-        const QPointF p = snap(mapToScene(e->position().toPoint()));
+        QPointF p = snap(mapToScene(e->position().toPoint()));
+        QPointF pin;
+        if (nearPin(mapToScene(e->position().toPoint()), pin))
+            p = pin;
         m_pts.last() = ortho(m_pts[m_pts.size() - 2], p);
         m_current->setPoints(m_pts);
         return;
@@ -967,15 +1306,44 @@ void SchemaView::mouseReleaseEvent(QMouseEvent *e)
         viewport()->setCursor(m_wireMode ? Qt::CrossCursor : Qt::ArrowCursor);
         return;
     }
+    if (m_simOn) {
+        if (m_simHeld) {
+            m_simHeld = false;
+            m_sim->release();
+        }
+        return;
+    }
+    if (m_dragSym) {
+        m_dragSym = nullptr;
+        viewport()->setCursor(Qt::ArrowCursor);
+        m_hoverText = false;
+        commit();
+        return;
+    }
     if (m_wireMode)
         return;
     QGraphicsView::mouseReleaseEvent(e);
+    keepJunctions();                                  // noeuds raccordés (avant de reporter les déplacements)
+    for (QGraphicsItem *it : scene()->items())        // fils déplacés avec la sélection
+        if (auto *w = dynamic_cast<WireItem *>(it)) {
+            w->bake();
+            w->orthogonalize();
+        }
     commit();
 }
 
 void SchemaView::mouseDoubleClickEvent(QMouseEvent *e)
 {
     const QPoint pos = e->position().toPoint();
+    if (m_simOn) {                                    // simulation : double-clic sur un automate = visualisation
+        if (e->button() == Qt::LeftButton) {
+            if (auto *s = dynamic_cast<AutomateItem *>(itemAt(pos)))
+                openPlcEditor(s);
+            else
+                mousePressEvent(e);                   // un double-clic rapide reste deux manoeuvres
+        }
+        return;
+    }
     if (m_wireMode) {
         if (e->button() == Qt::LeftButton)
             wireClick(mapToScene(pos));
@@ -983,7 +1351,21 @@ void SchemaView::mouseDoubleClickEvent(QMouseEvent *e)
     }
     if (e->button() == Qt::LeftButton) {
         QGraphicsItem *hit = itemAt(pos);
+        if (!dynamic_cast<SymbolItem *>(hit)) {         // double-clic sur un texte : propriétés de son symbole
+            int what = -1;
+            if (SymbolItem *s = textAt(mapToScene(pos), &what)) hit = s;
+        }
+        if (auto *rv = dynamic_cast<FolioLinkItem *>(hit)) {
+            editRenvoi(rv, false);
+            commit();
+            return;
+        }
         if (auto *s = dynamic_cast<SymbolItem *>(hit)) {
+            if (dynamic_cast<AutomateItem *>(s)) {          // automate : éditeur de programme
+                openPlcEditor(s);
+                commit();
+                return;
+            }
             if (auto *li = dynamic_cast<LibItem *>(s)) {     // symbole d'électrotechnique : Champs 1 à 4, Broche, Réf. croisée
                 ElectroPropertiesDialog dlg(li, this);
                 dlg.exec();
@@ -1008,6 +1390,11 @@ void SchemaView::mouseDoubleClickEvent(QMouseEvent *e)
             s->ref = s->prefix() + QString::number(++m_counts[s->prefix()]);
             s->setPos(snap(mapToScene(pos)));
             scene()->addItem(s);
+            if (auto *rv = dynamic_cast<FolioLinkItem *>(s))  // renvoi : nom et folio de destination tout de suite
+                if (!editRenvoi(rv, true)) {
+                    delete rv;
+                    return;
+                }
             commit();
         }
         return;
@@ -1017,6 +1404,11 @@ void SchemaView::mouseDoubleClickEvent(QMouseEvent *e)
 
 void SchemaView::keyPressEvent(QKeyEvent *e)
 {
+    if (m_simOn) {                                    // pas d'édition pendant la simulation
+        if (e->key() == Qt::Key_Escape)
+            stopSim();
+        return;
+    }
     if (e->modifiers() & (Qt::ControlModifier | Qt::AltModifier)) {
         QGraphicsView::keyPressEvent(e);
         return;
@@ -1026,19 +1418,18 @@ void SchemaView::keyPressEvent(QKeyEvent *e)
     } else if (e->key() == Qt::Key_N) {
         dumpNets();
     } else if (e->key() == Qt::Key_Escape || e->key() == Qt::Key_Return) {
-        finishWire();
-    } else if (e->key() == Qt::Key_R) {
-        for (QGraphicsItem *it : scene()->selectedItems()) {
-            it->setRotation(it->rotation() + 90);
-            if (auto *s = dynamic_cast<SymbolItem *>(it))
-                s->updateWires();
+        if (!m_placeKind.isEmpty()) {
+            m_placeKind.clear();
+            viewport()->setCursor(m_wireMode ? Qt::CrossCursor : Qt::ArrowCursor);
+        } else if (e->key() == Qt::Key_Escape && m_wireMode && !m_current) {
+            setWireMode(false);                         // Échap sans fil en cours : on quitte l'outil conducteur
+        } else {
+            finishWire();
         }
-        commit();
+    } else if (e->key() == Qt::Key_R) {
+        rotateSelection();
     } else if (e->key() == Qt::Key_Delete) {
-        const auto items = scene()->selectedItems();
-        for (QGraphicsItem *it : items)
-            delete it;
-        commit();
+        deleteSelection();
     } else {
         QGraphicsView::keyPressEvent(e);
     }
@@ -1067,13 +1458,13 @@ void SchemaView::dumpNets()
         }
     }
 
-    QString text = QString("%1 net(s)\n\n").arg(nets.size());
+    QString text = QString(QCoreApplication::translate("Schema", "%1 net(s)\n\n")).arg(nets.size());
     for (auto it = nets.cbegin(); it != nets.cend(); ++it)
-        text += QString("Net %1 : %2\n").arg(it.key()).arg(it.value().join(", "));
+        text += QString(QCoreApplication::translate("Schema", "Net %1 : %2\n")).arg(it.key()).arg(it.value().join(", "));
     if (!floating.isEmpty())
-        text += QString("\nNon connectées : %1").arg(floating.join(", "));
+        text += QString(QCoreApplication::translate("Schema", "\nNon connectées : %1")).arg(floating.join(", "));
 
-    QMessageBox::information(this, "Netlist (folio courant)", text);
+    QMessageBox::information(this, QCoreApplication::translate("Schema", "Netlist (folio courant)"), text);
     schema_free(sc);
 }
 
@@ -1101,7 +1492,7 @@ void SchemaView::verifyElectrical()
                 if (syms[c]->pinActive(i) && schema_pin_net(sc, c, i) < 0)
                     floating << QString("%1.%2").arg(syms[c]->ref).arg(i + 1);
         if (!floating.isEmpty())
-            issues << QString("Folio %1 : broches non connectées : %2").arg(f + 1).arg(floating.join(", "));
+            issues << QString(QCoreApplication::translate("Schema", "Folio %1 : broches non connectées : %2")).arg(f + 1).arg(floating.join(", "));
 
         // un même net ne doit pas mélanger des natures de fils différentes
         QMap<int, QSet<QString>> nat;
@@ -1118,7 +1509,7 @@ void SchemaView::verifyElectrical()
                 for (const QString &n : it.value())
                     lab << wireNatureLabel(n);
                 lab.sort();
-                issues << QString("Folio %1 : un même net mélange %2.").arg(f + 1).arg(lab.join(" et "));
+                issues << QString(QCoreApplication::translate("Schema", "Folio %1 : un même net mélange %2.")).arg(f + 1).arg(lab.join(" et "));
             }
         schema_free(sc);
     });
@@ -1130,7 +1521,7 @@ void SchemaView::verifyElectrical()
         const QString role = electroRole(r.kind);
         if (role == "coil") {
             if (coils.contains(key))
-                issues << QString("Bobine « %1 » en double.").arg(r.ref);
+                issues << QString(QCoreApplication::translate("Schema", "Bobine « %1 » en double.")).arg(r.ref);
             coils << key;
         } else if (role == "thermal") {
             thermals << key;
@@ -1144,7 +1535,7 @@ void SchemaView::verifyElectrical()
         if (role == "power" && key.isEmpty())
             key = r.ref.toLower();                    // anciens contacteurs : même repère que la bobine
         if (key.isEmpty()) {
-            issues << QString("Contact sans bobine associée (%1).").arg(r.ref);
+            issues << QString(QCoreApplication::translate("Schema", "Contact sans bobine associée (%1).")).arg(r.ref);
             continue;
         }
         if (role == "power") {
@@ -1153,7 +1544,7 @@ void SchemaView::verifyElectrical()
         }
         const bool ok = (role == "thcontact") ? thermals.contains(key) : coils.contains(key);
         if (!ok)
-            issues << QString("Contact « %1 » : aucun repère « %2 » dans le projet.")
+            issues << QString(QCoreApplication::translate("Schema", "Contact « %1 » : aucun repère « %2 » dans le projet."))
                           .arg(r.ref, r.bobine);
         used << key;
     }
@@ -1161,12 +1552,216 @@ void SchemaView::verifyElectrical()
         const QString key = r.ref.toLower();
         const QString role = electroRole(r.kind);
         if (role == "coil" && !used.contains(key) && !contactors.contains(key))
-            issues << QString("Bobine « %1 » : aucun contact ni pôle de puissance associé.").arg(r.ref);
+            issues << QString(QCoreApplication::translate("Schema", "Bobine « %1 » : aucun contact ni pôle de puissance associé.")).arg(r.ref);
         if (role == "thermal" && !used.contains(key))
-            issues << QString("Relais thermique « %1 » : aucun contact thermique associé.").arg(r.ref);
+            issues << QString(QCoreApplication::translate("Schema", "Relais thermique « %1 » : aucun contact thermique associé.")).arg(r.ref);
     }
 
-    QMessageBox::information(this, "Vérification du projet",
-                             issues.isEmpty() ? QString("Aucun problème détecté.")
+    QMessageBox::information(this, QCoreApplication::translate("Schema", "Vérification du projet"),
+                             issues.isEmpty() ? QString(QCoreApplication::translate("Schema", "Aucun problème détecté."))
                                               : issues.join("\n"));
+}
+// ------------------------------------------------------------------
+//  Simulation interactive (électrotechnique)
+// ------------------------------------------------------------------
+void SchemaView::simClearTemp()
+{
+    qDeleteAll(m_simTempWires);
+    m_simTempWires.clear();
+    qDeleteAll(m_simTempSyms);
+    m_simTempSyms.clear();
+}
+
+void SchemaView::simRebuild()
+{
+    simClearTemp();
+    QList<ElecSim::Folio> fl;
+    for (int f = 0; f < m_folios.size(); ++f) {
+        ElecSim::Folio fo;
+        if (f == m_folio) {
+            collect(fo.syms, fo.wires);
+            fo.shown = true;
+            for (SymbolItem *s : std::as_const(fo.syms)) {
+                s->setFlag(QGraphicsItem::ItemIsMovable, false);
+                s->setFlag(QGraphicsItem::ItemIsSelectable, false);
+            }
+            for (WireItem *w : std::as_const(fo.wires))
+                w->setFlag(QGraphicsItem::ItemIsSelectable, false);
+        } else {
+            // autres folios : objets temporaires, hors scène (seules comptent les positions)
+            const QJsonObject root = QJsonDocument::fromJson(m_folios[f].state).object();
+            for (const QJsonValue &v : root["components"].toArray()) {
+                const QJsonObject o = v.toObject();
+                SymbolItem *s = makeSymbol(o["kind"].toString());
+                if (!s) continue;
+                s->ref = o["ref"].toString();
+                s->index = o["index"].toInt();
+                for (const QJsonValue &pv : o["props"].toArray()) {
+                    const QJsonObject po = pv.toObject();
+                    for (Prop &pr : s->props)
+                        if (pr.name == po["name"].toString())
+                            pr.value = po["value"].toString();
+                }
+                s->setRotation(o["rotation"].toDouble());
+                s->setPos(o["x"].toDouble(), o["y"].toDouble());
+                m_simTempSyms << s;
+                fo.syms << s;
+            }
+            for (const QJsonValue &v : root["wires"].toArray()) {
+                QPolygonF poly;
+                for (const QJsonValue &pv : v.toObject()["points"].toArray()) {
+                    const QJsonArray xy = pv.toArray();
+                    poly << QPointF(xy.at(0).toDouble(), xy.at(1).toDouble());
+                }
+                if (poly.size() < 2) continue;
+                auto *w = new WireItem;
+                w->setPoints(poly);
+                m_simTempWires << w;
+                fo.wires << w;
+            }
+        }
+        fl << fo;
+    }
+    m_sim->setFolios(fl);
+    viewport()->update();
+}
+
+void SchemaView::startSim()
+{
+    if (m_simOn)
+        return;
+    cancelWire();
+    setWireMode(false);
+    commit();
+    storeCurrent();
+    scene()->clearSelection();
+    if (!m_sim) {
+        m_sim = new ElecSim(this);
+        connect(m_sim, &ElecSim::changed, this, [this] { viewport()->update(); });
+        connect(m_sim, &ElecSim::message, this, &SchemaView::simMessage);
+    }
+    m_simOn = true;
+    setDragMode(NoDrag);
+    simRebuild();
+    m_sim->setSupplyMap(m_simSupply);
+    if (!m_sim->hasSource() && m_simSupply.isEmpty()) {
+        // pas de symbole « Arrivée réseau » : on propose les bornes d'arrivée du bornier
+        if (m_sim->supplyCandidates().isEmpty()) {
+            QMessageBox::information(this, QCoreApplication::translate("Schema", "Simulation"),
+                QCoreApplication::translate("Schema", "Le schéma n'a pas de source : rien ne pourra être alimenté.\n\n"
+                "Ajoutez un symbole « Arrivée réseau » (bibliothèque Sources : L1 L2 L3 N PE), une "
+                "alimentation ou une batterie, ou un bornier d'arrivée dont un côté est libre."));
+        } else {
+            editSimSupply();
+        }
+    }
+    m_sim->start();
+    emit simStateChanged(true);
+    emit simMessage(QCoreApplication::translate("Schema", "Simulation en cours : cliquez sur les boutons, commutateurs et disjoncteurs (bleu). "
+                    "Échap pour arrêter."));
+}
+
+void SchemaView::stopSim()
+{
+    if (!m_simOn)
+        return;
+    m_sim->stop();
+    m_simOn = false;
+    m_simHeld = false;
+    simClearTemp();
+    setDragMode(RubberBandDrag);
+    QList<SymbolItem *> syms;
+    QList<WireItem *> wires;
+    collect(syms, wires);
+    for (SymbolItem *s : std::as_const(syms)) {
+        s->setFlag(QGraphicsItem::ItemIsMovable, true);
+        s->setFlag(QGraphicsItem::ItemIsSelectable, true);
+    }
+    for (WireItem *w : std::as_const(wires))
+        w->setFlag(QGraphicsItem::ItemIsSelectable, true);
+    viewport()->update();
+    commit();                                         // programme d'automate modifié pendant la simulation
+    emit simStateChanged(false);
+    emit simMessage(QCoreApplication::translate("Schema", "Simulation arrêtée."));
+}
+
+void SchemaView::openPlcEditor(SymbolItem *s)
+{
+    auto *pl = dynamic_cast<AutomateItem *>(s);
+    if (!pl)
+        return;
+    PlcRuntime *rt = (m_simOn && m_sim) ? m_sim->plcRuntime(pl->index) : nullptr;
+    PlcEditorDialog dlg(pl, rt, this);
+    if (dlg.exec() == QDialog::Accepted && dlg.modified()) {
+        pl->setProgramText(dlg.programText());
+        if (m_simOn && m_sim)
+            m_sim->reloadPlc(pl->index);
+    }
+}
+
+bool SchemaView::editSimSupply()
+{
+    const bool wasOn = m_simOn;
+    if (!m_sim) {
+        m_sim = new ElecSim(this);
+        connect(m_sim, &ElecSim::changed, this, [this] { viewport()->update(); });
+        connect(m_sim, &ElecSim::message, this, &SchemaView::simMessage);
+    }
+    if (!wasOn) {
+        commit();
+        storeCurrent();
+        m_simOn = true;               // simRebuild gèle les objets : on les rend ensuite
+        simRebuild();
+    }
+    const QList<ElecSim::SupplyTerm> cands = m_sim->supplyCandidates();
+    QDialog d(this);
+    d.setWindowTitle(QCoreApplication::translate("Schema", "Alimentation du schéma"));
+    auto *lay = new QVBoxLayout(&d);
+    auto *info = new QLabel(
+        QCoreApplication::translate("Schema", "<b>Bornes d'arrivée</b> : le schéma n'a pas de symbole « Arrivée réseau », il est alimenté par "
+        "ses borniers. Indiquez le potentiel amené sur chaque borne libre d'un côté "
+        "(comme le réseau du pupitre dans Schémaplic)."));
+    info->setWordWrap(true);
+    lay->addWidget(info);
+    auto *form = new QFormLayout;
+    QList<QPair<QString, QComboBox *>> rows;
+    const QStringList pots = {QCoreApplication::translate("Schema", "(non raccordée)"), "L1", "L2", "L3", "N", "PE", "+24V", "0V"};
+    for (const ElecSim::SupplyTerm &t : cands) {
+        auto *cb = new QComboBox;
+        cb->addItems(pots);
+        QString v = m_simSupply.value(t.key, m_simSupply.isEmpty() ? t.guess : QString());
+        const int idx = pots.indexOf(v);
+        cb->setCurrentIndex(idx > 0 ? idx : 0);
+        form->addRow(QString(QCoreApplication::translate("Schema", "Bornier %1, borne %2")).arg(t.key.section(':', 0, 0), t.key.section(':', 1)), cb);
+        rows << qMakePair(t.key, cb);
+    }
+    if (cands.isEmpty())
+        form->addRow(new QLabel(QCoreApplication::translate("Schema", "Aucun bornier d'arrivée (borne reliée d'un seul côté) n'a été trouvé.")));
+    lay->addLayout(form);
+    auto *bb = new QDialogButtonBox(QDialogButtonBox::Ok | QDialogButtonBox::Cancel);
+    lay->addWidget(bb);
+    connect(bb, &QDialogButtonBox::accepted, &d, &QDialog::accept);
+    connect(bb, &QDialogButtonBox::rejected, &d, &QDialog::reject);
+    const bool ok = d.exec() == QDialog::Accepted;
+    if (ok) {
+        m_simSupply.clear();
+        for (const auto &r : rows)
+            if (r.second->currentIndex() > 0) m_simSupply.insert(r.first, r.second->currentText());
+        m_sim->setSupplyMap(m_simSupply);
+        m_dirty = true;
+        emit stateChanged();
+    }
+    if (!wasOn) {
+        m_simOn = false;
+        simClearTemp();
+        QList<SymbolItem *> syms;
+        QList<WireItem *> wires;
+        collect(syms, wires);
+        for (SymbolItem *s : std::as_const(syms)) {
+            s->setFlag(QGraphicsItem::ItemIsMovable, true);
+            s->setFlag(QGraphicsItem::ItemIsSelectable, true);
+        }
+        for (WireItem *w : std::as_const(wires)) w->setFlag(QGraphicsItem::ItemIsSelectable, true);
+    }
+    return ok;
 }

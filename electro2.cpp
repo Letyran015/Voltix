@@ -1,6 +1,8 @@
 #include "symbolitem.h"
 #include "catalog.h"
 #include "elib.h"
+#include "plcitem.h"
+#include "foliolink.h"
 
 #include <QFont>
 #include <QLineF>
@@ -553,8 +555,12 @@ SymbolItem *makeElectroSymbol2(const QString &k)
             return new PoleDevice(*t, n);
     }
 
+    if (k == "e_renvoi")
+        return new FolioLinkItem;
     if (SymbolItem *ls = makeLibSymbol(k))
         return ls;
+    if (SymbolItem *pl = makePlcSymbol(k))
+        return pl;
 
     if (k == "earth")  return new EarthItem;
     if (k == "psu")    return new PsuItem;

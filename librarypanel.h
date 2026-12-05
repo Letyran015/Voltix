@@ -1,4 +1,5 @@
 #pragma once
+#include <QCoreApplication>
 #include "catalog.h"
 #include "symbolitem.h"
 
@@ -34,11 +35,11 @@ public:
         lay->addWidget(m_title);
 
         m_search = new QLineEdit;
-        m_search->setPlaceholderText("Rechercher un composant…");
+        m_search->setPlaceholderText(QCoreApplication::translate("Voltix", "Rechercher un composant…"));
         m_search->setClearButtonEnabled(true);
         lay->addWidget(m_search);
 
-        m_all = new QCheckBox("Afficher tous les modules");
+        m_all = new QCheckBox(QCoreApplication::translate("Voltix", "Afficher tous les modules"));
         lay->addWidget(m_all);
 
         m_tree = new QTreeWidget;
@@ -124,19 +125,21 @@ private:
                 continue;
             if (!all && m_module == ModElectrotech && !e.id.startsWith("e_"))
                 continue;                                         // électrotechnique : uniquement la bibliothèque normalisée
-            if (!needle.isEmpty() && !e.name.contains(needle, Qt::CaseInsensitive))
+            const QString name = libTr(e.name);            // nom dans la langue de l'interface
+            if (!needle.isEmpty() && !name.contains(needle, Qt::CaseInsensitive)
+                && !e.name.contains(needle, Qt::CaseInsensitive))
                 continue;
 
             QTreeWidgetItem *g = groups.value(e.group);
             if (!g) {
-                g = new QTreeWidgetItem(m_tree, QStringList(e.group));
+                g = new QTreeWidgetItem(m_tree, QStringList(libTr(e.group)));
                 g->setFlags(Qt::ItemIsEnabled);
                 QFont f = g->font(0);
                 f.setBold(true);
                 g->setFont(0, f);
                 groups.insert(e.group, g);
             }
-            auto *it = new QTreeWidgetItem(g, QStringList(e.name));
+            auto *it = new QTreeWidgetItem(g, QStringList(name));
             it->setIcon(0, iconFor(e.id));
             it->setData(0, Qt::UserRole, e.id);
             if (!first) first = it;
@@ -168,4 +171,4 @@ private:
     QTreeWidget *m_tree = nullptr;
     int m_module = ModAll;
     QString m_current;
-};
+};

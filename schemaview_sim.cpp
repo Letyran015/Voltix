@@ -75,17 +75,17 @@ static SpiceRun runNgspice(const QString &net, int timeoutMs)
     SpiceRun r;
     const QString exe = findNgspice();
     if (exe.isEmpty()) {
-        r.err = "ngspice est introuvable.";
+        r.err = QCoreApplication::translate("Schema", "ngspice est introuvable.");
         return r;
     }
     QTemporaryDir dir;
     if (!dir.isValid()) {
-        r.err = "Impossible de créer un dossier temporaire.";
+        r.err = QCoreApplication::translate("Schema", "Impossible de créer un dossier temporaire.");
         return r;
     }
     QFile cir(dir.filePath("circuit.cir"));
     if (!cir.open(QIODevice::WriteOnly | QIODevice::Text)) {
-        r.err = "Impossible d'écrire la netlist.";
+        r.err = QCoreApplication::translate("Schema", "Impossible d'écrire la netlist.");
         return r;
     }
     cir.write(net.toUtf8());
@@ -105,11 +105,11 @@ static SpiceRun runNgspice(const QString &net, int timeoutMs)
     proc.start(exe, {"-b", "-o", "out.log", "circuit.cir"});
     if (!proc.waitForFinished(timeoutMs)) {
         if (proc.error() == QProcess::FailedToStart) {
-            r.err = "ngspice n'a pas pu démarrer (bloqué par Windows ou un antivirus ?).";
+            r.err = QCoreApplication::translate("Schema", "ngspice n'a pas pu démarrer (bloqué par Windows ou un antivirus ?).");
         } else {
             proc.kill();
             proc.waitForFinished(1000);
-            r.err = "ngspice ne répond pas (délai dépassé).";
+            r.err = QCoreApplication::translate("Schema", "ngspice ne répond pas (délai dépassé).");
         }
         return r;
     }
@@ -190,7 +190,7 @@ static QListWidget *addNodeList(QFormLayout *form, const SpiceResult &r)
     for (int i = 0; i < r.meters.size(); ++i) {              // instruments posés sur le schéma
         const SpiceMeter &m = r.meters[i];
         auto *it = new QListWidgetItem(QString("%1   (%2 : %3)").arg(m.label, m.ref,
-                                                                      m.unit == "A" ? "ampèremètre" : "voltmètre"), lw);
+                                                                      m.unit == "A" ? QCoreApplication::translate("Schema", "ampèremètre") : QCoreApplication::translate("Schema", "voltmètre")), lw);
         it->setData(Qt::UserRole, QString("@%1").arg(i));
         it->setFlags(it->flags() | Qt::ItemIsUserCheckable);
         it->setCheckState(Qt::Checked);
@@ -202,7 +202,7 @@ static QListWidget *addNodeList(QFormLayout *form, const SpiceResult &r)
         it->setFlags(it->flags() | Qt::ItemIsUserCheckable);
         it->setCheckState(r.meters.isEmpty() ? Qt::Checked : Qt::Unchecked);
     }
-    form->addRow("Courbes à tracer :", lw);
+    form->addRow(QCoreApplication::translate("Schema", "Courbes à tracer :"), lw);
     return lw;
 }
 
@@ -274,13 +274,13 @@ void SchemaView::simulateDC()
 
     const SpiceResult r = buildNetlist(syms, wires);
     if (!r.error.isEmpty()) {
-        QMessageBox::warning(this, "Simulation", r.error);
+        QMessageBox::warning(this, QCoreApplication::translate("Schema", "Simulation"), r.error);
         return;
     }
 
     const SpiceRun run = runNgspice(r.netlist, 15000);
     if (!run.err.isEmpty()) {
-        QMessageBox::warning(this, "Simulation", run.err);
+        QMessageBox::warning(this, QCoreApplication::translate("Schema", "Simulation"), run.err);
         return;
     }
 
@@ -299,12 +299,12 @@ void SchemaView::simulateDC()
         if (auto *mi = dynamic_cast<MeterItem *>(m.sym)) { mi->reading = shown; mi->update(); }
         mesures += QString("%1 (%2) = %3\n").arg(m.label, m.ref, shown.isEmpty() ? "?" : shown);
     }
-    const QString text = (mesures.isEmpty() ? QString() : "=== Mesures ===\n" + mesures + "\n")
-                         + "=== Nœuds ===\n" + r.legend + "\n=== Netlist ===\n" + r.netlist
-                         + "\n=== Résultat ngspice ===\n" + run.log;
+    const QString text = (mesures.isEmpty() ? QString() : QCoreApplication::translate("Schema", "=== Mesures ===\n") + mesures + "\n")
+                         + QCoreApplication::translate("Schema", "=== Nœuds ===\n") + r.legend + QCoreApplication::translate("Schema", "\n=== Netlist ===\n") + r.netlist
+                         + QCoreApplication::translate("Schema", "\n=== Résultat ngspice ===\n") + run.log;
 
     QDialog dlg(this);
-    dlg.setWindowTitle("Simulation : point de fonctionnement DC");
+    dlg.setWindowTitle(QCoreApplication::translate("Schema", "Simulation : point de fonctionnement DC"));
     dlg.resize(700, 600);
     auto *lay = new QVBoxLayout(&dlg);
     auto *edit = new QPlainTextEdit(text);
@@ -322,21 +322,21 @@ void SchemaView::simulateTran()
 
     const SpiceResult r = buildNetlist(syms, wires);
     if (!r.error.isEmpty()) {
-        QMessageBox::warning(this, "Simulation", r.error);
+        QMessageBox::warning(this, QCoreApplication::translate("Schema", "Simulation"), r.error);
         return;
     }
     if (r.nodes.isEmpty()) {
-        QMessageBox::warning(this, "Simulation", "Aucun nœud à tracer.");
+        QMessageBox::warning(this, QCoreApplication::translate("Schema", "Simulation"), QCoreApplication::translate("Schema", "Aucun nœud à tracer."));
         return;
     }
 
     QDialog pd(this);
-    pd.setWindowTitle("Simulation transitoire");
+    pd.setWindowTitle(QCoreApplication::translate("Schema", "Simulation transitoire"));
     auto *form = new QFormLayout(&pd);
     auto *eStop = new QLineEdit("500u");
     auto *eStep = new QLineEdit("1u");
-    form->addRow("Durée (ex. 5m, 500u) :", eStop);
-    form->addRow("Pas (ex. 1u) :", eStep);
+    form->addRow(QCoreApplication::translate("Schema", "Durée (ex. 5m, 500u) :"), eStop);
+    form->addRow(QCoreApplication::translate("Schema", "Pas (ex. 1u) :"), eStep);
     QListWidget *list = addNodeList(form, r);
     auto *bb = new QDialogButtonBox(QDialogButtonBox::Ok | QDialogButtonBox::Cancel);
     form->addRow(bb);
@@ -347,13 +347,13 @@ void SchemaView::simulateTran()
 
     const QStringList sel = checkedNodes(list);
     if (sel.isEmpty()) {
-        QMessageBox::warning(this, "Simulation", "Cochez au moins une courbe.");
+        QMessageBox::warning(this, QCoreApplication::translate("Schema", "Simulation"), QCoreApplication::translate("Schema", "Cochez au moins une courbe."));
         return;
     }
     const QString stop = eStop->text().trimmed();
     const QString step = eStep->text().trimmed();
     if (!posNumber().match(stop).hasMatch() || !posNumber().match(step).hasMatch()) {
-        QMessageBox::warning(this, "Simulation", "Valeur invalide. Exemples : 5m, 500u, 1u, 0.001");
+        QMessageBox::warning(this, QCoreApplication::translate("Schema", "Simulation"), QCoreApplication::translate("Schema", "Valeur invalide. Exemples : 5m, 500u, 1u, 0.001"));
         return;
     }
 
@@ -364,18 +364,18 @@ void SchemaView::simulateTran()
 
     const SpiceRun run = runNgspice(net, 30000);
     if (!run.err.isEmpty()) {
-        QMessageBox::warning(this, "Simulation", run.err);
+        QMessageBox::warning(this, QCoreApplication::translate("Schema", "Simulation"), run.err);
         return;
     }
 
     QVector<double> t;
     QList<QVector<double>> series;
     if (!parseColumns(run.out, int(pk.vec.size()), t, series)) {
-        QMessageBox::warning(this, "Simulation", "Aucun résultat.\n\n" + run.log.right(800));
+        QMessageBox::warning(this, QCoreApplication::translate("Schema", "Simulation"), QCoreApplication::translate("Schema", "Aucun résultat.\n\n") + run.log.right(800));
         return;
     }
 
-    plotByUnit(this, "Simulation transitoire", "s", t, series, pk);
+    plotByUnit(this, QCoreApplication::translate("Schema", "Simulation transitoire"), "s", t, series, pk);
 }
 
 void SchemaView::simulateSweep()
@@ -386,31 +386,31 @@ void SchemaView::simulateSweep()
 
     const SpiceResult r = buildNetlist(syms, wires);
     if (!r.error.isEmpty()) {
-        QMessageBox::warning(this, "Simulation", r.error);
+        QMessageBox::warning(this, QCoreApplication::translate("Schema", "Simulation"), r.error);
         return;
     }
     if (r.dcNames.isEmpty()) {
-        QMessageBox::warning(this, "Simulation",
-                             "Le balayage DC a besoin d'une source de tension DC dans le schéma.");
+        QMessageBox::warning(this, QCoreApplication::translate("Schema", "Simulation"),
+                             QCoreApplication::translate("Schema", "Le balayage DC a besoin d'une source de tension DC dans le schéma."));
         return;
     }
     if (r.nodes.isEmpty()) {
-        QMessageBox::warning(this, "Simulation", "Aucun nœud à tracer.");
+        QMessageBox::warning(this, QCoreApplication::translate("Schema", "Simulation"), QCoreApplication::translate("Schema", "Aucun nœud à tracer."));
         return;
     }
 
     QDialog pd(this);
-    pd.setWindowTitle("Balayage DC");
+    pd.setWindowTitle(QCoreApplication::translate("Schema", "Balayage DC"));
     auto *form = new QFormLayout(&pd);
     auto *cb = new QComboBox;
     cb->addItems(r.dcRefs);
     auto *eStart = new QLineEdit("0");
     auto *eStop = new QLineEdit("5");
     auto *eStep = new QLineEdit("0.1");
-    form->addRow("Source à faire varier :", cb);
-    form->addRow("Début (V) :", eStart);
-    form->addRow("Fin (V) :", eStop);
-    form->addRow("Pas (V) :", eStep);
+    form->addRow(QCoreApplication::translate("Schema", "Source à faire varier :"), cb);
+    form->addRow(QCoreApplication::translate("Schema", "Début (V) :"), eStart);
+    form->addRow(QCoreApplication::translate("Schema", "Fin (V) :"), eStop);
+    form->addRow(QCoreApplication::translate("Schema", "Pas (V) :"), eStep);
     QListWidget *list = addNodeList(form, r);
     auto *bb = new QDialogButtonBox(QDialogButtonBox::Ok | QDialogButtonBox::Cancel);
     form->addRow(bb);
@@ -421,15 +421,15 @@ void SchemaView::simulateSweep()
 
     const QStringList sel = checkedNodes(list);
     if (sel.isEmpty()) {
-        QMessageBox::warning(this, "Simulation", "Cochez au moins une courbe.");
+        QMessageBox::warning(this, QCoreApplication::translate("Schema", "Simulation"), QCoreApplication::translate("Schema", "Cochez au moins une courbe."));
         return;
     }
     const QString a = eStart->text().trimmed(), b = eStop->text().trimmed(),
         c = eStep->text().trimmed();
     if (!signedNumber().match(a).hasMatch() || !signedNumber().match(b).hasMatch()
         || !posNumber().match(c).hasMatch()) {
-        QMessageBox::warning(this, "Simulation",
-                             "Valeur invalide. Exemples : 0, 5, -2, 0.1 (le pas doit être positif).");
+        QMessageBox::warning(this, QCoreApplication::translate("Schema", "Simulation"),
+                             QCoreApplication::translate("Schema", "Valeur invalide. Exemples : 0, 5, -2, 0.1 (le pas doit être positif)."));
         return;
     }
 
@@ -440,18 +440,18 @@ void SchemaView::simulateSweep()
 
     const SpiceRun run = runNgspice(net, 30000);
     if (!run.err.isEmpty()) {
-        QMessageBox::warning(this, "Simulation", run.err);
+        QMessageBox::warning(this, QCoreApplication::translate("Schema", "Simulation"), run.err);
         return;
     }
 
     QVector<double> x;
     QList<QVector<double>> series;
     if (!parseColumns(run.out, int(pk.vec.size()), x, series)) {
-        QMessageBox::warning(this, "Simulation", "Aucun résultat.\n\n" + run.log.right(800));
+        QMessageBox::warning(this, QCoreApplication::translate("Schema", "Simulation"), QCoreApplication::translate("Schema", "Aucun résultat.\n\n") + run.log.right(800));
         return;
     }
 
-    plotByUnit(this, "Balayage DC : " + cb->currentText(), "V", x, series, pk);
+    plotByUnit(this, QCoreApplication::translate("Schema", "Balayage DC : ") + cb->currentText(), "V", x, series, pk);
 }
 
 void SchemaView::simulateAC()
@@ -462,29 +462,29 @@ void SchemaView::simulateAC()
 
     const SpiceResult r = buildNetlist(syms, wires, true);
     if (!r.error.isEmpty()) {
-        QMessageBox::warning(this, "Simulation", r.error);
+        QMessageBox::warning(this, QCoreApplication::translate("Schema", "Simulation"), r.error);
         return;
     }
     if (!r.hasAc) {
-        QMessageBox::warning(this, "Simulation",
-                             "L'analyse AC a besoin d'une source sinusoïdale : c'est l'entrée du "
-                             "circuit (1 V en AC).");
+        QMessageBox::warning(this, QCoreApplication::translate("Schema", "Simulation"),
+                             QCoreApplication::translate("Schema", "L'analyse AC a besoin d'une source sinusoïdale : c'est l'entrée du "
+                             "circuit (1 V en AC)."));
         return;
     }
     if (r.nodes.isEmpty()) {
-        QMessageBox::warning(this, "Simulation", "Aucun nœud à tracer.");
+        QMessageBox::warning(this, QCoreApplication::translate("Schema", "Simulation"), QCoreApplication::translate("Schema", "Aucun nœud à tracer."));
         return;
     }
 
     QDialog pd(this);
-    pd.setWindowTitle("Analyse AC (Bode)");
+    pd.setWindowTitle(QCoreApplication::translate("Schema", "Analyse AC (Bode)"));
     auto *form = new QFormLayout(&pd);
     auto *eStart = new QLineEdit("10");
     auto *eStop = new QLineEdit("100k");
     auto *ePts = new QLineEdit("20");
-    form->addRow("Fréquence de début (Hz) :", eStart);
-    form->addRow("Fréquence de fin (Hz) :", eStop);
-    form->addRow("Points par décade :", ePts);
+    form->addRow(QCoreApplication::translate("Schema", "Fréquence de début (Hz) :"), eStart);
+    form->addRow(QCoreApplication::translate("Schema", "Fréquence de fin (Hz) :"), eStop);
+    form->addRow(QCoreApplication::translate("Schema", "Points par décade :"), ePts);
     QListWidget *list = addNodeList(form, r);
     auto *bb = new QDialogButtonBox(QDialogButtonBox::Ok | QDialogButtonBox::Cancel);
     form->addRow(bb);
@@ -495,7 +495,7 @@ void SchemaView::simulateAC()
 
     const QStringList sel = checkedNodes(list);
     if (sel.isEmpty()) {
-        QMessageBox::warning(this, "Simulation", "Cochez au moins une courbe.");
+        QMessageBox::warning(this, QCoreApplication::translate("Schema", "Simulation"), QCoreApplication::translate("Schema", "Cochez au moins une courbe."));
         return;
     }
     const QString f1 = eStart->text().trimmed(), f2 = eStop->text().trimmed(),
@@ -503,8 +503,8 @@ void SchemaView::simulateAC()
     static const QRegularExpression integer("^[0-9]{1,4}$");
     if (!posNumber().match(f1).hasMatch() || !posNumber().match(f2).hasMatch()
         || !integer.match(np).hasMatch() || f1 == "0") {
-        QMessageBox::warning(this, "Simulation",
-                             "Valeur invalide. Exemples : 10, 100k, 1meg ; points par décade : 20.");
+        QMessageBox::warning(this, QCoreApplication::translate("Schema", "Simulation"),
+                             QCoreApplication::translate("Schema", "Valeur invalide. Exemples : 10, 100k, 1meg ; points par décade : 20."));
         return;
     }
 
@@ -518,7 +518,7 @@ void SchemaView::simulateAC()
 
     const SpiceRun run = runNgspice(net, 30000);
     if (!run.err.isEmpty()) {
-        QMessageBox::warning(this, "Simulation", run.err);
+        QMessageBox::warning(this, QCoreApplication::translate("Schema", "Simulation"), run.err);
         return;
     }
 
@@ -526,7 +526,7 @@ void SchemaView::simulateAC()
     QList<QVector<double>> raw;
     const int nodes = int(pk.vec.size());
     if (!parseColumns(run.out, 2 * nodes, f, raw)) {
-        QMessageBox::warning(this, "Simulation", "Aucun résultat.\n\n" + run.log.right(800));
+        QMessageBox::warning(this, QCoreApplication::translate("Schema", "Simulation"), QCoreApplication::translate("Schema", "Aucun résultat.\n\n") + run.log.right(800));
         return;
     }
 
@@ -551,5 +551,5 @@ void SchemaView::simulateAC()
     auto *pp = new PlotWidget;
     pp->setAxes("Hz", "°", true, false);
     pp->setData(f, phase, names);
-    showPlots(this, "Analyse AC : gain (dB) et phase (°)", {pg, pp});
+    showPlots(this, QCoreApplication::translate("Schema", "Analyse AC : gain (dB) et phase (°)"), {pg, pp});
 }
