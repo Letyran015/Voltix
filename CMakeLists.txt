@@ -53,6 +53,11 @@ qt_add_executable(Voltix
     schemaview_edit.cpp
 )
 
+# icône de l'application : intégrée à Voltix.exe (Explorateur, barre des tâches, raccourcis)
+if(WIN32)
+    target_sources(Voltix PRIVATE resources/voltix.rc)
+endif()
+
 # images facultatives des cartes d'accueil : resources/electronique.jpg, etc.
 file(GLOB VOLTIX_IMAGES "${CMAKE_SOURCE_DIR}/resources/*.jpg" "${CMAKE_SOURCE_DIR}/resources/*.png")
 if(VOLTIX_IMAGES)

@@ -1,6 +1,7 @@
 #include "mainwindow.h"
 
 #include <QApplication>
+#include <QIcon>
 #include <QLocale>
 #include <QStringList>
 #include <QTranslator>
@@ -12,6 +13,7 @@ int main(int argc, char *argv[])
     QApplication a(argc, argv);
     QCoreApplication::setOrganizationName("Voltix");
     QCoreApplication::setApplicationName("Voltix");
+    QApplication::setWindowIcon(QIcon(":/img/voltix.png"));   // icône des fenêtres (Linux, macOS ; Windows : voltix.rc)
 
     // Langue de l'interface : choisie dans Aide > Langues (français par défaut, langue d'origine du code)
     const QString lang = QSettings().value("ui/lang", "fr").toString();

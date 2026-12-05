@@ -17,6 +17,7 @@ AppVersion={#MyAppVersion}
 AppPublisher=Voltix
 DefaultDirName={autopf}\Voltix
 DefaultGroupName=Voltix
+SetupIconFile=..\resources\voltix.ico
 UninstallDisplayIcon={app}\bin\Voltix.exe
 OutputDir={#OutputDir}
 OutputBaseFilename=Voltix-Setup
@@ -39,13 +40,14 @@ Name: "fileassoc"; Description: "Associer les fichiers .voltix a Voltix"
 Source: "{#SourceDir}\*"; DestDir: "{app}"; Flags: recursesubdirs createallsubdirs ignoreversion
 
 [Icons]
-Name: "{group}\Voltix"; Filename: "{app}\bin\Voltix.exe"
+Name: "{group}\Voltix"; Filename: "{app}\bin\Voltix.exe"; IconFilename: "{app}\bin\Voltix.exe"
 Name: "{group}\Desinstaller Voltix"; Filename: "{uninstallexe}"
-Name: "{autodesktop}\Voltix"; Filename: "{app}\bin\Voltix.exe"; Tasks: desktopicon
+Name: "{autodesktop}\Voltix"; Filename: "{app}\bin\Voltix.exe"; IconFilename: "{app}\bin\Voltix.exe"; Tasks: desktopicon
 
 [Registry]
 Root: HKA; Subkey: "Software\Classes\.voltix\OpenWithProgids"; ValueType: string; ValueName: "Voltix.Schema"; ValueData: ""; Flags: uninsdeletevalue; Tasks: fileassoc
 Root: HKA; Subkey: "Software\Classes\Voltix.Schema"; ValueType: string; ValueName: ""; ValueData: "Schema Voltix"; Flags: uninsdeletekey; Tasks: fileassoc
+Root: HKA; Subkey: "Software\Classes\Voltix.Schema\DefaultIcon"; ValueType: string; ValueName: ""; ValueData: "{app}\bin\Voltix.exe,0"; Tasks: fileassoc
 Root: HKA; Subkey: "Software\Classes\Voltix.Schema\shell\open\command"; ValueType: string; ValueName: ""; ValueData: """{app}\bin\Voltix.exe"" ""%1"""; Tasks: fileassoc
 
 [Run]
