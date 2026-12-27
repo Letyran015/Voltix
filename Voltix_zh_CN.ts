@@ -208,6 +208,7 @@ SERVICE</source>
       <location line="-7" />
       <location line="+221" />
       <location line="+1909" />
+      <location line="+0" />
       <source>ARRET</source>
       <translation>停止</translation>
     </message>
@@ -1730,6 +1731,1704 @@ P &lt; 0：请调换表笔或钳表方向</translation>
       <location line="+1" />
       <source>Glisser d'une douille a une autre = fil. Clic droit sur un fil = le retirer. Double-clic sur un module = reglages. Molette = reglage principal. Pupitre : cliquer sur le sectionneur, les boutons et les commutateurs ; tourner les molettes a la molette de la souris ou en les faisant glisser. Pince wattmetre : cliquer sur HOLD, 1F/3F, Hz, l'afficheur (W, VA, var, PF) et la gachette (sens). Charges : cliquer sur les commutateurs, double-clic = plaques et dessins des couplages.</source>
       <translation>从一个插孔拖到另一个插孔 = 导线。右键单击导线 = 删除。双击模块 = 设置。滚轮 = 主要调节。控制台：单击隔离开关、按钮和选择开关；用鼠标滚轮或拖动来旋转旋钮。功率钳表：单击 HOLD、1F/3F、Hz、显示屏（W、VA、var、PF）和扳机（方向）。负载：单击开关，双击 = 铭牌和接法图。</translation>
+    </message>
+  </context>
+  <context>
+    <name>Em</name>
+    <message>
+      <location filename="emlab_field.cpp" line="+333" />
+      <location filename="emlab_i18n.h" line="+231" />
+      <source>Champs, forces et induction</source>
+      <translation>场、力与感应</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <location filename="emlab_i18n.h" line="+1" />
+      <source>Aimants, boussole et lignes de champ</source>
+      <translation>磁铁、指南针与磁感线</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <location filename="emlab_i18n.h" line="+1" />
+      <source>Champ d'une bobine</source>
+      <translation>线圈的磁场</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <location filename="emlab_i18n.h" line="+1" />
+      <source>Solénoïde et teslamètre</source>
+      <translation>螺线管与特斯拉计</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <location filename="emlab_i18n.h" line="+1" />
+      <source>Force de Lorentz</source>
+      <translation>洛伦兹力</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <location filename="emlab_i18n.h" line="+1" />
+      <source>Spire tournante : flux et f.é.m.</source>
+      <translation>旋转线圈：磁通与电动势</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <location filename="emlab_i18n.h" line="+1" />
+      <source>Théorème de Gauss</source>
+      <translation>高斯定理</translation>
+    </message>
+    <message>
+      <location filename="emlab_i18n.h" line="-230" />
+      <source>Ucond</source>
+      <translation>Uout</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>GBF</source>
+      <translation>信号源</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>← Accueil</source>
+      <translation>← 主页</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Schéma…</source>
+      <translation>原理图…</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Dessiner un schéma avec les symboles du module</source>
+      <translation>用本模块的符号绘制原理图</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Pause</source>
+      <translation>暂停</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Reprendre</source>
+      <translation>继续</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Recommencer</source>
+      <translation>重新开始</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Relever la mesure</source>
+      <translation>记录测量值</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Copier le tableau, à coller dans un tableur ou un compte rendu</source>
+      <translation>复制表格，粘贴到电子表格或报告中</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Effacer</source>
+      <translation>清除</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>À observer</source>
+      <translation>观察要点</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Relevés</source>
+      <translation>记录</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Montage</source>
+      <translation>电路</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Ohmmètre sur la sonde</source>
+      <translation>欧姆表直接测探头</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Pont de Wheatstone</source>
+      <translation>惠斯通电桥</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Pont + amplificateur ×20</source>
+      <translation>电桥 + ×20 放大器</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Sonde placée</source>
+      <translation>探头位置</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>À l'air libre</source>
+      <translation>空气中</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Dans l'eau glacée (0 °C)</source>
+      <translation>冰水中 (0 °C)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Au creux de la main (35 °C)</source>
+      <translation>手心中 (35 °C)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Température réglable</source>
+      <translation>可调温度</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Température de la pièce</source>
+      <translation>室温</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Alimentation U</source>
+      <translation>电源 U</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>main</source>
+      <translation>手</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Sonde Pt100</source>
+      <translation>Pt100 探头</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Temps (s)</source>
+      <translation>时间 (s)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Oscilloscope</source>
+      <translation>示波器</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>&lt;b&gt;TP1.&lt;/b&gt; Relevez R à 0 °C, à l'ambiante et à 35 °C, puis calculez la sensibilité en Ω/°C.&lt;br&gt;&lt;br&gt;Passez au pont : plongez la sonde dans l'eau glacée puis remettez-la à l'air, et mesurez sur la courbe le temps pour atteindre 95 % de la variation.&lt;br&gt;&lt;br&gt;&lt;b&gt;Formules&lt;/b&gt;&lt;br&gt;R(T) ≈ 100·(1 + 0,0039·T)&lt;br&gt;VB = U·R2/(R1+R2)&lt;br&gt;VA = U·Rc/(R1+Rc)&lt;br&gt;UAB = VA − VB</source>
+      <translation>&lt;b&gt;实验 1。&lt;/b&gt;记录 0 °C、室温和 35 °C 时的 R，然后计算灵敏度（Ω/°C）。&lt;br&gt;&lt;br&gt;切换到电桥：把探头放入冰水，再放回空气中，在曲线上测量达到变化量 95 % 所需的时间。&lt;br&gt;&lt;br&gt;&lt;b&gt;公式&lt;/b&gt;&lt;br&gt;R(T) ≈ 100·(1 + 0.0039·T)&lt;br&gt;VB = U·R2/(R1+R2)&lt;br&gt;VA = U·Rc/(R1+Rc)&lt;br&gt;UAB = VA − VB</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Capteur</source>
+      <translation>传感器</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Distance aimant - capteur</source>
+      <translation>磁铁与传感器的距离</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Pôle sud vers le capteur</source>
+      <translation>南极朝向传感器</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Faire vibrer l'aimant</source>
+      <translation>让磁铁振动</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Fréquence du champ (pour le filtre)</source>
+      <translation>磁场频率（用于滤波器）</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Glissez l'aimant à la souris (cm)</source>
+      <translation>用鼠标拖动磁铁 (cm)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Conditionnement : passe-bas inverseur, gain −4, fc = 1200 Hz</source>
+      <translation>信号调理：反相低通，增益 −4，fc = 1200 Hz</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>À %1 Hz : gain = −%2 (une variation de 100 mV donne %3 mV)</source>
+      <translation>%1 Hz 时：增益 = −%2（100 mV 的变化得到 %3 mV）</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Distance (cm)</source>
+      <translation>距离 (cm)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Pôle sud</source>
+      <translation>南极</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Pôle nord</source>
+      <translation>北极</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Pôle</source>
+      <translation>磁极</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>B déduite</source>
+      <translation>推算的 B</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>État</source>
+      <translation>状态</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>saturé</source>
+      <translation>饱和</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>linéaire</source>
+      <translation>线性</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>&lt;b&gt;TP2.&lt;/b&gt; Relevez Vout pour 0 ; 0,5 ; 1 ; 1,5 ; 2 et 2,5 cm, dans les deux sens de l'aimant. Que vaut Vout sans champ (aimant loin) ?&lt;br&gt;&lt;br&gt;Aimant collé : la sortie est &lt;b&gt;saturée&lt;/b&gt;, on ne peut plus mesurer B.&lt;br&gt;&lt;br&gt;&lt;b&gt;Formules&lt;/b&gt;&lt;br&gt;B = (Vout − VQ)/S&lt;br&gt;DRV5053 CA : S = 23 mV/mT, VQ ≈ 1 V&lt;br&gt;SS490 (fiche Honeywell) : VQ = 2,5 V, S = 50, 31,25 ou 25 mV/mT&lt;br&gt;&lt;br&gt;&lt;b&gt;Filtre&lt;/b&gt; : R2/R1 = 4 et fc = 1/(2π·R2·C).&lt;br&gt;&lt;i&gt;Aimant simulé : cylindre de 5 mm × 5 mm, 1,2 T.&lt;/i&gt;</source>
+      <translation>&lt;b&gt;实验 2。&lt;/b&gt;在 0、0.5、1、1.5、2 和 2.5 cm 处记录 Vout，磁铁正反两个方向都要测。没有磁场时（磁铁远离）Vout 是多少？&lt;br&gt;&lt;br&gt;磁铁贴住传感器时，输出&lt;b&gt;饱和&lt;/b&gt;，无法再测量 B。&lt;br&gt;&lt;br&gt;&lt;b&gt;公式&lt;/b&gt;&lt;br&gt;B = (Vout − VQ)/S&lt;br&gt;DRV5053 CA: S = 23 mV/mT, VQ ≈ 1 V&lt;br&gt;SS490（Honeywell 数据手册）：VQ = 2.5 V，S = 50、31.25 或 25 mV/mT&lt;br&gt;&lt;br&gt;&lt;b&gt;滤波器&lt;/b&gt;：R2/R1 = 4，fc = 1/(2π·R2·C)。&lt;br&gt;&lt;i&gt;模拟磁铁：5 mm × 5 mm 圆柱体，1.2 T。&lt;/i&gt;</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Aux bornes de la bobine</source>
+      <translation>线圈两端</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Oscilloscope seul (f.é.m.)</source>
+      <translation>仅示波器（电动势）</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Résistance (courant induit)</source>
+      <translation>电阻（感应电流）</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>2 DEL tête-bêche</source>
+      <translation>2 个反向并联 LED</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Nombre de spires</source>
+      <translation>匝数</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Résistance</source>
+      <translation>电阻</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Pôle nord vers la droite</source>
+      <translation>北极朝右</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Mouvement automatique</source>
+      <translation>自动运动</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Bouger la bobine au lieu de l'aimant</source>
+      <translation>移动线圈而不是磁铁</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Rythme des allers-retours</source>
+      <translation>往复频率</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Remettre l'amplitude maximale à zéro</source>
+      <translation>最大幅值清零</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Bobine : %1 spires</source>
+      <translation>线圈：%1 匝</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Glissez l'aimant ou la bobine à la souris : plus vite, plus de tension.</source>
+      <translation>用鼠标拖动磁铁或线圈：越快，电压越高。</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Courant induit</source>
+      <translation>感应电流</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>f.é.m. induite</source>
+      <translation>感应电动势</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Spires</source>
+      <translation>匝数</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Flux total</source>
+      <translation>总磁通</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>|e| maximale</source>
+      <translation>最大 |e|</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>&lt;b&gt;TP3.&lt;/b&gt; Aimant immobile : aucune tension, même au milieu de la bobine. C'est la &lt;b&gt;variation&lt;/b&gt; du flux qui compte.&lt;br&gt;&lt;br&gt;Retournez l'aimant, changez le sens et la vitesse : notez le signe et l'amplitude de e. Bougez ensuite la bobine : le résultat est le même.&lt;br&gt;&lt;br&gt;Avec les DEL, essayez 200 puis 2000 spires : il faut dépasser environ 2 V pour allumer. L'énergie vient de la main qui déplace l'aimant.&lt;br&gt;&lt;br&gt;&lt;b&gt;Formules&lt;/b&gt;&lt;br&gt;e = −dΦ/dt avec Φ = N·B·S&lt;br&gt;i = e/(R + Rbobine)</source>
+      <translation>&lt;b&gt;实验 3。&lt;/b&gt;磁铁静止时，即使在线圈中央也没有电压。起作用的是磁通的&lt;b&gt;变化&lt;/b&gt;。&lt;br&gt;&lt;br&gt;把磁铁调头，改变方向和速度，记录 e 的符号和幅值。然后改为移动线圈：结果相同。&lt;br&gt;&lt;br&gt;接 LED 时，先试 200 匝再试 2000 匝：需超过约 2 V 才能点亮。能量来自移动磁铁的手。&lt;br&gt;&lt;br&gt;&lt;b&gt;公式&lt;/b&gt;&lt;br&gt;e = −dΦ/dt，其中 Φ = N·B·S&lt;br&gt;i = e/(R + R线圈)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Courant I</source>
+      <translation>电流 I</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Distance fil - boussole</source>
+      <translation>导线与指南针的距离</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Fil au-dessus de la boussole</source>
+      <translation>导线在指南针上方</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Inverser le courant</source>
+      <translation>电流反向</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <location filename="emlab_tp.cpp" line="+288" />
+      <source>N</source>
+      <translation>北</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <location filename="emlab_tp.cpp" line="+0" />
+      <source>E</source>
+      <translation>东</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <location filename="emlab_tp.cpp" line="+0" />
+      <source>S</source>
+      <translation>南</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <location filename="emlab_tp.cpp" line="+0" />
+      <source>O</source>
+      <translation>西</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Composition des champs</source>
+      <translation>磁场的合成</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>gris : Terre, vert : fil, rouge : total</source>
+      <translation>灰：地球，绿：导线，红：合成</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Courant (A)</source>
+      <translation>电流 (A)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Déviation (°)</source>
+      <translation>偏转 (°)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Déviation vers l'est (+) ou l'ouest (−)</source>
+      <translation>向东 (+) 或向西 (−) 偏转</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Champ du fil</source>
+      <translation>导线磁场</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Champ terrestre</source>
+      <translation>地磁场</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Déviation</source>
+      <translation>偏转</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>est</source>
+      <translation>东</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>ouest</source>
+      <translation>西</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>&lt;b&gt;TP4, expérience 1.&lt;/b&gt; Le fil est aligné sur l'axe nord-sud. Sans courant, l'aiguille suit la Terre (47 µT, valeur du TP).&lt;br&gt;&lt;br&gt;Appliquez 1 A, puis de 0,5 à 1,5 A, et inversez le sens. Passez le fil sous la boussole : la déviation s'inverse.&lt;br&gt;&lt;br&gt;&lt;b&gt;Formules&lt;/b&gt;&lt;br&gt;Bfil = µ0·I/(2π·r)&lt;br&gt;tan α = Bfil/BTerre</source>
+      <translation>&lt;b&gt;实验 4，第一部分。&lt;/b&gt;导线沿南北方向放置。没有电流时，指针跟随地磁场（47 µT，实验指导书给出的数值）。&lt;br&gt;&lt;br&gt;先加 1 A，再从 0.5 调到 1.5 A，并反转方向。把导线放到指南针下方：偏转方向相反。&lt;br&gt;&lt;br&gt;&lt;b&gt;公式&lt;/b&gt;&lt;br&gt;B导线 = µ0·I/(2π·r)&lt;br&gt;tan α = B导线/B地球</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Distance aimant - spire</source>
+      <translation>磁铁与线圈的距离</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Pôle nord vers la spire</source>
+      <translation>北极朝向线圈</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>m</source>
+      <translation>m</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Source de courant</source>
+      <translation>电流源</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Pas de force</source>
+      <translation>没有力</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>La spire est repoussée</source>
+      <translation>线圈被排斥</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>La spire est attirée</source>
+      <translation>线圈被吸引</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Pôle face à la spire</source>
+      <translation>朝向线圈的磁极</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Face de la spire côté aimant</source>
+      <translation>线圈靠磁铁一侧的极性</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>&lt;b&gt;TP4, expérience 2.&lt;/b&gt; Parcourue par un courant, la spire se comporte comme un petit aimant avec une face nord et une face sud.&lt;br&gt;&lt;br&gt;Notez si elle est attirée ou repoussée dans les 4 cas (sens du courant × sens de l'aimant), et déduisez-en le sens du champ de la spire avec la règle de la main droite.&lt;br&gt;&lt;br&gt;&lt;b&gt;Formules&lt;/b&gt;&lt;br&gt;Moment magnétique : m = N·I·S&lt;br&gt;F = m·dB/dx : il faut un champ non uniforme.</source>
+      <translation>&lt;b&gt;实验 4，第二部分。&lt;/b&gt;通电的线圈就像一块小磁铁，有北极面和南极面。&lt;br&gt;&lt;br&gt;记录 4 种情况（电流方向 × 磁铁方向）下线圈是被吸引还是被排斥，并用右手定则推出线圈磁场的方向。&lt;br&gt;&lt;br&gt;&lt;b&gt;公式&lt;/b&gt;&lt;br&gt;磁矩：m = N·I·S&lt;br&gt;F = m·dB/dx：磁场必须不均匀。</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Signal du GBF</source>
+      <translation>信号发生器波形</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Triangle</source>
+      <translation>三角波</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Sinus</source>
+      <translation>正弦波</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Carré</source>
+      <translation>方波</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Fréquence</source>
+      <translation>频率</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Amplitude</source>
+      <translation>幅值</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Spires inducteur N1</source>
+      <translation>励磁线圈匝数 N1</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Spires induit N2</source>
+      <translation>感应线圈匝数 N2</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Résistance R</source>
+      <translation>电阻 R</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>gris : inducteur (N1), rouge : induit (N2), vert : B</source>
+      <translation>灰：励磁线圈 (N1)，红：感应线圈 (N2)，绿：B</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Animation ralentie</source>
+      <translation>慢速动画</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Temps (ms)</source>
+      <translation>时间 (ms)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>e2 (mV)  -  VR mis à l'échelle</source>
+      <translation>e2 (mV)  -  VR 已缩放</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>dVR/dt maximale</source>
+      <translation>最大 dVR/dt</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>e2 (½ crête à crête)</source>
+      <translation>e2（½ 峰峰值）</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>&lt;b&gt;TP4, expérience 3.&lt;/b&gt; Un triangle donne un carré, un sinus donne un cosinus : les deux bobines réalisent une &lt;b&gt;dérivation&lt;/b&gt;, avec un signe −.&lt;br&gt;&lt;br&gt;Avec un carré, e2 est une suite de pics très brefs aux changements.&lt;br&gt;&lt;br&gt;&lt;b&gt;Formules&lt;/b&gt;&lt;br&gt;B1 = µ0·N1·i/l1 et i = VR/R&lt;br&gt;e2 = −µ0·N1·N2·S2/(l1·R)·dVR/dt&lt;br&gt;&lt;br&gt;Données : l1 = 20 cm, rayon de l'induit = 1,5 cm. Calculez e2 théorique et comparez au relevé.</source>
+      <translation>&lt;b&gt;实验 4，第三部分。&lt;/b&gt;三角波变方波，正弦变余弦：两个线圈实现&lt;b&gt;微分&lt;/b&gt;运算，并带负号。&lt;br&gt;&lt;br&gt;输入方波时，e2 是出现在跳变处的一串极短尖峰。&lt;br&gt;&lt;br&gt;&lt;b&gt;公式&lt;/b&gt;&lt;br&gt;B1 = µ0·N1·i/l1，i = VR/R&lt;br&gt;e2 = −µ0·N1·N2·S2/(l1·R)·dVR/dt&lt;br&gt;&lt;br&gt;数据：l1 = 20 cm，感应线圈半径 = 1.5 cm。计算 e2 的理论值并与读数比较。</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Fermer le circuit</source>
+      <translation>闭合电路</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Champ de l'aimant B</source>
+      <translation>磁铁磁场 B</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Pôle nord vers le haut</source>
+      <translation>北极朝上</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Remettre la barre au milieu</source>
+      <translation>将导体棒放回中间</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Force trop faible pour vaincre les frottements</source>
+      <translation>力太小，无法克服摩擦</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>La force de Laplace pousse la barre</source>
+      <translation>安培力推动导体棒</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Fermez le circuit pour faire passer le courant</source>
+      <translation>闭合电路使电流通过</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Position de la barre (cm)</source>
+      <translation>导体棒位置 (cm)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Sens</source>
+      <translation>方向</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>vers la droite</source>
+      <translation>向右</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>vers la gauche</source>
+      <translation>向左</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>&lt;b&gt;TP5, expérience 1.&lt;/b&gt; Essayez les 4 cas : deux sens du courant, deux sens de l'aimant. Inverser les deux à la fois ne change pas la force.&lt;br&gt;&lt;br&gt;&lt;b&gt;Main droite&lt;/b&gt; : pouce = I, index = B, majeur = F.&lt;br&gt;&lt;br&gt;&lt;b&gt;Formules&lt;/b&gt;&lt;br&gt;dF = I·dl ∧ B, donc ici F = I·l·B&lt;br&gt;Données : écart entre les rails l = 6 cm, barre de 8 g.</source>
+      <translation>&lt;b&gt;实验 5，第一部分。&lt;/b&gt;尝试 4 种情况：两个电流方向、两个磁铁方向。两者同时反转时，力不变。&lt;br&gt;&lt;br&gt;&lt;b&gt;右手&lt;/b&gt;：拇指 = I，食指 = B，中指 = F。&lt;br&gt;&lt;br&gt;&lt;b&gt;公式&lt;/b&gt;&lt;br&gt;dF = I·dl ∧ B，所以这里 F = I·l·B&lt;br&gt;数据：导轨间距 l = 6 cm，导体棒 8 g。</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Aimant</source>
+      <translation>磁铁</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Cube (0,95 g)</source>
+      <translation>立方体 (0.95 g)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Cylindre (1,26 g)</source>
+      <translation>圆柱体 (1.26 g)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Tube</source>
+      <translation>管子</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Étroit (1,035 m)</source>
+      <translation>细管 (1.035 m)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Large (1,345 m)</source>
+      <translation>粗管 (1.345 m)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Matière du tube</source>
+      <translation>管子材料</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Cuivre</source>
+      <translation>铜</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Aluminium</source>
+      <translation>铝</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Plastique (isolant)</source>
+      <translation>塑料（绝缘体）</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Lâcher l'aimant</source>
+      <translation>释放磁铁</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Remettre en haut</source>
+      <translation>放回顶部</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Chute libre</source>
+      <translation>自由落体</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Dans le tube</source>
+      <translation>在管中</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Chute libre : %1</source>
+      <translation>自由落体：%1</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Distance parcourue (cm)</source>
+      <translation>下落距离 (cm)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Lâchez l'aimant pour tracer sa chute</source>
+      <translation>释放磁铁以绘制下落曲线</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>cylindre</source>
+      <translation>圆柱体</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>cube</source>
+      <translation>立方体</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Longueur</source>
+      <translation>长度</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Durée dans le tube</source>
+      <translation>管中时间</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Durée en chute libre</source>
+      <translation>自由落体时间</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>&lt;b&gt;TP5, expérience 2.&lt;/b&gt; Relevez la durée dans les 4 cas (2 aimants × 2 tubes). Essayez aussi le tube en plastique : sans courant induit, pas de freinage.&lt;br&gt;&lt;br&gt;L'aimant qui tombe fait varier le flux dans le tube : des &lt;b&gt;courants de Foucault&lt;/b&gt; apparaissent et s'opposent à la chute (loi de Lenz).&lt;br&gt;&lt;br&gt;&lt;b&gt;Formules&lt;/b&gt;&lt;br&gt;Chute libre : t = √(2·h/g)&lt;br&gt;Vitesse limite : m·g = α·v, donc α = m·g·t/h&lt;br&gt;&lt;br&gt;&lt;i&gt;Le TP ne donne ni le diamètre ni l'épaisseur des tubes : on prend 10 et 14 mm intérieurs et 1 mm d'épaisseur. Vos durées réelles peuvent différer.&lt;/i&gt;</source>
+      <translation>&lt;b&gt;实验 5，第二部分。&lt;/b&gt;记录 4 种情况（2 块磁铁 × 2 根管子）的时间。再试试塑料管：没有感应电流，就没有制动。&lt;br&gt;&lt;br&gt;下落的磁铁使管中的磁通变化：产生&lt;b&gt;涡流&lt;/b&gt;，阻碍下落（楞次定律）。&lt;br&gt;&lt;br&gt;&lt;b&gt;公式&lt;/b&gt;&lt;br&gt;自由落体：t = √(2·h/g)&lt;br&gt;极限速度：m·g = α·v，所以 α = m·g·t/h&lt;br&gt;&lt;br&gt;&lt;i&gt;实验指导书没有给出管子的直径和壁厚：这里假设内径为 10 和 14 mm，壁厚 1 mm。您的实际时间可能不同。&lt;/i&gt;</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <location filename="emlab_tp.cpp" line="+294" />
+      <source>TP de physique appliquée</source>
+      <translation>应用物理实验</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <location filename="emlab_tp.cpp" line="+1" />
+      <source>TP1 - Sonde Pt100 et pont de Wheatstone</source>
+      <translation>实验 1 - Pt100 探头与惠斯通电桥</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <location filename="emlab_tp.cpp" line="+1" />
+      <source>TP2 - Capteur à effet Hall</source>
+      <translation>实验 2 - 霍尔效应传感器</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <location filename="emlab_tp.cpp" line="+1" />
+      <source>TP3 - Loi de Lenz-Faraday</source>
+      <translation>实验 3 - 楞次-法拉第定律</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <location filename="emlab_tp.cpp" line="+1" />
+      <source>TP4 - Expérience d'Œrsted</source>
+      <translation>实验 4 - 奥斯特实验</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <location filename="emlab_tp.cpp" line="+1" />
+      <source>TP4 - Spire suspendue et aimant</source>
+      <translation>实验 4 - 悬挂线圈与磁铁</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <location filename="emlab_tp.cpp" line="+1" />
+      <source>TP4 - Deux bobines concentriques</source>
+      <translation>实验 4 - 两个同心线圈</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <location filename="emlab_tp.cpp" line="+1" />
+      <source>TP5 - Rails de Laplace</source>
+      <translation>实验 5 - 安培力导轨</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <location filename="emlab_tp.cpp" line="+1" />
+      <source>TP5 - Aimant dans un tube</source>
+      <translation>实验 5 - 管中的磁铁</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Aimants</source>
+      <translation>磁铁</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Aucun (la Terre seule)</source>
+      <translation>无（仅地球）</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Un aimant</source>
+      <translation>一块磁铁</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Deux aimants</source>
+      <translation>两块磁铁</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Orientation du premier aimant</source>
+      <translation>第一块磁铁的方向</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Orientation du second aimant</source>
+      <translation>第二块磁铁的方向</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Lignes de champ</source>
+      <translation>磁感线</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Champ terrestre (20 µT)</source>
+      <translation>地磁场 (20 µT)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Nord</source>
+      <translation>北</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Glissez la boussole et les aimants à la souris.</source>
+      <translation>用鼠标拖动指南针和磁铁。</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>répulsion</source>
+      <translation>排斥</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>attraction</source>
+      <translation>吸引</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>B à la boussole</source>
+      <translation>指南针处的 B</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Force entre aimants</source>
+      <translation>磁铁间的力</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Effet</source>
+      <translation>效果</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>L'aiguille s'aligne sur le champ : elle est &lt;b&gt;tangente&lt;/b&gt; à la ligne de champ. Hors de l'aimant, les lignes vont du nord vers le sud.&lt;br&gt;&lt;br&gt;Éloignez la boussole de l'aimant : le champ terrestre finit par l'emporter.&lt;br&gt;&lt;br&gt;Avec deux aimants : deux pôles identiques se repoussent, deux pôles opposés s'attirent.</source>
+      <translation>指针沿磁场方向排列：与磁感线&lt;b&gt;相切&lt;/b&gt;。在磁铁外部，磁感线从北极到南极。&lt;br&gt;&lt;br&gt;让指南针远离磁铁：最终地磁场占主导。&lt;br&gt;&lt;br&gt;两块磁铁：同极相斥，异极相吸。</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Tension du générateur</source>
+      <translation>电源电压</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Inverser les fils</source>
+      <translation>对调导线</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Générateur</source>
+      <translation>电源</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Bobine vue en coupe : le point sort vers vous, la croix s'éloigne. Glissez la boussole.</source>
+      <translation>线圈剖面图：点表示朝向您，叉表示远离您。拖动指南针。</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Position sur l'axe (cm)</source>
+      <translation>轴上位置 (cm)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Champ sur l'axe</source>
+      <translation>轴上磁场</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>B au centre</source>
+      <translation>中心处的 B</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Face nord</source>
+      <translation>北极面</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>à droite</source>
+      <translation>右侧</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>à gauche</source>
+      <translation>左侧</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Alimentée, la bobine devient un &lt;b&gt;électroaimant&lt;/b&gt; avec une face nord et une face sud. Sans courant, plus de champ.&lt;br&gt;&lt;br&gt;&lt;b&gt;Main droite&lt;/b&gt; : les doigts suivent le courant dans les spires, le pouce donne le sens de B, donc la face nord.&lt;br&gt;&lt;br&gt;Inversez les fils : les faces s'échangent. Doublez la tension : B double.&lt;br&gt;&lt;br&gt;Données : 200 spires, rayon 5 cm, 12 Ω. Au centre, B ≈ µ0·N·I/(2·R).</source>
+      <translation>通电后，线圈成为&lt;b&gt;电磁铁&lt;/b&gt;，有北极面和南极面。没有电流就没有磁场。&lt;br&gt;&lt;br&gt;&lt;b&gt;右手&lt;/b&gt;：四指沿线圈中的电流方向，拇指指向 B 的方向，即北极面。&lt;br&gt;&lt;br&gt;对调导线：两个极面互换。电压加倍：B 加倍。&lt;br&gt;&lt;br&gt;数据：200 匝，半径 5 cm，12 Ω。中心处 B ≈ µ0·N·I/(2·R)。</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>%1 spires, %2 cm</source>
+      <translation>%1 匝，%2 cm</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Portion alimentée</source>
+      <translation>通电部分</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Position de la sonde</source>
+      <translation>探头位置</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Ampèremètre</source>
+      <translation>电流表</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Teslamètre</source>
+      <translation>特斯拉计</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Glissez la sonde le long de l'axe (cm depuis le centre)</source>
+      <translation>沿轴线拖动探头（距中心 cm）</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>bord</source>
+      <translation>边缘</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>B mesuré</source>
+      <translation>测得的 B</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Relevez B au centre pour plusieurs courants : B est &lt;b&gt;proportionnel à I&lt;/b&gt;.&lt;br&gt;&lt;br&gt;Déplacez la sonde : le champ est presque uniforme à l'intérieur et tombe de moitié au bord.&lt;br&gt;&lt;br&gt;Raccourcissez la bobine : la formule du solénoïde infini µ0·n·I devient fausse.&lt;br&gt;&lt;br&gt;&lt;b&gt;Formule&lt;/b&gt;&lt;br&gt;B = µ0·n·I avec n = N/L ≈ 480 spires par mètre. Diamètre : 5 cm.</source>
+      <translation>在几种电流下记录中心处的 B：B 与 &lt;b&gt;I 成正比&lt;/b&gt;。&lt;br&gt;&lt;br&gt;移动探头：内部磁场几乎均匀，边缘处降为一半。&lt;br&gt;&lt;br&gt;缩短线圈：无限长螺线管公式 µ0·n·I 不再成立。&lt;br&gt;&lt;br&gt;&lt;b&gt;公式&lt;/b&gt;&lt;br&gt;B = µ0·n·I，其中 n = N/L ≈ 每米 480 匝。直径：5 cm。</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Particule</source>
+      <translation>粒子</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Électron (charge −)</source>
+      <translation>电子（负电荷）</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Positon (charge +)</source>
+      <translation>正电子（正电荷）</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Champ magnétique B</source>
+      <translation>磁场 B</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Champ électrique E</source>
+      <translation>电场 E</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Vitesse de départ</source>
+      <translation>初速度</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Relancer</source>
+      <translation>重新发射</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Ralenti environ 100 millions de fois. Cercle avec un point : B vient vers vous.</source>
+      <translation>约放慢一亿倍。带点的圆：B 朝向您。</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Temps (ns)</source>
+      <translation>时间 (ns)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Vitesse</source>
+      <translation>速度</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Rayon m·v/(q·B)</source>
+      <translation>半径 m·v/(q·B)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Période</source>
+      <translation>周期</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Dérive E/B</source>
+      <translation>漂移 E/B</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Avec B seul, la force reste perpendiculaire à la vitesse : la particule tourne en cercle et &lt;b&gt;sa vitesse ne change pas&lt;/b&gt;.&lt;br&gt;&lt;br&gt;Doublez la vitesse : le rayon double, mais la période reste la même. Changez le signe de la charge : elle tourne dans l'autre sens.&lt;br&gt;&lt;br&gt;Ajoutez E : le cercle dérive à la vitesse E/B, dans le même sens pour les deux charges.&lt;br&gt;&lt;br&gt;&lt;b&gt;Formules&lt;/b&gt;&lt;br&gt;F = q·(E + v ∧ B)&lt;br&gt;r = m·v/(q·B)&lt;br&gt;T = 2π·m/(q·B)</source>
+      <translation>只有 B 时，力始终垂直于速度：粒子做圆周运动，&lt;b&gt;速率不变&lt;/b&gt;。&lt;br&gt;&lt;br&gt;速度加倍：半径加倍，但周期不变。改变电荷的符号：旋转方向相反。&lt;br&gt;&lt;br&gt;加上 E：圆以 E/B 的速度漂移，两种电荷的漂移方向相同。&lt;br&gt;&lt;br&gt;&lt;b&gt;公式&lt;/b&gt;&lt;br&gt;F = q·(E + v ∧ B)&lt;br&gt;r = m·v/(q·B)&lt;br&gt;T = 2π·m/(q·B)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Champ B</source>
+      <translation>磁场 B</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Tours par seconde</source>
+      <translation>每秒转数</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Faire tourner la spire</source>
+      <translation>让线圈旋转</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Flux Φ</source>
+      <translation>磁通 Φ</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>f.é.m. e</source>
+      <translation>电动势 e</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Spire vue par la tranche. Vous pouvez la tourner à la souris.</source>
+      <translation>线圈侧视图。可以用鼠标转动。</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>e maximale</source>
+      <translation>最大 e</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>C'est le principe de l'&lt;b&gt;alternateur&lt;/b&gt;. Quand le flux est maximal, il ne varie plus : la f.é.m. est nulle. Quand le flux passe par zéro, il varie le plus vite : la f.é.m. est maximale.&lt;br&gt;&lt;br&gt;Doublez la vitesse : la fréquence et l'amplitude de e doublent, mais pas le flux.&lt;br&gt;&lt;br&gt;&lt;b&gt;Formules&lt;/b&gt;&lt;br&gt;Φ = N·B·S·cos θ&lt;br&gt;e = −dΦ/dt = N·B·S·ω·sin θ&lt;br&gt;Surface de la spire : 100 cm²</source>
+      <translation>这就是&lt;b&gt;交流发电机&lt;/b&gt;的原理。磁通最大时不再变化，电动势为零；磁通过零时变化最快，电动势最大。&lt;br&gt;&lt;br&gt;转速加倍：e 的频率和幅值加倍，但磁通不变。&lt;br&gt;&lt;br&gt;&lt;b&gt;公式&lt;/b&gt;&lt;br&gt;Φ = N·B·S·cos θ&lt;br&gt;e = −dΦ/dt = N·B·S·ω·sin θ&lt;br&gt;线圈面积：100 cm²</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Objet chargé</source>
+      <translation>带电体</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Boule pleine</source>
+      <translation>实心球</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Sphère creuse</source>
+      <translation>空心球</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Fil infini</source>
+      <translation>无限长导线</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Cylindre plein infini</source>
+      <translation>无限长实心圆柱</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Rayon de la surface de Gauss r/R</source>
+      <translation>高斯面半径 r/R</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Surface de Gauss : une sphère</source>
+      <translation>高斯面：球面</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Surface de Gauss : un cylindre</source>
+      <translation>高斯面：圆柱面</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Glissez la surface en pointillés.</source>
+      <translation>拖动虚线面。</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Objet vu en coupe. Glissez la surface en pointillés.</source>
+      <translation>带电体剖面图。拖动虚线面。</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>surface de l'objet</source>
+      <translation>物体表面</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Seules les charges &lt;b&gt;à l'intérieur&lt;/b&gt; de la surface de Gauss comptent.&lt;br&gt;&lt;br&gt;Dans la sphère creuse, Qint = 0 : le champ est nul. Dans la boule pleine, E augmente avec r.&lt;br&gt;&lt;br&gt;Dehors, E diminue en 1/r² pour une sphère et en 1/r pour un fil ou un cylindre.&lt;br&gt;&lt;br&gt;&lt;b&gt;Formule&lt;/b&gt;&lt;br&gt;Flux de E à travers la surface = Qint/ε0&lt;br&gt;Pour le fil, R est une distance choisie comme référence.</source>
+      <translation>只有高斯面&lt;b&gt;内部&lt;/b&gt;的电荷才起作用。&lt;br&gt;&lt;br&gt;空心球内 Qint = 0：电场为零。实心球内，E 随 r 增大。&lt;br&gt;&lt;br&gt;在外部，球体的 E 按 1/r² 减小，导线或圆柱的 E 按 1/r 减小。&lt;br&gt;&lt;br&gt;&lt;b&gt;公式&lt;/b&gt;&lt;br&gt;穿过该面的 E 通量 = Qint/ε0&lt;br&gt;对于导线，R 是选作参考的距离。</translation>
+    </message>
+    <message>
+      <location line="+8" />
+      <source>Tension U</source>
+      <translation>电压 U</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Couple de charge</source>
+      <translation>负载转矩</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Cadres sur le rotor</source>
+      <translation>转子线框数</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>1 cadre</source>
+      <translation>1 个线框</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>2 cadres</source>
+      <translation>2 个线框</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>6 cadres</source>
+      <translation>6 个线框</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Collecteur et balais</source>
+      <translation>换向器和电刷</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Champ radial</source>
+      <translation>径向磁场</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Montrer le courant</source>
+      <translation>显示电流</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Montrer les forces</source>
+      <translation>显示力</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Lancer à la main</source>
+      <translation>用手推动</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>collecteur et balais</source>
+      <translation>换向器和电刷</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>bagues lisses : le courant ne s'inverse plus</source>
+      <translation>滑环：电流不再换向</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>tr/min</source>
+      <translation>r/min</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Point mort : lancez-le à la main</source>
+      <translation>死点：请用手推动</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Sans collecteur, le cadre se bloque</source>
+      <translation>没有换向器，线框会卡住</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Bloqué : la charge est trop forte</source>
+      <translation>堵转：负载过大</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Angle du rotor (°)</source>
+      <translation>转子角度 (°)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Couple au démarrage (N·m)</source>
+      <translation>起动转矩 (N·m)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Couple</source>
+      <translation>转矩</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>f.c.é.m.</source>
+      <translation>反电动势</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Couple moteur</source>
+      <translation>电机转矩</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Puissance mécanique</source>
+      <translation>机械功率</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Les forces de Laplace sur les deux côtés du cadre sont opposées : elles le font tourner.&lt;br&gt;&lt;br&gt;Tous les demi-tours, le &lt;b&gt;collecteur&lt;/b&gt; inverse le courant. Décochez-le : le cadre oscille puis se bloque.&lt;br&gt;&lt;br&gt;Passez à 2 puis 6 cadres, ou au champ radial : le couple devient régulier et le point mort disparaît.&lt;br&gt;&lt;br&gt;&lt;b&gt;Formules&lt;/b&gt;&lt;br&gt;F = I·l·B&lt;br&gt;U = E + R·I avec E = k·Ω&lt;br&gt;C = k·I&lt;br&gt;Ici k = 1 V·s/rad et R = 2 Ω.</source>
+      <translation>线框两边受到的安培力方向相反：使线框转动。&lt;br&gt;&lt;br&gt;每转半圈，&lt;b&gt;换向器&lt;/b&gt;使电流反向。取消勾选：线框摆动后卡住。&lt;br&gt;&lt;br&gt;改用 2 个再到 6 个线框，或径向磁场：转矩变平稳，死点消失。&lt;br&gt;&lt;br&gt;&lt;b&gt;公式&lt;/b&gt;&lt;br&gt;F = I·l·B&lt;br&gt;U = E + R·I，其中 E = k·Ω&lt;br&gt;C = k·I&lt;br&gt;这里 k = 1 V·s/rad，R = 2 Ω。</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Type de moteur</source>
+      <translation>电机类型</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Synchrone triphasé</source>
+      <translation>三相同步</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Asynchrone (à cage)</source>
+      <translation>异步（鼠笼式）</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Brushless (sans balais)</source>
+      <translation>无刷</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Pas à pas</source>
+      <translation>步进</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Vitesse demandée (négatif : marche arrière)</source>
+      <translation>给定转速（负值：反转）</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>tr/s</source>
+      <translation>r/s</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Charge (1 = couple maximal)</source>
+      <translation>负载（1 = 最大转矩）</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Pas à pas : avancer tout seul</source>
+      <translation>步进：自动前进</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Pas à pas : faire un pas</source>
+      <translation>步进：走一步</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Repartir de l'arrêt</source>
+      <translation>从静止重新起动</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Décroché : la charge dépasse le couple maximal</source>
+      <translation>失步：负载超过最大转矩</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Le rotor suit exactement le champ</source>
+      <translation>转子与磁场完全同步</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Accrochage en cours</source>
+      <translation>正在牵入同步</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Calé : la charge est trop forte au démarrage</source>
+      <translation>堵转：起动时负载过大</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Le rotor glisse de %1 % derrière le champ</source>
+      <translation>转子落后磁场，转差率 %1 %</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Freinage régénératif : l'énergie retourne à la batterie</source>
+      <translation>再生制动：能量回到电池</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Le champ garde environ 90° d'avance sur le rotor</source>
+      <translation>磁场始终超前转子约 90°</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Pas perdus : la charge est trop forte</source>
+      <translation>丢步：负载过大</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Un pas = 60° ici, contre 1,8° sur un vrai moteur (200 pas par tour)</source>
+      <translation>此处一步 = 60°，实际电机为 1.8°（每转 200 步）</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Réseau ou onduleur triphasé</source>
+      <translation>三相电网或逆变器</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Batterie et onduleur</source>
+      <translation>电池和逆变器</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Carte de commande</source>
+      <translation>驱动板</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Champ</source>
+      <translation>磁场</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Rotor</source>
+      <translation>转子</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Carrés jaunes : capteurs de position actifs. Vert : champ du stator.</source>
+      <translation>黄色方块：动作的位置传感器。绿色：定子磁场。</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Vert : champ du stator. Rouge et bleu : pôles N et S.</source>
+      <translation>绿色：定子磁场。红色和蓝色：N 极和 S 极。</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Courant (relatif)</source>
+      <translation>电流（相对值）</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Charge</source>
+      <translation>负载</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Glissement</source>
+      <translation>转差率</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Avance du champ</source>
+      <translation>磁场超前角</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Trois bobinages décalés de 120° et trois courants décalés de 120° créent un &lt;b&gt;champ qui tourne&lt;/b&gt;.&lt;br&gt;&lt;br&gt;&lt;b&gt;Synchrone&lt;/b&gt; : le rotor aimanté suit le champ à la même vitesse. Montez la charge au-dessus de 1 : il décroche.&lt;br&gt;&lt;br&gt;&lt;b&gt;Asynchrone&lt;/b&gt; : le champ induit des courants dans la cage. Le rotor tourne toujours un peu moins vite : c'est le glissement.&lt;br&gt;&lt;br&gt;&lt;b&gt;Brushless&lt;/b&gt; : des capteurs indiquent quelles bobines alimenter. C'est le moteur des voitures électriques. Baissez vite la vitesse pour voir le freinage régénératif.&lt;br&gt;&lt;br&gt;&lt;b&gt;Pas à pas&lt;/b&gt; : chaque commutation fait avancer le rotor d'un angle précis.</source>
+      <translation>三个相隔 120° 的绕组和三个相差 120° 的电流产生&lt;b&gt;旋转磁场&lt;/b&gt;。&lt;br&gt;&lt;br&gt;&lt;b&gt;同步&lt;/b&gt;：永磁转子以相同速度跟随磁场。负载超过 1 时失步。&lt;br&gt;&lt;br&gt;&lt;b&gt;异步&lt;/b&gt;：磁场在鼠笼中感应出电流。转子总是转得稍慢：这就是转差。&lt;br&gt;&lt;br&gt;&lt;b&gt;无刷&lt;/b&gt;：传感器指示给哪些线圈通电。电动汽车就用这种电机。快速降低转速可看到再生制动。&lt;br&gt;&lt;br&gt;&lt;b&gt;步进&lt;/b&gt;：每次切换使转子前进一个精确的角度。</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Fréquence du son</source>
+      <translation>声音频率</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Amplitude du courant</source>
+      <translation>电流幅值</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>aimant</source>
+      <translation>磁铁</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>membrane</source>
+      <translation>振膜</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Déplacement</source>
+      <translation>位移</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Animation ralentie : la membrane fait en réalité %1 allers-retours par seconde.</source>
+      <translation>慢速动画：振膜实际每秒往复 %1 次。</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Fréquence (Hz)</source>
+      <translation>频率 (Hz)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Amplitude du déplacement (mm)</source>
+      <translation>位移幅值 (mm)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Membrane</source>
+      <translation>振膜</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>résonance</source>
+      <translation>共振</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Force maximale</source>
+      <translation>最大力</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>La bobine est placée dans le champ radial d'un aimant. Le courant du son crée une &lt;b&gt;force de Laplace&lt;/b&gt; qui pousse puis tire la membrane.&lt;br&gt;&lt;br&gt;Fréquence du courant = fréquence du son. Plus le courant est fort, plus le son est fort.&lt;br&gt;&lt;br&gt;Plus la fréquence monte, plus le mouvement est petit.&lt;br&gt;&lt;br&gt;&lt;b&gt;Formule&lt;/b&gt;&lt;br&gt;F = B·l·I avec B·l = 5 T·m</source>
+      <translation>线圈位于磁铁的径向磁场中。声音电流产生&lt;b&gt;安培力&lt;/b&gt;，交替推拉振膜。&lt;br&gt;&lt;br&gt;电流频率 = 声音频率。电流越大，声音越响。&lt;br&gt;&lt;br&gt;频率越高，位移越小。&lt;br&gt;&lt;br&gt;&lt;b&gt;公式&lt;/b&gt;&lt;br&gt;F = B·l·I，其中 B·l = 5 T·m</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Servomoteur</source>
+      <translation>伺服电机</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Moteur linéaire</source>
+      <translation>直线电机</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Vibreur de téléphone</source>
+      <translation>手机振动马达</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Servo : angle demandé</source>
+      <translation>伺服：给定角度</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Linéaire : vitesse</source>
+      <translation>直线：速度</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Vibreur : vitesse</source>
+      <translation>振动：转速</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>moteur CC</source>
+      <translation>直流电机</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>réducteur</source>
+      <translation>减速器</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>capteur d'angle + carte</source>
+      <translation>角度传感器 + 电路板</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Signal de commande (20 ms)</source>
+      <translation>控制信号 (20 ms)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>impulsion : %1 ms</source>
+      <translation>脉冲：%1 ms</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Angle</source>
+      <translation>角度</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>chariot</source>
+      <translation>滑台</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Un stator déroulé : le champ glisse au lieu de tourner et entraîne le chariot (ralenti).</source>
+      <translation>展开的定子：磁场平移而不是旋转，带动滑台（慢速）。</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Une masse décentrée tourne : la force change sans cesse de direction, tout l'appareil vibre.</source>
+      <translation>偏心质量旋转：力的方向不断变化，整个设备随之振动。</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Force</source>
+      <translation>力</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Animation ralentie 100 fois</source>
+      <translation>动画放慢 100 倍</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Angle (°)</source>
+      <translation>角度 (°)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Demandé</source>
+      <translation>给定</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Obtenu</source>
+      <translation>实际</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Vitesse (m/s)</source>
+      <translation>速度 (m/s)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Fréquence des courants (Hz)</source>
+      <translation>电流频率 (Hz)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Vitesse (tr/min)</source>
+      <translation>转速 (r/min)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Force (N)</source>
+      <translation>力 (N)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Servo : demandé / obtenu</source>
+      <translation>伺服：给定 / 实际</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Linéaire : fréquence</source>
+      <translation>直线：频率</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Vibreur : force</source>
+      <translation>振动：力</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>&lt;b&gt;Servomoteur&lt;/b&gt; : un moteur CC, un réducteur et un capteur d'angle. La carte corrige jusqu'à atteindre l'angle demandé par la largeur de l'impulsion (1 à 2 ms).&lt;br&gt;&lt;br&gt;&lt;b&gt;Moteur linéaire&lt;/b&gt; : v = 2·τ·f, avec τ = 6 cm entre deux pôles.&lt;br&gt;&lt;br&gt;&lt;b&gt;Vibreur&lt;/b&gt; : F = m·r·ω², avec m = 1 g et r = 2 mm. Doublez la vitesse : la force est multipliée par 4.</source>
+      <translation>&lt;b&gt;伺服电机&lt;/b&gt;：由直流电机、减速器和角度传感器组成。电路板不断修正，直到达到脉冲宽度（1 至 2 ms）给定的角度。&lt;br&gt;&lt;br&gt;&lt;b&gt;直线电机&lt;/b&gt;：v = 2·τ·f，极距 τ = 6 cm。&lt;br&gt;&lt;br&gt;&lt;b&gt;振动马达&lt;/b&gt;：F = m·r·ω²，m = 1 g，r = 2 mm。转速加倍：力变为 4 倍。</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <location filename="emlab_motor.cpp" line="+226" />
+      <source>Moteurs et applications</source>
+      <translation>电机与应用</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <location filename="emlab_motor.cpp" line="+1" />
+      <source>Moteur à courant continu</source>
+      <translation>直流电机</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <location filename="emlab_motor.cpp" line="+1" />
+      <source>Moteurs à champ tournant</source>
+      <translation>旋转磁场电机</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <location filename="emlab_motor.cpp" line="+1" />
+      <source>Servomoteur, linéaire et vibreur</source>
+      <translation>伺服、直线与振动电机</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <location filename="emlab_motor.cpp" line="+1" />
+      <source>Haut-parleur</source>
+      <translation>扬声器</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Copier</source>
+      <translation>复制</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Courant</source>
+      <translation>电流</translation>
     </message>
   </context>
   <context>
@@ -4118,7 +5817,12 @@ P &lt; 0：请调换表笔或钳表方向</translation>
   <context>
     <name>MainWindow</name>
     <message>
-      <location filename="mainwindow.cpp" line="+237" />
+      <location filename="mainwindow.ui" line="+14" />
+      <source>MainWindow</source>
+      <translation type="unfinished" />
+    </message>
+    <message>
+      <location filename="mainwindow.cpp" line="+238" />
       <source>%1 : double-cliquez dans le schéma pour le poser.</source>
       <translation>%1：在图纸中双击以放置。</translation>
     </message>
@@ -4447,7 +6151,17 @@ P &lt; 0：请调换表笔或钳表方向</translation>
       <translation>选择 (Esc)</translation>
     </message>
     <message>
-      <location line="+11" />
+      <location line="+9" />
+      <source>Laboratoire</source>
+      <translation>实验室</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Revenir au laboratoire d'électromagnétisme</source>
+      <translation>返回电磁学实验室</translation>
+    </message>
+    <message>
+      <location line="+4" />
       <source>Couper (Ctrl+X)</source>
       <translation>剪切 (Ctrl+X)</translation>
     </message>
@@ -4488,12 +6202,12 @@ P &lt; 0：请调换表笔或钳表方向</translation>
     </message>
     <message>
       <location line="+1" />
-      <location line="+364" />
+      <location line="+386" />
       <source>Numéroter le schéma</source>
       <translation>图纸编号</translation>
     </message>
     <message>
-      <location line="-363" />
+      <location line="-385" />
       <source>Vue du folio entier (Ctrl+0)</source>
       <translation>整页视图 (Ctrl+0)</translation>
     </message>
@@ -4616,7 +6330,7 @@ Redémarrer Voltix maintenant ?</source>
       <translation>图纸动画仿真：单击按钮、选择开关和断路器，接触器、指示灯、电机和 PLC 会随之动作 (Ctrl+F5)。</translation>
     </message>
     <message>
-      <location line="+104" />
+      <location line="+126" />
       <source>Renommer le folio</source>
       <translation>重命名图页</translation>
     </message>
@@ -5582,6 +7296,111 @@ puis des colonnes, puis de haut en bas</source>
   <context>
     <name>Schema</name>
     <message>
+      <location filename="elecsim.cpp" line="+386" />
+      <source>%1 : position %2</source>
+      <translation>%1：位置 %2</translation>
+    </message>
+    <message>
+      <location line="+6" />
+      <source>%1 enfoncé</source>
+      <translation>%1 已按下</translation>
+    </message>
+    <message>
+      <location line="+4" />
+      <source>actionné</source>
+      <translation>已动作</translation>
+    </message>
+    <message>
+      <location line="+0" />
+      <source>relâché</source>
+      <translation>已释放</translation>
+    </message>
+    <message>
+      <location line="+6" />
+      <source>ouvert</source>
+      <translation>断开</translation>
+    </message>
+    <message>
+      <location line="+0" />
+      <source>fermé</source>
+      <translation>闭合</translation>
+    </message>
+    <message>
+      <location line="+5" />
+      <source>Relais thermique %1 %2</source>
+      <translation>热继电器 %1 %2</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>déclenché (surcharge simulée)</source>
+      <translation>已脱扣（模拟过载）</translation>
+    </message>
+    <message>
+      <location line="+0" />
+      <source>réarmé</source>
+      <translation>已复位</translation>
+    </message>
+    <message>
+      <location line="+264" />
+      <source>Le circuit ne se stabilise pas (relais qui battent) : vérifiez les auto-maintiens et verrouillages.</source>
+      <translation>电路无法稳定（继电器抖动）：请检查自锁和互锁回路。</translation>
+    </message>
+    <message>
+      <location line="+2" />
+      <source>COURT-CIRCUIT : deux potentiels différents sont reliés directement (fils en orange).</source>
+      <translation>短路：两个不同电位被直接相连（橙色导线）。</translation>
+    </message>
+    <message>
+      <location line="+56" />
+      <source>étoile</source>
+      <translation>星形</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>triangle</source>
+      <translation>三角形</translation>
+    </message>
+    <message>
+      <location line="+7" />
+      <source>sens 1</source>
+      <translation>转向 1</translation>
+    </message>
+    <message>
+      <location line="+0" />
+      <source>sens 2</source>
+      <translation>转向 2</translation>
+    </message>
+    <message>
+      <location line="+2" />
+      <source>couplage ?</source>
+      <translation>接法？</translation>
+    </message>
+    <message>
+      <location line="+0" />
+      <source>manque une phase</source>
+      <translation>缺相</translation>
+    </message>
+    <message>
+      <location line="+28" />
+      <source>déclenché</source>
+      <translation>已脱扣</translation>
+    </message>
+    <message>
+      <location line="+12" />
+      <source>ordre des phases !</source>
+      <translation>相序错误！</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>phases OK</source>
+      <translation>相序正常</translation>
+    </message>
+    <message>
+      <location line="+0" />
+      <source>absence de phase</source>
+      <translation>缺相</translation>
+    </message>
+    <message>
       <location filename="schemaview.cpp" line="+86" />
       <location line="+632" />
       <location line="+159" />
@@ -6118,124 +7937,9 @@ Ajoutez un symbole « Arrivée réseau » (bibliothèque Sources : L1 L2 L3 N PE
       <source>Analyse AC : gain (dB) et phase (°)</source>
       <translation>交流分析：增益 (dB) 和相位 (°)</translation>
     </message>
-    <message>
-      <location filename="elecsim.cpp" line="+386" />
-      <source>%1 : position %2</source>
-      <translation>%1：位置 %2</translation>
-    </message>
-    <message>
-      <location line="+6" />
-      <source>%1 enfoncé</source>
-      <translation>%1 已按下</translation>
-    </message>
-    <message>
-      <location line="+4" />
-      <source>actionné</source>
-      <translation>已动作</translation>
-    </message>
-    <message>
-      <location line="+0" />
-      <source>relâché</source>
-      <translation>已释放</translation>
-    </message>
-    <message>
-      <location line="+6" />
-      <source>ouvert</source>
-      <translation>断开</translation>
-    </message>
-    <message>
-      <location line="+0" />
-      <source>fermé</source>
-      <translation>闭合</translation>
-    </message>
-    <message>
-      <location line="+5" />
-      <source>Relais thermique %1 %2</source>
-      <translation>热继电器 %1 %2</translation>
-    </message>
-    <message>
-      <location line="+1" />
-      <source>déclenché (surcharge simulée)</source>
-      <translation>已脱扣（模拟过载）</translation>
-    </message>
-    <message>
-      <location line="+0" />
-      <source>réarmé</source>
-      <translation>已复位</translation>
-    </message>
-    <message>
-      <location line="+264" />
-      <source>Le circuit ne se stabilise pas (relais qui battent) : vérifiez les auto-maintiens et verrouillages.</source>
-      <translation>电路无法稳定（继电器抖动）：请检查自锁和互锁回路。</translation>
-    </message>
-    <message>
-      <location line="+2" />
-      <source>COURT-CIRCUIT : deux potentiels différents sont reliés directement (fils en orange).</source>
-      <translation>短路：两个不同电位被直接相连（橙色导线）。</translation>
-    </message>
-    <message>
-      <location line="+56" />
-      <source>étoile</source>
-      <translation>星形</translation>
-    </message>
-    <message>
-      <location line="+1" />
-      <source>triangle</source>
-      <translation>三角形</translation>
-    </message>
-    <message>
-      <location line="+7" />
-      <source>sens 1</source>
-      <translation>转向 1</translation>
-    </message>
-    <message>
-      <location line="+0" />
-      <source>sens 2</source>
-      <translation>转向 2</translation>
-    </message>
-    <message>
-      <location line="+2" />
-      <source>couplage ?</source>
-      <translation>接法？</translation>
-    </message>
-    <message>
-      <location line="+0" />
-      <source>manque une phase</source>
-      <translation>缺相</translation>
-    </message>
-    <message>
-      <location line="+28" />
-      <source>déclenché</source>
-      <translation>已脱扣</translation>
-    </message>
-    <message>
-      <location line="+12" />
-      <source>ordre des phases !</source>
-      <translation>相序错误！</translation>
-    </message>
-    <message>
-      <location line="+1" />
-      <source>phases OK</source>
-      <translation>相序正常</translation>
-    </message>
-    <message>
-      <location line="+0" />
-      <source>absence de phase</source>
-      <translation>缺相</translation>
-    </message>
   </context>
   <context>
     <name>Voltix</name>
-    <message>
-      <location filename="librarypanel.h" line="+38" />
-      <source>Rechercher un composant…</source>
-      <translation>搜索元件…</translation>
-    </message>
-    <message>
-      <location line="+4" />
-      <source>Afficher tous les modules</source>
-      <translation>显示所有模块</translation>
-    </message>
     <message>
       <location filename="catalog.h" line="+257" />
       <source>Électronique</source>
@@ -6255,6 +7959,16 @@ Ajoutez un symbole « Arrivée réseau » (bibliothèque Sources : L1 L2 L3 N PE
       <location line="+1" />
       <source>Tous les modules</source>
       <translation>所有模块</translation>
+    </message>
+    <message>
+      <location filename="librarypanel.h" line="+38" />
+      <source>Rechercher un composant…</source>
+      <translation>搜索元件…</translation>
+    </message>
+    <message>
+      <location line="+4" />
+      <source>Afficher tous les modules</source>
+      <translation>显示所有模块</translation>
     </message>
     <message>
       <location filename="welcomepage.h" line="+112" />
@@ -6288,8 +8002,8 @@ Ajoutez un symbole « Arrivée réseau » (bibliothèque Sources : L1 L2 L3 N PE
     </message>
     <message>
       <location line="+0" />
-      <source>Bobines et transformateurs</source>
-      <translation>线圈与变压器</translation>
+      <source>Laboratoire : TP, champs et moteurs</source>
+      <translation>实验室：实验、场与电机</translation>
     </message>
     <message>
       <location line="+109" />

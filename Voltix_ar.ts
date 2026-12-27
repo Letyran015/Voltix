@@ -208,6 +208,7 @@ SERVICE</source>
       <location line="-7" />
       <location line="+221" />
       <location line="+1909" />
+      <location line="+0" />
       <source>ARRET</source>
       <translation>إيقاف</translation>
     </message>
@@ -1730,6 +1731,1704 @@ P &lt; 0: اعكس الأسلاك أو الماسك</translation>
       <location line="+1" />
       <source>Glisser d'une douille a une autre = fil. Clic droit sur un fil = le retirer. Double-clic sur un module = reglages. Molette = reglage principal. Pupitre : cliquer sur le sectionneur, les boutons et les commutateurs ; tourner les molettes a la molette de la souris ou en les faisant glisser. Pince wattmetre : cliquer sur HOLD, 1F/3F, Hz, l'afficheur (W, VA, var, PF) et la gachette (sens). Charges : cliquer sur les commutateurs, double-clic = plaques et dessins des couplages.</source>
       <translation>السحب من مقبس إلى آخر = سلك. نقرة يمنى على سلك = إزالته. نقر مزدوج على وحدة = الإعدادات. العجلة = الضبط الرئيسي. المنصة: انقر على الفاصل والأزرار والمفاتيح؛ أدر المقابض بعجلة الفأرة أو بسحبها. ماسك الواطمتر: انقر على HOLD و1F/3F وHz والشاشة (W، VA، var، PF) والزناد (الاتجاه). الأحمال: انقر على المفاتيح، نقر مزدوج = لوحات البيانات ورسوم التوصيلات.</translation>
+    </message>
+  </context>
+  <context>
+    <name>Em</name>
+    <message>
+      <location filename="emlab_field.cpp" line="+333" />
+      <location filename="emlab_i18n.h" line="+231" />
+      <source>Champs, forces et induction</source>
+      <translation>المجالات والقوى والتحريض</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <location filename="emlab_i18n.h" line="+1" />
+      <source>Aimants, boussole et lignes de champ</source>
+      <translation>المغانط والبوصلة وخطوط المجال</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <location filename="emlab_i18n.h" line="+1" />
+      <source>Champ d'une bobine</source>
+      <translation>مجال ملف</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <location filename="emlab_i18n.h" line="+1" />
+      <source>Solénoïde et teslamètre</source>
+      <translation>الملف اللولبي والتسلامتر</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <location filename="emlab_i18n.h" line="+1" />
+      <source>Force de Lorentz</source>
+      <translation>قوة لورنتز</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <location filename="emlab_i18n.h" line="+1" />
+      <source>Spire tournante : flux et f.é.m.</source>
+      <translation>حلقة دوارة: التدفق وق.د.ك</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <location filename="emlab_i18n.h" line="+1" />
+      <source>Théorème de Gauss</source>
+      <translation>مبرهنة غاوس</translation>
+    </message>
+    <message>
+      <location filename="emlab_i18n.h" line="-230" />
+      <source>Ucond</source>
+      <translation>Uout</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>GBF</source>
+      <translation>المولد</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>← Accueil</source>
+      <translation>الرئيسية ←</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Schéma…</source>
+      <translation>المخطط…</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Dessiner un schéma avec les symboles du module</source>
+      <translation>رسم مخطط باستخدام رموز الوحدة</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Pause</source>
+      <translation>إيقاف مؤقت</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Reprendre</source>
+      <translation>استئناف</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Recommencer</source>
+      <translation>إعادة البدء</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Relever la mesure</source>
+      <translation>تسجيل القياس</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Copier le tableau, à coller dans un tableur ou un compte rendu</source>
+      <translation>نسخ الجدول للصقه في جدول بيانات أو تقرير</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Effacer</source>
+      <translation>مسح</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>À observer</source>
+      <translation>ما يجب ملاحظته</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Relevés</source>
+      <translation>القراءات</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Montage</source>
+      <translation>التركيب</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Ohmmètre sur la sonde</source>
+      <translation>أوميتر على المجس</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Pont de Wheatstone</source>
+      <translation>جسر ويتستون</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Pont + amplificateur ×20</source>
+      <translation>الجسر + مضخم ×20</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Sonde placée</source>
+      <translation>موضع المجس</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>À l'air libre</source>
+      <translation>في الهواء</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Dans l'eau glacée (0 °C)</source>
+      <translation>في ماء مثلج (0 °C)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Au creux de la main (35 °C)</source>
+      <translation>في راحة اليد (35 °C)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Température réglable</source>
+      <translation>درجة حرارة قابلة للضبط</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Température de la pièce</source>
+      <translation>درجة حرارة الغرفة</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Alimentation U</source>
+      <translation>التغذية U</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>main</source>
+      <translation>اليد</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Sonde Pt100</source>
+      <translation>مجس Pt100</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Temps (s)</source>
+      <translation>الزمن (s)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Oscilloscope</source>
+      <translation>راسم الإشارة</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>&lt;b&gt;TP1.&lt;/b&gt; Relevez R à 0 °C, à l'ambiante et à 35 °C, puis calculez la sensibilité en Ω/°C.&lt;br&gt;&lt;br&gt;Passez au pont : plongez la sonde dans l'eau glacée puis remettez-la à l'air, et mesurez sur la courbe le temps pour atteindre 95 % de la variation.&lt;br&gt;&lt;br&gt;&lt;b&gt;Formules&lt;/b&gt;&lt;br&gt;R(T) ≈ 100·(1 + 0,0039·T)&lt;br&gt;VB = U·R2/(R1+R2)&lt;br&gt;VA = U·Rc/(R1+Rc)&lt;br&gt;UAB = VA − VB</source>
+      <translation>&lt;b&gt;التجربة 1.&lt;/b&gt; سجّل R عند 0 °C وعند درجة حرارة الغرفة وعند 35 °C، ثم احسب الحساسية بوحدة Ω/°C.&lt;br&gt;&lt;br&gt;انتقل إلى الجسر: اغمر المجس في الماء المثلج ثم أعده إلى الهواء، وقس على المنحنى الزمن اللازم لبلوغ 95 % من التغير.&lt;br&gt;&lt;br&gt;&lt;b&gt;الصيغ&lt;/b&gt;&lt;br&gt;R(T) ≈ 100·(1 + 0.0039·T)&lt;br&gt;VB = U·R2/(R1+R2)&lt;br&gt;VA = U·Rc/(R1+Rc)&lt;br&gt;UAB = VA − VB</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Capteur</source>
+      <translation>الحساس</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Distance aimant - capteur</source>
+      <translation>المسافة بين المغناطيس والحساس</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Pôle sud vers le capteur</source>
+      <translation>القطب الجنوبي نحو الحساس</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Faire vibrer l'aimant</source>
+      <translation>جعل المغناطيس يهتز</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Fréquence du champ (pour le filtre)</source>
+      <translation>تردد المجال (للمرشح)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Glissez l'aimant à la souris (cm)</source>
+      <translation>اسحب المغناطيس بالفأرة (cm)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Conditionnement : passe-bas inverseur, gain −4, fc = 1200 Hz</source>
+      <translation>التكييف: مرشح تمرير منخفض عاكس، الكسب −4، fc = 1200 Hz</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>À %1 Hz : gain = −%2 (une variation de 100 mV donne %3 mV)</source>
+      <translation>عند %1 Hz: الكسب = −%2 (تغير 100 mV يعطي %3 mV)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Distance (cm)</source>
+      <translation>المسافة (cm)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Pôle sud</source>
+      <translation>القطب الجنوبي</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Pôle nord</source>
+      <translation>القطب الشمالي</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Pôle</source>
+      <translation>القطب</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>B déduite</source>
+      <translation>‏B المستنتج</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>État</source>
+      <translation>الحالة</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>saturé</source>
+      <translation>مشبع</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>linéaire</source>
+      <translation>خطي</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>&lt;b&gt;TP2.&lt;/b&gt; Relevez Vout pour 0 ; 0,5 ; 1 ; 1,5 ; 2 et 2,5 cm, dans les deux sens de l'aimant. Que vaut Vout sans champ (aimant loin) ?&lt;br&gt;&lt;br&gt;Aimant collé : la sortie est &lt;b&gt;saturée&lt;/b&gt;, on ne peut plus mesurer B.&lt;br&gt;&lt;br&gt;&lt;b&gt;Formules&lt;/b&gt;&lt;br&gt;B = (Vout − VQ)/S&lt;br&gt;DRV5053 CA : S = 23 mV/mT, VQ ≈ 1 V&lt;br&gt;SS490 (fiche Honeywell) : VQ = 2,5 V, S = 50, 31,25 ou 25 mV/mT&lt;br&gt;&lt;br&gt;&lt;b&gt;Filtre&lt;/b&gt; : R2/R1 = 4 et fc = 1/(2π·R2·C).&lt;br&gt;&lt;i&gt;Aimant simulé : cylindre de 5 mm × 5 mm, 1,2 T.&lt;/i&gt;</source>
+      <translation>&lt;b&gt;التجربة 2.&lt;/b&gt; سجّل Vout عند 0 و0.5 و1 و1.5 و2 و2.5 cm في اتجاهي المغناطيس. كم تساوي Vout بدون مجال (المغناطيس بعيد)؟&lt;br&gt;&lt;br&gt;المغناطيس ملتصق: الخرج &lt;b&gt;مشبع&lt;/b&gt; ولا يمكن قياس B.&lt;br&gt;&lt;br&gt;&lt;b&gt;الصيغ&lt;/b&gt;&lt;br&gt;B = (Vout − VQ)/S&lt;br&gt;DRV5053 CA: S = 23 mV/mT, VQ ≈ 1 V&lt;br&gt;SS490 (نشرة Honeywell): VQ = 2.5 V، S = 50 أو 31.25 أو 25 mV/mT&lt;br&gt;&lt;br&gt;&lt;b&gt;المرشح&lt;/b&gt;: R2/R1 = 4 و fc = 1/(2π·R2·C).&lt;br&gt;&lt;i&gt;المغناطيس المحاكى: أسطوانة 5 mm × 5 mm، 1.2 T.&lt;/i&gt;</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Aux bornes de la bobine</source>
+      <translation>بين طرفي الملف</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Oscilloscope seul (f.é.m.)</source>
+      <translation>راسم الإشارة فقط (ق.د.ك)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Résistance (courant induit)</source>
+      <translation>مقاومة (تيار محرَّض)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>2 DEL tête-bêche</source>
+      <translation>ثنائيان ضوئيان متعاكسان</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Nombre de spires</source>
+      <translation>عدد اللفات</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Résistance</source>
+      <translation>المقاومة</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Pôle nord vers la droite</source>
+      <translation>القطب الشمالي نحو اليمين</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Mouvement automatique</source>
+      <translation>حركة تلقائية</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Bouger la bobine au lieu de l'aimant</source>
+      <translation>تحريك الملف بدل المغناطيس</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Rythme des allers-retours</source>
+      <translation>وتيرة الذهاب والإياب</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Remettre l'amplitude maximale à zéro</source>
+      <translation>تصفير السعة القصوى</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Bobine : %1 spires</source>
+      <translation>الملف: %1 لفة</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Glissez l'aimant ou la bobine à la souris : plus vite, plus de tension.</source>
+      <translation>اسحب المغناطيس أو الملف بالفأرة: كلما أسرعت زاد الجهد.</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Courant induit</source>
+      <translation>التيار المحرَّض</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>f.é.m. induite</source>
+      <translation>ق.د.ك المحرَّضة</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Spires</source>
+      <translation>اللفات</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Flux total</source>
+      <translation>التدفق الكلي</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>|e| maximale</source>
+      <translation>‏|e| القصوى</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>&lt;b&gt;TP3.&lt;/b&gt; Aimant immobile : aucune tension, même au milieu de la bobine. C'est la &lt;b&gt;variation&lt;/b&gt; du flux qui compte.&lt;br&gt;&lt;br&gt;Retournez l'aimant, changez le sens et la vitesse : notez le signe et l'amplitude de e. Bougez ensuite la bobine : le résultat est le même.&lt;br&gt;&lt;br&gt;Avec les DEL, essayez 200 puis 2000 spires : il faut dépasser environ 2 V pour allumer. L'énergie vient de la main qui déplace l'aimant.&lt;br&gt;&lt;br&gt;&lt;b&gt;Formules&lt;/b&gt;&lt;br&gt;e = −dΦ/dt avec Φ = N·B·S&lt;br&gt;i = e/(R + Rbobine)</source>
+      <translation>&lt;b&gt;التجربة 3.&lt;/b&gt; المغناطيس ساكن: لا جهد حتى في وسط الملف. المهم هو &lt;b&gt;تغير&lt;/b&gt; التدفق.&lt;br&gt;&lt;br&gt;اقلب المغناطيس وغيّر الاتجاه والسرعة: سجّل إشارة e وسعتها. ثم حرّك الملف: النتيجة نفسها.&lt;br&gt;&lt;br&gt;مع الثنائيات الضوئية جرّب 200 ثم 2000 لفة: يلزم تجاوز نحو 2 V للإضاءة. الطاقة تأتي من اليد التي تحرك المغناطيس.&lt;br&gt;&lt;br&gt;&lt;b&gt;الصيغ&lt;/b&gt;&lt;br&gt;e = −dΦ/dt حيث Φ = N·B·S&lt;br&gt;i = e/(R + Rcoil)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Courant I</source>
+      <translation>التيار I</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Distance fil - boussole</source>
+      <translation>المسافة بين السلك والبوصلة</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Fil au-dessus de la boussole</source>
+      <translation>السلك فوق البوصلة</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Inverser le courant</source>
+      <translation>عكس التيار</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <location filename="emlab_tp.cpp" line="+288" />
+      <source>N</source>
+      <translation>شمال</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <location filename="emlab_tp.cpp" line="+0" />
+      <source>E</source>
+      <translation>شرق</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <location filename="emlab_tp.cpp" line="+0" />
+      <source>S</source>
+      <translation>جنوب</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <location filename="emlab_tp.cpp" line="+0" />
+      <source>O</source>
+      <translation>غرب</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Composition des champs</source>
+      <translation>تركيب المجالات</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>gris : Terre, vert : fil, rouge : total</source>
+      <translation>رمادي: الأرض، أخضر: السلك، أحمر: المجموع</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Courant (A)</source>
+      <translation>التيار (A)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Déviation (°)</source>
+      <translation>الانحراف (°)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Déviation vers l'est (+) ou l'ouest (−)</source>
+      <translation>الانحراف نحو الشرق (+) أو الغرب (−)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Champ du fil</source>
+      <translation>مجال السلك</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Champ terrestre</source>
+      <translation>المجال الأرضي</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Déviation</source>
+      <translation>الانحراف</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>est</source>
+      <translation>شرقًا</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>ouest</source>
+      <translation>غربًا</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>&lt;b&gt;TP4, expérience 1.&lt;/b&gt; Le fil est aligné sur l'axe nord-sud. Sans courant, l'aiguille suit la Terre (47 µT, valeur du TP).&lt;br&gt;&lt;br&gt;Appliquez 1 A, puis de 0,5 à 1,5 A, et inversez le sens. Passez le fil sous la boussole : la déviation s'inverse.&lt;br&gt;&lt;br&gt;&lt;b&gt;Formules&lt;/b&gt;&lt;br&gt;Bfil = µ0·I/(2π·r)&lt;br&gt;tan α = Bfil/BTerre</source>
+      <translation>&lt;b&gt;التجربة 4، الجزء 1.&lt;/b&gt; السلك على المحور شمال-جنوب. بدون تيار تتبع الإبرة الأرض (47 µT، قيمة ورقة التجربة).&lt;br&gt;&lt;br&gt;طبّق 1 A ثم من 0.5 إلى 1.5 A واعكس الاتجاه. ضع السلك تحت البوصلة: ينعكس الانحراف.&lt;br&gt;&lt;br&gt;&lt;b&gt;الصيغ&lt;/b&gt;&lt;br&gt;Bwire = µ0·I/(2π·r)&lt;br&gt;tan α = Bwire/BEarth</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Distance aimant - spire</source>
+      <translation>المسافة بين المغناطيس والحلقة</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Pôle nord vers la spire</source>
+      <translation>القطب الشمالي نحو الحلقة</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>m</source>
+      <translation>m</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Source de courant</source>
+      <translation>مصدر التيار</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Pas de force</source>
+      <translation>لا توجد قوة</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>La spire est repoussée</source>
+      <translation>الحلقة تتنافر</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>La spire est attirée</source>
+      <translation>الحلقة تنجذب</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Pôle face à la spire</source>
+      <translation>القطب المقابل للحلقة</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Face de la spire côté aimant</source>
+      <translation>وجه الحلقة من جهة المغناطيس</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>&lt;b&gt;TP4, expérience 2.&lt;/b&gt; Parcourue par un courant, la spire se comporte comme un petit aimant avec une face nord et une face sud.&lt;br&gt;&lt;br&gt;Notez si elle est attirée ou repoussée dans les 4 cas (sens du courant × sens de l'aimant), et déduisez-en le sens du champ de la spire avec la règle de la main droite.&lt;br&gt;&lt;br&gt;&lt;b&gt;Formules&lt;/b&gt;&lt;br&gt;Moment magnétique : m = N·I·S&lt;br&gt;F = m·dB/dx : il faut un champ non uniforme.</source>
+      <translation>&lt;b&gt;التجربة 4، الجزء 2.&lt;/b&gt; عند مرور التيار تتصرف الحلقة كمغناطيس صغير له وجه شمالي ووجه جنوبي.&lt;br&gt;&lt;br&gt;سجّل هل تنجذب أم تتنافر في الحالات الأربع (اتجاه التيار × اتجاه المغناطيس)، واستنتج اتجاه مجال الحلقة بقاعدة اليد اليمنى.&lt;br&gt;&lt;br&gt;&lt;b&gt;الصيغ&lt;/b&gt;&lt;br&gt;العزم المغناطيسي: m = N·I·S&lt;br&gt;F = m·dB/dx: يلزم مجال غير منتظم.</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Signal du GBF</source>
+      <translation>إشارة المولد</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Triangle</source>
+      <translation>مثلثية</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Sinus</source>
+      <translation>جيبية</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Carré</source>
+      <translation>مربعة</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Fréquence</source>
+      <translation>التردد</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Amplitude</source>
+      <translation>السعة</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Spires inducteur N1</source>
+      <translation>لفات الملف المحرِّض N1</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Spires induit N2</source>
+      <translation>لفات الملف المحرَّض N2</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Résistance R</source>
+      <translation>المقاومة R</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>gris : inducteur (N1), rouge : induit (N2), vert : B</source>
+      <translation>رمادي: المحرِّض (N1)، أحمر: المحرَّض (N2)، أخضر: B</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Animation ralentie</source>
+      <translation>حركة مبطأة</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Temps (ms)</source>
+      <translation>الزمن (ms)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>e2 (mV)  -  VR mis à l'échelle</source>
+      <translation>e2 (mV)  -  VR بمقياس معدل</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>dVR/dt maximale</source>
+      <translation>‏dVR/dt القصوى</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>e2 (½ crête à crête)</source>
+      <translation>e2 (½ من القمة إلى القمة)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>&lt;b&gt;TP4, expérience 3.&lt;/b&gt; Un triangle donne un carré, un sinus donne un cosinus : les deux bobines réalisent une &lt;b&gt;dérivation&lt;/b&gt;, avec un signe −.&lt;br&gt;&lt;br&gt;Avec un carré, e2 est une suite de pics très brefs aux changements.&lt;br&gt;&lt;br&gt;&lt;b&gt;Formules&lt;/b&gt;&lt;br&gt;B1 = µ0·N1·i/l1 et i = VR/R&lt;br&gt;e2 = −µ0·N1·N2·S2/(l1·R)·dVR/dt&lt;br&gt;&lt;br&gt;Données : l1 = 20 cm, rayon de l'induit = 1,5 cm. Calculez e2 théorique et comparez au relevé.</source>
+      <translation>&lt;b&gt;التجربة 4، الجزء 3.&lt;/b&gt; المثلثية تعطي مربعة والجيب يعطي جيب التمام: الملفان ينجزان &lt;b&gt;اشتقاقًا&lt;/b&gt; بإشارة سالبة.&lt;br&gt;&lt;br&gt;مع الموجة المربعة تكون e2 سلسلة من القمم القصيرة جدًا عند التغيرات.&lt;br&gt;&lt;br&gt;&lt;b&gt;الصيغ&lt;/b&gt;&lt;br&gt;B1 = µ0·N1·i/l1 و i = VR/R&lt;br&gt;e2 = −µ0·N1·N2·S2/(l1·R)·dVR/dt&lt;br&gt;&lt;br&gt;المعطيات: l1 = 20 cm، نصف قطر الملف المحرَّض = 1.5 cm. احسب e2 النظرية وقارنها بالقياس.</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Fermer le circuit</source>
+      <translation>إغلاق الدارة</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Champ de l'aimant B</source>
+      <translation>مجال المغناطيس B</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Pôle nord vers le haut</source>
+      <translation>القطب الشمالي نحو الأعلى</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Remettre la barre au milieu</source>
+      <translation>إعادة القضيب إلى الوسط</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Force trop faible pour vaincre les frottements</source>
+      <translation>القوة أضعف من أن تتغلب على الاحتكاك</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>La force de Laplace pousse la barre</source>
+      <translation>قوة لابلاس تدفع القضيب</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Fermez le circuit pour faire passer le courant</source>
+      <translation>أغلق الدارة ليمر التيار</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Position de la barre (cm)</source>
+      <translation>موضع القضيب (cm)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Sens</source>
+      <translation>الاتجاه</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>vers la droite</source>
+      <translation>نحو اليمين</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>vers la gauche</source>
+      <translation>نحو اليسار</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>&lt;b&gt;TP5, expérience 1.&lt;/b&gt; Essayez les 4 cas : deux sens du courant, deux sens de l'aimant. Inverser les deux à la fois ne change pas la force.&lt;br&gt;&lt;br&gt;&lt;b&gt;Main droite&lt;/b&gt; : pouce = I, index = B, majeur = F.&lt;br&gt;&lt;br&gt;&lt;b&gt;Formules&lt;/b&gt;&lt;br&gt;dF = I·dl ∧ B, donc ici F = I·l·B&lt;br&gt;Données : écart entre les rails l = 6 cm, barre de 8 g.</source>
+      <translation>&lt;b&gt;التجربة 5، الجزء 1.&lt;/b&gt; جرّب الحالات الأربع: اتجاهان للتيار واتجاهان للمغناطيس. عكسهما معًا لا يغير القوة.&lt;br&gt;&lt;br&gt;&lt;b&gt;اليد اليمنى&lt;/b&gt;: الإبهام = I، السبابة = B، الوسطى = F.&lt;br&gt;&lt;br&gt;&lt;b&gt;الصيغ&lt;/b&gt;&lt;br&gt;dF = I·dl ∧ B، إذن هنا F = I·l·B&lt;br&gt;المعطيات: المسافة بين السكتين l = 6 cm، قضيب 8 g.</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Aimant</source>
+      <translation>المغناطيس</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Cube (0,95 g)</source>
+      <translation>مكعب (0.95 g)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Cylindre (1,26 g)</source>
+      <translation>أسطوانة (1.26 g)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Tube</source>
+      <translation>الأنبوب</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Étroit (1,035 m)</source>
+      <translation>ضيق (1.035 m)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Large (1,345 m)</source>
+      <translation>واسع (1.345 m)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Matière du tube</source>
+      <translation>مادة الأنبوب</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Cuivre</source>
+      <translation>نحاس</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Aluminium</source>
+      <translation>ألومنيوم</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Plastique (isolant)</source>
+      <translation>بلاستيك (عازل)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Lâcher l'aimant</source>
+      <translation>إفلات المغناطيس</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Remettre en haut</source>
+      <translation>إعادة إلى الأعلى</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Chute libre</source>
+      <translation>سقوط حر</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Dans le tube</source>
+      <translation>في الأنبوب</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Chute libre : %1</source>
+      <translation>السقوط الحر: %1</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Distance parcourue (cm)</source>
+      <translation>المسافة المقطوعة (cm)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Lâchez l'aimant pour tracer sa chute</source>
+      <translation>أفلت المغناطيس لرسم سقوطه</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>cylindre</source>
+      <translation>أسطوانة</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>cube</source>
+      <translation>مكعب</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Longueur</source>
+      <translation>الطول</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Durée dans le tube</source>
+      <translation>المدة في الأنبوب</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Durée en chute libre</source>
+      <translation>مدة السقوط الحر</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>&lt;b&gt;TP5, expérience 2.&lt;/b&gt; Relevez la durée dans les 4 cas (2 aimants × 2 tubes). Essayez aussi le tube en plastique : sans courant induit, pas de freinage.&lt;br&gt;&lt;br&gt;L'aimant qui tombe fait varier le flux dans le tube : des &lt;b&gt;courants de Foucault&lt;/b&gt; apparaissent et s'opposent à la chute (loi de Lenz).&lt;br&gt;&lt;br&gt;&lt;b&gt;Formules&lt;/b&gt;&lt;br&gt;Chute libre : t = √(2·h/g)&lt;br&gt;Vitesse limite : m·g = α·v, donc α = m·g·t/h&lt;br&gt;&lt;br&gt;&lt;i&gt;Le TP ne donne ni le diamètre ni l'épaisseur des tubes : on prend 10 et 14 mm intérieurs et 1 mm d'épaisseur. Vos durées réelles peuvent différer.&lt;/i&gt;</source>
+      <translation>&lt;b&gt;التجربة 5، الجزء 2.&lt;/b&gt; سجّل المدة في الحالات الأربع (مغناطيسان × أنبوبان). جرّب أيضًا الأنبوب البلاستيكي: بلا تيار محرَّض لا يوجد كبح.&lt;br&gt;&lt;br&gt;المغناطيس الساقط يغير التدفق في الأنبوب: تظهر &lt;b&gt;تيارات فوكو&lt;/b&gt; وتعاكس السقوط (قانون لنز).&lt;br&gt;&lt;br&gt;&lt;b&gt;الصيغ&lt;/b&gt;&lt;br&gt;السقوط الحر: t = √(2·h/g)&lt;br&gt;السرعة الحدية: m·g = α·v، إذن α = m·g·t/h&lt;br&gt;&lt;br&gt;&lt;i&gt;ورقة التجربة لا تعطي قطر الأنبوبين ولا سمكهما: نفترض قطرين داخليين 10 و14 mm وسمكًا 1 mm. قد تختلف مددك الحقيقية.&lt;/i&gt;</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <location filename="emlab_tp.cpp" line="+294" />
+      <source>TP de physique appliquée</source>
+      <translation>تجارب الفيزياء التطبيقية</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <location filename="emlab_tp.cpp" line="+1" />
+      <source>TP1 - Sonde Pt100 et pont de Wheatstone</source>
+      <translation>التجربة 1 - مجس Pt100 وجسر ويتستون</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <location filename="emlab_tp.cpp" line="+1" />
+      <source>TP2 - Capteur à effet Hall</source>
+      <translation>التجربة 2 - حساس تأثير هول</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <location filename="emlab_tp.cpp" line="+1" />
+      <source>TP3 - Loi de Lenz-Faraday</source>
+      <translation>التجربة 3 - قانون لنز-فاراداي</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <location filename="emlab_tp.cpp" line="+1" />
+      <source>TP4 - Expérience d'Œrsted</source>
+      <translation>التجربة 4 - تجربة أورستد</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <location filename="emlab_tp.cpp" line="+1" />
+      <source>TP4 - Spire suspendue et aimant</source>
+      <translation>التجربة 4 - حلقة معلقة ومغناطيس</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <location filename="emlab_tp.cpp" line="+1" />
+      <source>TP4 - Deux bobines concentriques</source>
+      <translation>التجربة 4 - ملفان متحدا المركز</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <location filename="emlab_tp.cpp" line="+1" />
+      <source>TP5 - Rails de Laplace</source>
+      <translation>التجربة 5 - سكتا لابلاس</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <location filename="emlab_tp.cpp" line="+1" />
+      <source>TP5 - Aimant dans un tube</source>
+      <translation>التجربة 5 - مغناطيس في أنبوب</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Aimants</source>
+      <translation>المغانط</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Aucun (la Terre seule)</source>
+      <translation>لا شيء (الأرض وحدها)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Un aimant</source>
+      <translation>مغناطيس واحد</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Deux aimants</source>
+      <translation>مغناطيسان</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Orientation du premier aimant</source>
+      <translation>اتجاه المغناطيس الأول</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Orientation du second aimant</source>
+      <translation>اتجاه المغناطيس الثاني</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Lignes de champ</source>
+      <translation>خطوط المجال</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Champ terrestre (20 µT)</source>
+      <translation>المجال الأرضي (20 µT)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Nord</source>
+      <translation>الشمال</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Glissez la boussole et les aimants à la souris.</source>
+      <translation>اسحب البوصلة والمغانط بالفأرة.</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>répulsion</source>
+      <translation>تنافر</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>attraction</source>
+      <translation>تجاذب</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>B à la boussole</source>
+      <translation>‏B عند البوصلة</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Force entre aimants</source>
+      <translation>القوة بين المغناطيسين</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Effet</source>
+      <translation>الأثر</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>L'aiguille s'aligne sur le champ : elle est &lt;b&gt;tangente&lt;/b&gt; à la ligne de champ. Hors de l'aimant, les lignes vont du nord vers le sud.&lt;br&gt;&lt;br&gt;Éloignez la boussole de l'aimant : le champ terrestre finit par l'emporter.&lt;br&gt;&lt;br&gt;Avec deux aimants : deux pôles identiques se repoussent, deux pôles opposés s'attirent.</source>
+      <translation>تصطف الإبرة مع المجال: فهي &lt;b&gt;مماسة&lt;/b&gt; لخط المجال. خارج المغناطيس تتجه الخطوط من الشمال إلى الجنوب.&lt;br&gt;&lt;br&gt;أبعد البوصلة عن المغناطيس: يتغلب المجال الأرضي في النهاية.&lt;br&gt;&lt;br&gt;مع مغناطيسين: القطبان المتماثلان يتنافران والمختلفان يتجاذبان.</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Tension du générateur</source>
+      <translation>جهد المولد</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Inverser les fils</source>
+      <translation>عكس السلكين</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Générateur</source>
+      <translation>المولد</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Bobine vue en coupe : le point sort vers vous, la croix s'éloigne. Glissez la boussole.</source>
+      <translation>مقطع في الملف: النقطة تتجه نحوك والصليب يبتعد. اسحب البوصلة.</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Position sur l'axe (cm)</source>
+      <translation>الموضع على المحور (cm)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Champ sur l'axe</source>
+      <translation>المجال على المحور</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>B au centre</source>
+      <translation>‏B في المركز</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Face nord</source>
+      <translation>الوجه الشمالي</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>à droite</source>
+      <translation>على اليمين</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>à gauche</source>
+      <translation>على اليسار</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Alimentée, la bobine devient un &lt;b&gt;électroaimant&lt;/b&gt; avec une face nord et une face sud. Sans courant, plus de champ.&lt;br&gt;&lt;br&gt;&lt;b&gt;Main droite&lt;/b&gt; : les doigts suivent le courant dans les spires, le pouce donne le sens de B, donc la face nord.&lt;br&gt;&lt;br&gt;Inversez les fils : les faces s'échangent. Doublez la tension : B double.&lt;br&gt;&lt;br&gt;Données : 200 spires, rayon 5 cm, 12 Ω. Au centre, B ≈ µ0·N·I/(2·R).</source>
+      <translation>عند التغذية يصبح الملف &lt;b&gt;مغناطيسًا كهربائيًا&lt;/b&gt; له وجه شمالي ووجه جنوبي. بلا تيار لا يوجد مجال.&lt;br&gt;&lt;br&gt;&lt;b&gt;اليد اليمنى&lt;/b&gt;: الأصابع تتبع التيار في اللفات والإبهام يعطي اتجاه B، أي الوجه الشمالي.&lt;br&gt;&lt;br&gt;اعكس السلكين: يتبادل الوجهان. ضاعف الجهد: يتضاعف B.&lt;br&gt;&lt;br&gt;المعطيات: 200 لفة، نصف القطر 5 cm، 12 Ω. في المركز B ≈ µ0·N·I/(2·R).</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>%1 spires, %2 cm</source>
+      <translation>%1 لفة، %2 cm</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Portion alimentée</source>
+      <translation>الجزء المغذى</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Position de la sonde</source>
+      <translation>موضع المجس</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Ampèremètre</source>
+      <translation>أميتر</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Teslamètre</source>
+      <translation>تسلامتر</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Glissez la sonde le long de l'axe (cm depuis le centre)</source>
+      <translation>اسحب المجس على طول المحور (cm من المركز)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>bord</source>
+      <translation>الحافة</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>B mesuré</source>
+      <translation>‏B المقاس</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Relevez B au centre pour plusieurs courants : B est &lt;b&gt;proportionnel à I&lt;/b&gt;.&lt;br&gt;&lt;br&gt;Déplacez la sonde : le champ est presque uniforme à l'intérieur et tombe de moitié au bord.&lt;br&gt;&lt;br&gt;Raccourcissez la bobine : la formule du solénoïde infini µ0·n·I devient fausse.&lt;br&gt;&lt;br&gt;&lt;b&gt;Formule&lt;/b&gt;&lt;br&gt;B = µ0·n·I avec n = N/L ≈ 480 spires par mètre. Diamètre : 5 cm.</source>
+      <translation>سجّل B في المركز لعدة تيارات: B &lt;b&gt;متناسب مع I&lt;/b&gt;.&lt;br&gt;&lt;br&gt;حرّك المجس: المجال شبه منتظم في الداخل وينخفض إلى النصف عند الحافة.&lt;br&gt;&lt;br&gt;قصّر الملف: تصبح صيغة الملف اللولبي اللانهائي µ0·n·I خاطئة.&lt;br&gt;&lt;br&gt;&lt;b&gt;الصيغة&lt;/b&gt;&lt;br&gt;B = µ0·n·I حيث n = N/L ≈ 480 لفة في المتر. القطر: 5 cm.</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Particule</source>
+      <translation>الجسيم</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Électron (charge −)</source>
+      <translation>إلكترون (شحنة −)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Positon (charge +)</source>
+      <translation>بوزيترون (شحنة +)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Champ magnétique B</source>
+      <translation>المجال المغناطيسي B</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Champ électrique E</source>
+      <translation>المجال الكهربائي E</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Vitesse de départ</source>
+      <translation>السرعة الابتدائية</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Relancer</source>
+      <translation>إعادة الإطلاق</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Ralenti environ 100 millions de fois. Cercle avec un point : B vient vers vous.</source>
+      <translation>مبطأ نحو 100 مليون مرة. دائرة بنقطة: B يتجه نحوك.</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Temps (ns)</source>
+      <translation>الزمن (ns)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Vitesse</source>
+      <translation>السرعة</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Rayon m·v/(q·B)</source>
+      <translation>نصف القطر m·v/(q·B)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Période</source>
+      <translation>الدور</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Dérive E/B</source>
+      <translation>الانجراف E/B</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Avec B seul, la force reste perpendiculaire à la vitesse : la particule tourne en cercle et &lt;b&gt;sa vitesse ne change pas&lt;/b&gt;.&lt;br&gt;&lt;br&gt;Doublez la vitesse : le rayon double, mais la période reste la même. Changez le signe de la charge : elle tourne dans l'autre sens.&lt;br&gt;&lt;br&gt;Ajoutez E : le cercle dérive à la vitesse E/B, dans le même sens pour les deux charges.&lt;br&gt;&lt;br&gt;&lt;b&gt;Formules&lt;/b&gt;&lt;br&gt;F = q·(E + v ∧ B)&lt;br&gt;r = m·v/(q·B)&lt;br&gt;T = 2π·m/(q·B)</source>
+      <translation>مع B وحده تبقى القوة عمودية على السرعة: يدور الجسيم في دائرة و&lt;b&gt;لا تتغير سرعته&lt;/b&gt;.&lt;br&gt;&lt;br&gt;ضاعف السرعة: يتضاعف نصف القطر ويبقى الدور نفسه. غيّر إشارة الشحنة: يدور في الاتجاه الآخر.&lt;br&gt;&lt;br&gt;أضف E: تنجرف الدائرة بالسرعة E/B في الاتجاه نفسه للشحنتين.&lt;br&gt;&lt;br&gt;&lt;b&gt;الصيغ&lt;/b&gt;&lt;br&gt;F = q·(E + v ∧ B)&lt;br&gt;r = m·v/(q·B)&lt;br&gt;T = 2π·m/(q·B)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Champ B</source>
+      <translation>المجال B</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Tours par seconde</source>
+      <translation>دورات في الثانية</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Faire tourner la spire</source>
+      <translation>تدوير الحلقة</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Flux Φ</source>
+      <translation>التدفق Φ</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>f.é.m. e</source>
+      <translation>ق.د.ك e</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Spire vue par la tranche. Vous pouvez la tourner à la souris.</source>
+      <translation>الحلقة من الجانب. يمكنك تدويرها بالفأرة.</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>e maximale</source>
+      <translation>‏e القصوى</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>C'est le principe de l'&lt;b&gt;alternateur&lt;/b&gt;. Quand le flux est maximal, il ne varie plus : la f.é.m. est nulle. Quand le flux passe par zéro, il varie le plus vite : la f.é.m. est maximale.&lt;br&gt;&lt;br&gt;Doublez la vitesse : la fréquence et l'amplitude de e doublent, mais pas le flux.&lt;br&gt;&lt;br&gt;&lt;b&gt;Formules&lt;/b&gt;&lt;br&gt;Φ = N·B·S·cos θ&lt;br&gt;e = −dΦ/dt = N·B·S·ω·sin θ&lt;br&gt;Surface de la spire : 100 cm²</source>
+      <translation>هذا مبدأ &lt;b&gt;المنوب&lt;/b&gt;. عندما يكون التدفق أعظميًا لا يتغير: ق.د.ك معدومة. وعندما يمر بالصفر يتغير بأقصى سرعة: ق.د.ك أعظمية.&lt;br&gt;&lt;br&gt;ضاعف السرعة: يتضاعف تردد e وسعتها، لا التدفق.&lt;br&gt;&lt;br&gt;&lt;b&gt;الصيغ&lt;/b&gt;&lt;br&gt;Φ = N·B·S·cos θ&lt;br&gt;e = −dΦ/dt = N·B·S·ω·sin θ&lt;br&gt;مساحة الحلقة: 100 cm²</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Objet chargé</source>
+      <translation>الجسم المشحون</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Boule pleine</source>
+      <translation>كرة مصمتة</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Sphère creuse</source>
+      <translation>كرة مجوفة</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Fil infini</source>
+      <translation>سلك لانهائي</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Cylindre plein infini</source>
+      <translation>أسطوانة مصمتة لانهائية</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Rayon de la surface de Gauss r/R</source>
+      <translation>نصف قطر سطح غاوس r/R</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Surface de Gauss : une sphère</source>
+      <translation>سطح غاوس: كرة</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Surface de Gauss : un cylindre</source>
+      <translation>سطح غاوس: أسطوانة</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Glissez la surface en pointillés.</source>
+      <translation>اسحب السطح المتقطع.</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Objet vu en coupe. Glissez la surface en pointillés.</source>
+      <translation>الجسم في مقطع. اسحب السطح المتقطع.</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>surface de l'objet</source>
+      <translation>سطح الجسم</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Seules les charges &lt;b&gt;à l'intérieur&lt;/b&gt; de la surface de Gauss comptent.&lt;br&gt;&lt;br&gt;Dans la sphère creuse, Qint = 0 : le champ est nul. Dans la boule pleine, E augmente avec r.&lt;br&gt;&lt;br&gt;Dehors, E diminue en 1/r² pour une sphère et en 1/r pour un fil ou un cylindre.&lt;br&gt;&lt;br&gt;&lt;b&gt;Formule&lt;/b&gt;&lt;br&gt;Flux de E à travers la surface = Qint/ε0&lt;br&gt;Pour le fil, R est une distance choisie comme référence.</source>
+      <translation>لا تُحسب إلا الشحنات &lt;b&gt;داخل&lt;/b&gt; سطح غاوس.&lt;br&gt;&lt;br&gt;في الكرة المجوفة Qint = 0: المجال معدوم. في الكرة المصمتة يزداد E مع r.&lt;br&gt;&lt;br&gt;في الخارج يتناقص E وفق 1/r² للكرة ووفق 1/r للسلك أو الأسطوانة.&lt;br&gt;&lt;br&gt;&lt;b&gt;الصيغة&lt;/b&gt;&lt;br&gt;تدفق E عبر السطح = Qint/ε0&lt;br&gt;بالنسبة للسلك، R مسافة مختارة كمرجع.</translation>
+    </message>
+    <message>
+      <location line="+8" />
+      <source>Tension U</source>
+      <translation>الجهد U</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Couple de charge</source>
+      <translation>عزم الحمل</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Cadres sur le rotor</source>
+      <translation>الإطارات على الدوار</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>1 cadre</source>
+      <translation>إطار واحد</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>2 cadres</source>
+      <translation>إطاران</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>6 cadres</source>
+      <translation>6 إطارات</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Collecteur et balais</source>
+      <translation>المبدل والفرش</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Champ radial</source>
+      <translation>مجال شعاعي</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Montrer le courant</source>
+      <translation>إظهار التيار</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Montrer les forces</source>
+      <translation>إظهار القوى</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Lancer à la main</source>
+      <translation>تدوير باليد</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>collecteur et balais</source>
+      <translation>المبدل والفرش</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>bagues lisses : le courant ne s'inverse plus</source>
+      <translation>حلقات انزلاق: التيار لم يعد ينعكس</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>tr/min</source>
+      <translation>د/د</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Point mort : lancez-le à la main</source>
+      <translation>نقطة ميتة: أدره باليد</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Sans collecteur, le cadre se bloque</source>
+      <translation>بدون مبدل يتوقف الإطار</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Bloqué : la charge est trop forte</source>
+      <translation>متوقف: الحمل كبير جدًا</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Angle du rotor (°)</source>
+      <translation>زاوية الدوار (°)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Couple au démarrage (N·m)</source>
+      <translation>عزم الإقلاع (N·m)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Couple</source>
+      <translation>العزم</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>f.c.é.m.</source>
+      <translation>ق.د.ك العكسية</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Couple moteur</source>
+      <translation>عزم المحرك</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Puissance mécanique</source>
+      <translation>القدرة الميكانيكية</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Les forces de Laplace sur les deux côtés du cadre sont opposées : elles le font tourner.&lt;br&gt;&lt;br&gt;Tous les demi-tours, le &lt;b&gt;collecteur&lt;/b&gt; inverse le courant. Décochez-le : le cadre oscille puis se bloque.&lt;br&gt;&lt;br&gt;Passez à 2 puis 6 cadres, ou au champ radial : le couple devient régulier et le point mort disparaît.&lt;br&gt;&lt;br&gt;&lt;b&gt;Formules&lt;/b&gt;&lt;br&gt;F = I·l·B&lt;br&gt;U = E + R·I avec E = k·Ω&lt;br&gt;C = k·I&lt;br&gt;Ici k = 1 V·s/rad et R = 2 Ω.</source>
+      <translation>قوتا لابلاس على جانبي الإطار متعاكستان: فتديرانه.&lt;br&gt;&lt;br&gt;كل نصف دورة يعكس &lt;b&gt;المبدل&lt;/b&gt; التيار. ألغِ تحديده: يتأرجح الإطار ثم يتوقف.&lt;br&gt;&lt;br&gt;انتقل إلى إطارين ثم 6، أو إلى المجال الشعاعي: يصبح العزم منتظمًا وتختفي النقطة الميتة.&lt;br&gt;&lt;br&gt;&lt;b&gt;الصيغ&lt;/b&gt;&lt;br&gt;F = I·l·B&lt;br&gt;U = E + R·I حيث E = k·Ω&lt;br&gt;C = k·I&lt;br&gt;هنا k = 1 V·s/rad و R = 2 Ω.</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Type de moteur</source>
+      <translation>نوع المحرك</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Synchrone triphasé</source>
+      <translation>تزامني ثلاثي الطور</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Asynchrone (à cage)</source>
+      <translation>لا تزامني (ذو قفص)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Brushless (sans balais)</source>
+      <translation>بدون فرش</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Pas à pas</source>
+      <translation>خطوي</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Vitesse demandée (négatif : marche arrière)</source>
+      <translation>السرعة المطلوبة (سالبة: للخلف)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>tr/s</source>
+      <translation>د/ث</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Charge (1 = couple maximal)</source>
+      <translation>الحمل (1 = العزم الأقصى)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Pas à pas : avancer tout seul</source>
+      <translation>خطوي: التقدم تلقائيًا</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Pas à pas : faire un pas</source>
+      <translation>خطوي: خطوة واحدة</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Repartir de l'arrêt</source>
+      <translation>البدء من السكون</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Décroché : la charge dépasse le couple maximal</source>
+      <translation>فقدان التزامن: الحمل يتجاوز العزم الأقصى</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Le rotor suit exactement le champ</source>
+      <translation>الدوار يتبع المجال تمامًا</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Accrochage en cours</source>
+      <translation>جارٍ الدخول في التزامن</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Calé : la charge est trop forte au démarrage</source>
+      <translation>متوقف: الحمل كبير جدًا عند الإقلاع</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Le rotor glisse de %1 % derrière le champ</source>
+      <translation>الدوار ينزلق بنسبة %1 % خلف المجال</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Freinage régénératif : l'énergie retourne à la batterie</source>
+      <translation>كبح استرجاعي: الطاقة تعود إلى البطارية</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Le champ garde environ 90° d'avance sur le rotor</source>
+      <translation>يبقى المجال متقدمًا على الدوار بنحو 90°</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Pas perdus : la charge est trop forte</source>
+      <translation>خطوات ضائعة: الحمل كبير جدًا</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Un pas = 60° ici, contre 1,8° sur un vrai moteur (200 pas par tour)</source>
+      <translation>الخطوة = 60° هنا، مقابل 1.8° في محرك حقيقي (200 خطوة في الدورة)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Réseau ou onduleur triphasé</source>
+      <translation>الشبكة أو عاكس ثلاثي الطور</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Batterie et onduleur</source>
+      <translation>البطارية والعاكس</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Carte de commande</source>
+      <translation>بطاقة التحكم</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Champ</source>
+      <translation>المجال</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Rotor</source>
+      <translation>الدوار</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Carrés jaunes : capteurs de position actifs. Vert : champ du stator.</source>
+      <translation>المربعات الصفراء: حساسات الموضع النشطة. الأخضر: مجال الساكن.</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Vert : champ du stator. Rouge et bleu : pôles N et S.</source>
+      <translation>الأخضر: مجال الساكن. الأحمر والأزرق: القطبان N و S.</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Courant (relatif)</source>
+      <translation>التيار (نسبي)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Charge</source>
+      <translation>الحمل</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Glissement</source>
+      <translation>الانزلاق</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Avance du champ</source>
+      <translation>تقدم المجال</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Trois bobinages décalés de 120° et trois courants décalés de 120° créent un &lt;b&gt;champ qui tourne&lt;/b&gt;.&lt;br&gt;&lt;br&gt;&lt;b&gt;Synchrone&lt;/b&gt; : le rotor aimanté suit le champ à la même vitesse. Montez la charge au-dessus de 1 : il décroche.&lt;br&gt;&lt;br&gt;&lt;b&gt;Asynchrone&lt;/b&gt; : le champ induit des courants dans la cage. Le rotor tourne toujours un peu moins vite : c'est le glissement.&lt;br&gt;&lt;br&gt;&lt;b&gt;Brushless&lt;/b&gt; : des capteurs indiquent quelles bobines alimenter. C'est le moteur des voitures électriques. Baissez vite la vitesse pour voir le freinage régénératif.&lt;br&gt;&lt;br&gt;&lt;b&gt;Pas à pas&lt;/b&gt; : chaque commutation fait avancer le rotor d'un angle précis.</source>
+      <translation>ثلاث لفائف متباعدة بزاوية 120° وثلاثة تيارات مزاحة بمقدار 120° تولد &lt;b&gt;مجالًا دوارًا&lt;/b&gt;.&lt;br&gt;&lt;br&gt;&lt;b&gt;التزامني&lt;/b&gt;: يتبع الدوار الممغنط المجال بالسرعة نفسها. ارفع الحمل فوق 1: يفقد التزامن.&lt;br&gt;&lt;br&gt;&lt;b&gt;اللاتزامني&lt;/b&gt;: يحرض المجال تيارات في القفص. يدور الدوار دائمًا أبطأ قليلًا: هذا هو الانزلاق.&lt;br&gt;&lt;br&gt;&lt;b&gt;بدون فرش&lt;/b&gt;: تحدد الحساسات الملفات الواجب تغذيتها. إنه محرك السيارات الكهربائية. خفّض السرعة بسرعة لترى الكبح الاسترجاعي.&lt;br&gt;&lt;br&gt;&lt;b&gt;الخطوي&lt;/b&gt;: كل تبديل يقدّم الدوار بزاوية دقيقة.</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Fréquence du son</source>
+      <translation>تردد الصوت</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Amplitude du courant</source>
+      <translation>سعة التيار</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>aimant</source>
+      <translation>مغناطيس</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>membrane</source>
+      <translation>الغشاء</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Déplacement</source>
+      <translation>الإزاحة</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Animation ralentie : la membrane fait en réalité %1 allers-retours par seconde.</source>
+      <translation>حركة مبطأة: يهتز الغشاء في الواقع %1 مرة في الثانية.</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Fréquence (Hz)</source>
+      <translation>التردد (Hz)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Amplitude du déplacement (mm)</source>
+      <translation>سعة الإزاحة (mm)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Membrane</source>
+      <translation>الغشاء</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>résonance</source>
+      <translation>الرنين</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Force maximale</source>
+      <translation>القوة القصوى</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>La bobine est placée dans le champ radial d'un aimant. Le courant du son crée une &lt;b&gt;force de Laplace&lt;/b&gt; qui pousse puis tire la membrane.&lt;br&gt;&lt;br&gt;Fréquence du courant = fréquence du son. Plus le courant est fort, plus le son est fort.&lt;br&gt;&lt;br&gt;Plus la fréquence monte, plus le mouvement est petit.&lt;br&gt;&lt;br&gt;&lt;b&gt;Formule&lt;/b&gt;&lt;br&gt;F = B·l·I avec B·l = 5 T·m</source>
+      <translation>يوضع الملف في المجال الشعاعي لمغناطيس. يولد تيار الصوت &lt;b&gt;قوة لابلاس&lt;/b&gt; تدفع الغشاء ثم تسحبه.&lt;br&gt;&lt;br&gt;تردد التيار = تردد الصوت. كلما زاد التيار ارتفع الصوت.&lt;br&gt;&lt;br&gt;كلما ارتفع التردد صغرت الحركة.&lt;br&gt;&lt;br&gt;&lt;b&gt;الصيغة&lt;/b&gt;&lt;br&gt;F = B·l·I حيث B·l = 5 T·m</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Servomoteur</source>
+      <translation>محرك مؤازر</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Moteur linéaire</source>
+      <translation>محرك خطي</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Vibreur de téléphone</source>
+      <translation>هزاز الهاتف</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Servo : angle demandé</source>
+      <translation>المؤازر: الزاوية المطلوبة</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Linéaire : vitesse</source>
+      <translation>الخطي: السرعة</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Vibreur : vitesse</source>
+      <translation>الهزاز: السرعة</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>moteur CC</source>
+      <translation>محرك مستمر</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>réducteur</source>
+      <translation>علبة تخفيض</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>capteur d'angle + carte</source>
+      <translation>حساس الزاوية + البطاقة</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Signal de commande (20 ms)</source>
+      <translation>إشارة التحكم (20 ms)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>impulsion : %1 ms</source>
+      <translation>النبضة: %1 ms</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Angle</source>
+      <translation>الزاوية</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>chariot</source>
+      <translation>العربة</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Un stator déroulé : le champ glisse au lieu de tourner et entraîne le chariot (ralenti).</source>
+      <translation>ساكن مفرود: ينزلق المجال بدل أن يدور ويجر العربة (مبطأ).</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Une masse décentrée tourne : la force change sans cesse de direction, tout l'appareil vibre.</source>
+      <translation>تدور كتلة غير متمركزة: يتغير اتجاه القوة باستمرار فيهتز الجهاز كله.</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Force</source>
+      <translation>القوة</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Animation ralentie 100 fois</source>
+      <translation>حركة مبطأة 100 مرة</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Angle (°)</source>
+      <translation>الزاوية (°)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Demandé</source>
+      <translation>المطلوبة</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Obtenu</source>
+      <translation>الفعلية</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Vitesse (m/s)</source>
+      <translation>السرعة (m/s)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Fréquence des courants (Hz)</source>
+      <translation>تردد التيارات (Hz)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Vitesse (tr/min)</source>
+      <translation>السرعة (د/د)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Force (N)</source>
+      <translation>القوة (N)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Servo : demandé / obtenu</source>
+      <translation>المؤازر: المطلوبة / الفعلية</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Linéaire : fréquence</source>
+      <translation>الخطي: التردد</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Vibreur : force</source>
+      <translation>الهزاز: القوة</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>&lt;b&gt;Servomoteur&lt;/b&gt; : un moteur CC, un réducteur et un capteur d'angle. La carte corrige jusqu'à atteindre l'angle demandé par la largeur de l'impulsion (1 à 2 ms).&lt;br&gt;&lt;br&gt;&lt;b&gt;Moteur linéaire&lt;/b&gt; : v = 2·τ·f, avec τ = 6 cm entre deux pôles.&lt;br&gt;&lt;br&gt;&lt;b&gt;Vibreur&lt;/b&gt; : F = m·r·ω², avec m = 1 g et r = 2 mm. Doublez la vitesse : la force est multipliée par 4.</source>
+      <translation>&lt;b&gt;المحرك المؤازر&lt;/b&gt;: محرك مستمر وعلبة تخفيض وحساس زاوية. تصحح البطاقة حتى بلوغ الزاوية التي يحددها عرض النبضة (1 إلى 2 ms).&lt;br&gt;&lt;br&gt;&lt;b&gt;المحرك الخطي&lt;/b&gt;: v = 2·τ·f حيث τ = 6 cm بين قطبين.&lt;br&gt;&lt;br&gt;&lt;b&gt;الهزاز&lt;/b&gt;: F = m·r·ω² حيث m = 1 g و r = 2 mm. ضاعف السرعة: تتضاعف القوة 4 مرات.</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <location filename="emlab_motor.cpp" line="+226" />
+      <source>Moteurs et applications</source>
+      <translation>المحركات والتطبيقات</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <location filename="emlab_motor.cpp" line="+1" />
+      <source>Moteur à courant continu</source>
+      <translation>محرك التيار المستمر</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <location filename="emlab_motor.cpp" line="+1" />
+      <source>Moteurs à champ tournant</source>
+      <translation>محركات المجال الدوار</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <location filename="emlab_motor.cpp" line="+1" />
+      <source>Servomoteur, linéaire et vibreur</source>
+      <translation>المؤازر والخطي والهزاز</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <location filename="emlab_motor.cpp" line="+1" />
+      <source>Haut-parleur</source>
+      <translation>مكبر الصوت</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Copier</source>
+      <translation>نسخ</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Courant</source>
+      <translation>التيار</translation>
     </message>
   </context>
   <context>
@@ -4118,7 +5817,12 @@ P &lt; 0: اعكس الأسلاك أو الماسك</translation>
   <context>
     <name>MainWindow</name>
     <message>
-      <location filename="mainwindow.cpp" line="+237" />
+      <location filename="mainwindow.ui" line="+14" />
+      <source>MainWindow</source>
+      <translation type="unfinished" />
+    </message>
+    <message>
+      <location filename="mainwindow.cpp" line="+238" />
       <source>%1 : double-cliquez dans le schéma pour le poser.</source>
       <translation>%1: انقر نقرًا مزدوجًا في المخطط لوضعه.</translation>
     </message>
@@ -4447,7 +6151,17 @@ P &lt; 0: اعكس الأسلاك أو الماسك</translation>
       <translation>تحديد (Esc)</translation>
     </message>
     <message>
-      <location line="+11" />
+      <location line="+9" />
+      <source>Laboratoire</source>
+      <translation>المختبر</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Revenir au laboratoire d'électromagnétisme</source>
+      <translation>العودة إلى مختبر الكهرومغناطيسية</translation>
+    </message>
+    <message>
+      <location line="+4" />
       <source>Couper (Ctrl+X)</source>
       <translation>قص (Ctrl+X)</translation>
     </message>
@@ -4488,12 +6202,12 @@ P &lt; 0: اعكس الأسلاك أو الماسك</translation>
     </message>
     <message>
       <location line="+1" />
-      <location line="+364" />
+      <location line="+386" />
       <source>Numéroter le schéma</source>
       <translation>ترقيم المخطط</translation>
     </message>
     <message>
-      <location line="-363" />
+      <location line="-385" />
       <source>Vue du folio entier (Ctrl+0)</source>
       <translation>عرض الصفحة كاملة (Ctrl+0)</translation>
     </message>
@@ -4616,7 +6330,7 @@ Redémarrer Voltix maintenant ?</source>
       <translation>محاكاة متحركة للمخطط: انقر على الأزرار والمفاتيح والقواطع؛ تستجيب الملامسات والمصابيح والمحركات والمتحكمات المنطقية (Ctrl+F5).</translation>
     </message>
     <message>
-      <location line="+104" />
+      <location line="+126" />
       <source>Renommer le folio</source>
       <translation>إعادة تسمية الصفحة</translation>
     </message>
@@ -5582,6 +7296,111 @@ puis des colonnes, puis de haut en bas</source>
   <context>
     <name>Schema</name>
     <message>
+      <location filename="elecsim.cpp" line="+386" />
+      <source>%1 : position %2</source>
+      <translation>%1: الوضع %2</translation>
+    </message>
+    <message>
+      <location line="+6" />
+      <source>%1 enfoncé</source>
+      <translation>%1 مضغوط</translation>
+    </message>
+    <message>
+      <location line="+4" />
+      <source>actionné</source>
+      <translation>مُفعَّل</translation>
+    </message>
+    <message>
+      <location line="+0" />
+      <source>relâché</source>
+      <translation>محرَّر</translation>
+    </message>
+    <message>
+      <location line="+6" />
+      <source>ouvert</source>
+      <translation>مفتوح</translation>
+    </message>
+    <message>
+      <location line="+0" />
+      <source>fermé</source>
+      <translation>مغلق</translation>
+    </message>
+    <message>
+      <location line="+5" />
+      <source>Relais thermique %1 %2</source>
+      <translation>المرحّل الحراري %1 %2</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>déclenché (surcharge simulée)</source>
+      <translation>مفصول (حمل زائد محاكى)</translation>
+    </message>
+    <message>
+      <location line="+0" />
+      <source>réarmé</source>
+      <translation>أُعيد تسليحه</translation>
+    </message>
+    <message>
+      <location line="+264" />
+      <source>Le circuit ne se stabilise pas (relais qui battent) : vérifiez les auto-maintiens et verrouillages.</source>
+      <translation>الدائرة لا تستقر (مرحّلات تتذبذب): تحقق من دوائر الإمساك الذاتي والإقفال.</translation>
+    </message>
+    <message>
+      <location line="+2" />
+      <source>COURT-CIRCUIT : deux potentiels différents sont reliés directement (fils en orange).</source>
+      <translation>دائرة قصر: جهدان مختلفان موصولان مباشرة (الأسلاك بالبرتقالي).</translation>
+    </message>
+    <message>
+      <location line="+56" />
+      <source>étoile</source>
+      <translation>نجمة</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>triangle</source>
+      <translation>دلتا</translation>
+    </message>
+    <message>
+      <location line="+7" />
+      <source>sens 1</source>
+      <translation>الاتجاه 1</translation>
+    </message>
+    <message>
+      <location line="+0" />
+      <source>sens 2</source>
+      <translation>الاتجاه 2</translation>
+    </message>
+    <message>
+      <location line="+2" />
+      <source>couplage ?</source>
+      <translation>التوصيل؟</translation>
+    </message>
+    <message>
+      <location line="+0" />
+      <source>manque une phase</source>
+      <translation>طور مفقود</translation>
+    </message>
+    <message>
+      <location line="+28" />
+      <source>déclenché</source>
+      <translation>مفصول</translation>
+    </message>
+    <message>
+      <location line="+12" />
+      <source>ordre des phases !</source>
+      <translation>ترتيب الأطوار!</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>phases OK</source>
+      <translation>الأطوار سليمة</translation>
+    </message>
+    <message>
+      <location line="+0" />
+      <source>absence de phase</source>
+      <translation>غياب طور</translation>
+    </message>
+    <message>
       <location filename="schemaview.cpp" line="+86" />
       <location line="+632" />
       <location line="+159" />
@@ -6118,124 +7937,9 @@ Ajoutez un symbole « Arrivée réseau » (bibliothèque Sources : L1 L2 L3 N PE
       <source>Analyse AC : gain (dB) et phase (°)</source>
       <translation>تحليل AC: الكسب (dB) والطور (°)</translation>
     </message>
-    <message>
-      <location filename="elecsim.cpp" line="+386" />
-      <source>%1 : position %2</source>
-      <translation>%1: الوضع %2</translation>
-    </message>
-    <message>
-      <location line="+6" />
-      <source>%1 enfoncé</source>
-      <translation>%1 مضغوط</translation>
-    </message>
-    <message>
-      <location line="+4" />
-      <source>actionné</source>
-      <translation>مُفعَّل</translation>
-    </message>
-    <message>
-      <location line="+0" />
-      <source>relâché</source>
-      <translation>محرَّر</translation>
-    </message>
-    <message>
-      <location line="+6" />
-      <source>ouvert</source>
-      <translation>مفتوح</translation>
-    </message>
-    <message>
-      <location line="+0" />
-      <source>fermé</source>
-      <translation>مغلق</translation>
-    </message>
-    <message>
-      <location line="+5" />
-      <source>Relais thermique %1 %2</source>
-      <translation>المرحّل الحراري %1 %2</translation>
-    </message>
-    <message>
-      <location line="+1" />
-      <source>déclenché (surcharge simulée)</source>
-      <translation>مفصول (حمل زائد محاكى)</translation>
-    </message>
-    <message>
-      <location line="+0" />
-      <source>réarmé</source>
-      <translation>أُعيد تسليحه</translation>
-    </message>
-    <message>
-      <location line="+264" />
-      <source>Le circuit ne se stabilise pas (relais qui battent) : vérifiez les auto-maintiens et verrouillages.</source>
-      <translation>الدائرة لا تستقر (مرحّلات تتذبذب): تحقق من دوائر الإمساك الذاتي والإقفال.</translation>
-    </message>
-    <message>
-      <location line="+2" />
-      <source>COURT-CIRCUIT : deux potentiels différents sont reliés directement (fils en orange).</source>
-      <translation>دائرة قصر: جهدان مختلفان موصولان مباشرة (الأسلاك بالبرتقالي).</translation>
-    </message>
-    <message>
-      <location line="+56" />
-      <source>étoile</source>
-      <translation>نجمة</translation>
-    </message>
-    <message>
-      <location line="+1" />
-      <source>triangle</source>
-      <translation>دلتا</translation>
-    </message>
-    <message>
-      <location line="+7" />
-      <source>sens 1</source>
-      <translation>الاتجاه 1</translation>
-    </message>
-    <message>
-      <location line="+0" />
-      <source>sens 2</source>
-      <translation>الاتجاه 2</translation>
-    </message>
-    <message>
-      <location line="+2" />
-      <source>couplage ?</source>
-      <translation>التوصيل؟</translation>
-    </message>
-    <message>
-      <location line="+0" />
-      <source>manque une phase</source>
-      <translation>طور مفقود</translation>
-    </message>
-    <message>
-      <location line="+28" />
-      <source>déclenché</source>
-      <translation>مفصول</translation>
-    </message>
-    <message>
-      <location line="+12" />
-      <source>ordre des phases !</source>
-      <translation>ترتيب الأطوار!</translation>
-    </message>
-    <message>
-      <location line="+1" />
-      <source>phases OK</source>
-      <translation>الأطوار سليمة</translation>
-    </message>
-    <message>
-      <location line="+0" />
-      <source>absence de phase</source>
-      <translation>غياب طور</translation>
-    </message>
   </context>
   <context>
     <name>Voltix</name>
-    <message>
-      <location filename="librarypanel.h" line="+38" />
-      <source>Rechercher un composant…</source>
-      <translation>البحث عن مكوّن…</translation>
-    </message>
-    <message>
-      <location line="+4" />
-      <source>Afficher tous les modules</source>
-      <translation>عرض كل الوحدات</translation>
-    </message>
     <message>
       <location filename="catalog.h" line="+257" />
       <source>Électronique</source>
@@ -6255,6 +7959,16 @@ Ajoutez un symbole « Arrivée réseau » (bibliothèque Sources : L1 L2 L3 N PE
       <location line="+1" />
       <source>Tous les modules</source>
       <translation>كل الوحدات</translation>
+    </message>
+    <message>
+      <location filename="librarypanel.h" line="+38" />
+      <source>Rechercher un composant…</source>
+      <translation>البحث عن مكوّن…</translation>
+    </message>
+    <message>
+      <location line="+4" />
+      <source>Afficher tous les modules</source>
+      <translation>عرض كل الوحدات</translation>
     </message>
     <message>
       <location filename="welcomepage.h" line="+112" />
@@ -6288,8 +8002,8 @@ Ajoutez un symbole « Arrivée réseau » (bibliothèque Sources : L1 L2 L3 N PE
     </message>
     <message>
       <location line="+0" />
-      <source>Bobines et transformateurs</source>
-      <translation>الملفات والمحولات</translation>
+      <source>Laboratoire : TP, champs et moteurs</source>
+      <translation>المختبر: تجارب ومجالات ومحركات</translation>
     </message>
     <message>
       <location line="+109" />

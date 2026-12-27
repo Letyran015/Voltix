@@ -129,7 +129,7 @@ private:
                                                 "Ω", QColor(110, 50, 200), QColor(20, 15, 70), false},
                                                {ModElectrotech, QT_TRANSLATE_NOOP("Voltix", "ÉLECTROTECHNIQUE"), QT_TRANSLATE_NOOP("Voltix", "Puissance, commande, contacteurs (CEI 60617)"),
                                                 "electrotechnique", "3~", QColor(70, 100, 130), QColor(15, 25, 40), false},
-                                               {ModElectromag, QT_TRANSLATE_NOOP("Voltix", "ÉLECTROMAGNÉTIQUE"), QT_TRANSLATE_NOOP("Voltix", "Bobines et transformateurs"), "electromagnetique",
+                                               {ModElectromag, QT_TRANSLATE_NOOP("Voltix", "ÉLECTROMAGNÉTIQUE"), QT_TRANSLATE_NOOP("Voltix", "Laboratoire : TP, champs et moteurs"), "electromagnetique",
                                                 "Φ", QColor(210, 110, 30), QColor(20, 45, 110), true},
                                                };
 

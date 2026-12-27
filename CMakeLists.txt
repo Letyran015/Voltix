@@ -43,6 +43,13 @@ qt_add_executable(Voltix
     electro2.cpp
     bench.h
     bench.cpp
+    emlab_core.h
+    emlab_i18n.h
+    emlab.h
+    emlab.cpp
+    emlab_tp.cpp
+    emlab_field.cpp
+    emlab_motor.cpp
     elecsim.h
     elecsim.cpp
     plc.h

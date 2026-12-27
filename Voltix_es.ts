@@ -208,6 +208,7 @@ SERVICIO</translation>
       <location line="-7" />
       <location line="+221" />
       <location line="+1909" />
+      <location line="+0" />
       <source>ARRET</source>
       <translation>PARADA</translation>
     </message>
@@ -1730,6 +1731,1704 @@ P &lt; 0: invertir cables o pinza</translation>
       <location line="+1" />
       <source>Glisser d'une douille a une autre = fil. Clic droit sur un fil = le retirer. Double-clic sur un module = reglages. Molette = reglage principal. Pupitre : cliquer sur le sectionneur, les boutons et les commutateurs ; tourner les molettes a la molette de la souris ou en les faisant glisser. Pince wattmetre : cliquer sur HOLD, 1F/3F, Hz, l'afficheur (W, VA, var, PF) et la gachette (sens). Charges : cliquer sur les commutateurs, double-clic = plaques et dessins des couplages.</source>
       <translation>Arrastrar de una borna a otra = cable. Clic derecho en un cable = quitarlo. Doble clic en un módulo = ajustes. Rueda = ajuste principal. Pupitre: haga clic en el seccionador, los pulsadores y los conmutadores; gire los mandos con la rueda del ratón o arrastrándolos. Pinza vatimétrica: haga clic en HOLD, 1F/3F, Hz, la pantalla (W, VA, var, PF) y el gatillo (sentido). Cargas: haga clic en los conmutadores, doble clic = placas y dibujos de las conexiones.</translation>
+    </message>
+  </context>
+  <context>
+    <name>Em</name>
+    <message>
+      <location filename="emlab_field.cpp" line="+333" />
+      <location filename="emlab_i18n.h" line="+231" />
+      <source>Champs, forces et induction</source>
+      <translation>Campos, fuerzas e inducción</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <location filename="emlab_i18n.h" line="+1" />
+      <source>Aimants, boussole et lignes de champ</source>
+      <translation>Imanes, brújula y líneas de campo</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <location filename="emlab_i18n.h" line="+1" />
+      <source>Champ d'une bobine</source>
+      <translation>Campo de una bobina</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <location filename="emlab_i18n.h" line="+1" />
+      <source>Solénoïde et teslamètre</source>
+      <translation>Solenoide y teslámetro</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <location filename="emlab_i18n.h" line="+1" />
+      <source>Force de Lorentz</source>
+      <translation>Fuerza de Lorentz</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <location filename="emlab_i18n.h" line="+1" />
+      <source>Spire tournante : flux et f.é.m.</source>
+      <translation>Espira giratoria: flujo y f.e.m.</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <location filename="emlab_i18n.h" line="+1" />
+      <source>Théorème de Gauss</source>
+      <translation>Teorema de Gauss</translation>
+    </message>
+    <message>
+      <location filename="emlab_i18n.h" line="-230" />
+      <source>Ucond</source>
+      <translation>Uout</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>GBF</source>
+      <translation>Gen.</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>← Accueil</source>
+      <translation>← Inicio</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Schéma…</source>
+      <translation>Esquema…</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Dessiner un schéma avec les symboles du module</source>
+      <translation>Dibujar un esquema con los símbolos del módulo</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Pause</source>
+      <translation>Pausa</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Reprendre</source>
+      <translation>Reanudar</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Recommencer</source>
+      <translation>Reiniciar</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Relever la mesure</source>
+      <translation>Anotar la medida</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Copier le tableau, à coller dans un tableur ou un compte rendu</source>
+      <translation>Copiar la tabla para pegarla en una hoja de cálculo o un informe</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Effacer</source>
+      <translation>Borrar</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>À observer</source>
+      <translation>Qué observar</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Relevés</source>
+      <translation>Medidas</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Montage</source>
+      <translation>Montaje</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Ohmmètre sur la sonde</source>
+      <translation>Óhmetro en la sonda</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Pont de Wheatstone</source>
+      <translation>Puente de Wheatstone</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Pont + amplificateur ×20</source>
+      <translation>Puente + amplificador ×20</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Sonde placée</source>
+      <translation>Sonda colocada</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>À l'air libre</source>
+      <translation>Al aire libre</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Dans l'eau glacée (0 °C)</source>
+      <translation>En agua con hielo (0 °C)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Au creux de la main (35 °C)</source>
+      <translation>En la palma de la mano (35 °C)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Température réglable</source>
+      <translation>Temperatura ajustable</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Température de la pièce</source>
+      <translation>Temperatura ambiente</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Alimentation U</source>
+      <translation>Alimentación U</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>main</source>
+      <translation>mano</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Sonde Pt100</source>
+      <translation>Sonda Pt100</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Temps (s)</source>
+      <translation>Tiempo (s)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Oscilloscope</source>
+      <translation>Osciloscopio</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>&lt;b&gt;TP1.&lt;/b&gt; Relevez R à 0 °C, à l'ambiante et à 35 °C, puis calculez la sensibilité en Ω/°C.&lt;br&gt;&lt;br&gt;Passez au pont : plongez la sonde dans l'eau glacée puis remettez-la à l'air, et mesurez sur la courbe le temps pour atteindre 95 % de la variation.&lt;br&gt;&lt;br&gt;&lt;b&gt;Formules&lt;/b&gt;&lt;br&gt;R(T) ≈ 100·(1 + 0,0039·T)&lt;br&gt;VB = U·R2/(R1+R2)&lt;br&gt;VA = U·Rc/(R1+Rc)&lt;br&gt;UAB = VA − VB</source>
+      <translation>&lt;b&gt;Práctica 1.&lt;/b&gt; Anote R a 0 °C, a temperatura ambiente y a 35 °C, y calcule la sensibilidad en Ω/°C.&lt;br&gt;&lt;br&gt;Pase al puente: sumerja la sonda en agua con hielo, vuelva a ponerla al aire y mida en la curva el tiempo para alcanzar el 95 % de la variación.&lt;br&gt;&lt;br&gt;&lt;b&gt;Fórmulas&lt;/b&gt;&lt;br&gt;R(T) ≈ 100·(1 + 0,0039·T)&lt;br&gt;VB = U·R2/(R1+R2)&lt;br&gt;VA = U·Rc/(R1+Rc)&lt;br&gt;UAB = VA − VB</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Capteur</source>
+      <translation>Sensor</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Distance aimant - capteur</source>
+      <translation>Distancia imán - sensor</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Pôle sud vers le capteur</source>
+      <translation>Polo sur hacia el sensor</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Faire vibrer l'aimant</source>
+      <translation>Hacer vibrar el imán</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Fréquence du champ (pour le filtre)</source>
+      <translation>Frecuencia del campo (para el filtro)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Glissez l'aimant à la souris (cm)</source>
+      <translation>Arrastre el imán con el ratón (cm)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Conditionnement : passe-bas inverseur, gain −4, fc = 1200 Hz</source>
+      <translation>Acondicionamiento: paso bajo inversor, ganancia −4, fc = 1200 Hz</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>À %1 Hz : gain = −%2 (une variation de 100 mV donne %3 mV)</source>
+      <translation>A %1 Hz: ganancia = −%2 (una variación de 100 mV da %3 mV)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Distance (cm)</source>
+      <translation>Distancia (cm)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Pôle sud</source>
+      <translation>Polo sur</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Pôle nord</source>
+      <translation>Polo norte</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Pôle</source>
+      <translation>Polo</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>B déduite</source>
+      <translation>B deducido</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>État</source>
+      <translation>Estado</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>saturé</source>
+      <translation>saturado</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>linéaire</source>
+      <translation>lineal</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>&lt;b&gt;TP2.&lt;/b&gt; Relevez Vout pour 0 ; 0,5 ; 1 ; 1,5 ; 2 et 2,5 cm, dans les deux sens de l'aimant. Que vaut Vout sans champ (aimant loin) ?&lt;br&gt;&lt;br&gt;Aimant collé : la sortie est &lt;b&gt;saturée&lt;/b&gt;, on ne peut plus mesurer B.&lt;br&gt;&lt;br&gt;&lt;b&gt;Formules&lt;/b&gt;&lt;br&gt;B = (Vout − VQ)/S&lt;br&gt;DRV5053 CA : S = 23 mV/mT, VQ ≈ 1 V&lt;br&gt;SS490 (fiche Honeywell) : VQ = 2,5 V, S = 50, 31,25 ou 25 mV/mT&lt;br&gt;&lt;br&gt;&lt;b&gt;Filtre&lt;/b&gt; : R2/R1 = 4 et fc = 1/(2π·R2·C).&lt;br&gt;&lt;i&gt;Aimant simulé : cylindre de 5 mm × 5 mm, 1,2 T.&lt;/i&gt;</source>
+      <translation>&lt;b&gt;Práctica 2.&lt;/b&gt; Anote Vout a 0; 0,5; 1; 1,5; 2 y 2,5 cm, en los dos sentidos del imán. ¿Cuánto vale Vout sin campo (imán lejos)?&lt;br&gt;&lt;br&gt;Imán pegado: la salida está &lt;b&gt;saturada&lt;/b&gt;, ya no se puede medir B.&lt;br&gt;&lt;br&gt;&lt;b&gt;Fórmulas&lt;/b&gt;&lt;br&gt;B = (Vout − VQ)/S&lt;br&gt;DRV5053 CA: S = 23 mV/mT, VQ ≈ 1 V&lt;br&gt;SS490 (hoja de datos Honeywell): VQ = 2,5 V, S = 50, 31,25 o 25 mV/mT&lt;br&gt;&lt;br&gt;&lt;b&gt;Filtro&lt;/b&gt;: R2/R1 = 4 y fc = 1/(2π·R2·C).&lt;br&gt;&lt;i&gt;Imán simulado: cilindro de 5 mm × 5 mm, 1,2 T.&lt;/i&gt;</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Aux bornes de la bobine</source>
+      <translation>En los bornes de la bobina</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Oscilloscope seul (f.é.m.)</source>
+      <translation>Solo osciloscopio (f.e.m.)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Résistance (courant induit)</source>
+      <translation>Resistencia (corriente inducida)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>2 DEL tête-bêche</source>
+      <translation>2 LED en antiparalelo</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Nombre de spires</source>
+      <translation>Número de espiras</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Résistance</source>
+      <translation>Resistencia</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Pôle nord vers la droite</source>
+      <translation>Polo norte a la derecha</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Mouvement automatique</source>
+      <translation>Movimiento automático</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Bouger la bobine au lieu de l'aimant</source>
+      <translation>Mover la bobina en lugar del imán</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Rythme des allers-retours</source>
+      <translation>Ritmo de los vaivenes</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Remettre l'amplitude maximale à zéro</source>
+      <translation>Poner a cero la amplitud máxima</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Bobine : %1 spires</source>
+      <translation>Bobina: %1 espiras</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Glissez l'aimant ou la bobine à la souris : plus vite, plus de tension.</source>
+      <translation>Arrastre el imán o la bobina con el ratón: más rápido, más tensión.</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Courant induit</source>
+      <translation>Corriente inducida</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>f.é.m. induite</source>
+      <translation>f.e.m. inducida</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Spires</source>
+      <translation>Espiras</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Flux total</source>
+      <translation>Flujo total</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>|e| maximale</source>
+      <translation>|e| máxima</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>&lt;b&gt;TP3.&lt;/b&gt; Aimant immobile : aucune tension, même au milieu de la bobine. C'est la &lt;b&gt;variation&lt;/b&gt; du flux qui compte.&lt;br&gt;&lt;br&gt;Retournez l'aimant, changez le sens et la vitesse : notez le signe et l'amplitude de e. Bougez ensuite la bobine : le résultat est le même.&lt;br&gt;&lt;br&gt;Avec les DEL, essayez 200 puis 2000 spires : il faut dépasser environ 2 V pour allumer. L'énergie vient de la main qui déplace l'aimant.&lt;br&gt;&lt;br&gt;&lt;b&gt;Formules&lt;/b&gt;&lt;br&gt;e = −dΦ/dt avec Φ = N·B·S&lt;br&gt;i = e/(R + Rbobine)</source>
+      <translation>&lt;b&gt;Práctica 3.&lt;/b&gt; Imán inmóvil: ninguna tensión, ni siquiera en el centro de la bobina. Lo que cuenta es la &lt;b&gt;variación&lt;/b&gt; del flujo.&lt;br&gt;&lt;br&gt;Dé la vuelta al imán, cambie el sentido y la velocidad: anote el signo y la amplitud de e. Mueva después la bobina: el resultado es el mismo.&lt;br&gt;&lt;br&gt;Con los LED, pruebe 200 y luego 2000 espiras: hay que superar unos 2 V para encenderlos. La energía viene de la mano que mueve el imán.&lt;br&gt;&lt;br&gt;&lt;b&gt;Fórmulas&lt;/b&gt;&lt;br&gt;e = −dΦ/dt con Φ = N·B·S&lt;br&gt;i = e/(R + Rbobina)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Courant I</source>
+      <translation>Corriente I</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Distance fil - boussole</source>
+      <translation>Distancia hilo - brújula</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Fil au-dessus de la boussole</source>
+      <translation>Hilo encima de la brújula</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Inverser le courant</source>
+      <translation>Invertir la corriente</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <location filename="emlab_tp.cpp" line="+288" />
+      <source>N</source>
+      <translation>N</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <location filename="emlab_tp.cpp" line="+0" />
+      <source>E</source>
+      <translation>E</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <location filename="emlab_tp.cpp" line="+0" />
+      <source>S</source>
+      <translation>S</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <location filename="emlab_tp.cpp" line="+0" />
+      <source>O</source>
+      <translation>O</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Composition des champs</source>
+      <translation>Suma de los campos</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>gris : Terre, vert : fil, rouge : total</source>
+      <translation>gris: Tierra, verde: hilo, rojo: total</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Courant (A)</source>
+      <translation>Corriente (A)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Déviation (°)</source>
+      <translation>Desviación (°)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Déviation vers l'est (+) ou l'ouest (−)</source>
+      <translation>Desviación al este (+) o al oeste (−)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Champ du fil</source>
+      <translation>Campo del hilo</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Champ terrestre</source>
+      <translation>Campo terrestre</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Déviation</source>
+      <translation>Desviación</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>est</source>
+      <translation>este</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>ouest</source>
+      <translation>oeste</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>&lt;b&gt;TP4, expérience 1.&lt;/b&gt; Le fil est aligné sur l'axe nord-sud. Sans courant, l'aiguille suit la Terre (47 µT, valeur du TP).&lt;br&gt;&lt;br&gt;Appliquez 1 A, puis de 0,5 à 1,5 A, et inversez le sens. Passez le fil sous la boussole : la déviation s'inverse.&lt;br&gt;&lt;br&gt;&lt;b&gt;Formules&lt;/b&gt;&lt;br&gt;Bfil = µ0·I/(2π·r)&lt;br&gt;tan α = Bfil/BTerre</source>
+      <translation>&lt;b&gt;Práctica 4, experimento 1.&lt;/b&gt; El hilo está alineado con el eje norte-sur. Sin corriente, la aguja sigue a la Tierra (47 µT, valor del enunciado).&lt;br&gt;&lt;br&gt;Aplique 1 A, después de 0,5 a 1,5 A, e invierta el sentido. Pase el hilo por debajo de la brújula: la desviación se invierte.&lt;br&gt;&lt;br&gt;&lt;b&gt;Fórmulas&lt;/b&gt;&lt;br&gt;Bhilo = µ0·I/(2π·r)&lt;br&gt;tan α = Bhilo/BTierra</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Distance aimant - spire</source>
+      <translation>Distancia imán - espira</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Pôle nord vers la spire</source>
+      <translation>Polo norte hacia la espira</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>m</source>
+      <translation>m</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Source de courant</source>
+      <translation>Fuente de corriente</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Pas de force</source>
+      <translation>Sin fuerza</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>La spire est repoussée</source>
+      <translation>La espira es repelida</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>La spire est attirée</source>
+      <translation>La espira es atraída</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Pôle face à la spire</source>
+      <translation>Polo frente a la espira</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Face de la spire côté aimant</source>
+      <translation>Cara de la espira del lado del imán</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>&lt;b&gt;TP4, expérience 2.&lt;/b&gt; Parcourue par un courant, la spire se comporte comme un petit aimant avec une face nord et une face sud.&lt;br&gt;&lt;br&gt;Notez si elle est attirée ou repoussée dans les 4 cas (sens du courant × sens de l'aimant), et déduisez-en le sens du champ de la spire avec la règle de la main droite.&lt;br&gt;&lt;br&gt;&lt;b&gt;Formules&lt;/b&gt;&lt;br&gt;Moment magnétique : m = N·I·S&lt;br&gt;F = m·dB/dx : il faut un champ non uniforme.</source>
+      <translation>&lt;b&gt;Práctica 4, experimento 2.&lt;/b&gt; Recorrida por una corriente, la espira se comporta como un pequeño imán con una cara norte y una cara sur.&lt;br&gt;&lt;br&gt;Anote si es atraída o repelida en los 4 casos (sentido de la corriente × sentido del imán) y deduzca el sentido del campo de la espira con la regla de la mano derecha.&lt;br&gt;&lt;br&gt;&lt;b&gt;Fórmulas&lt;/b&gt;&lt;br&gt;Momento magnético: m = N·I·S&lt;br&gt;F = m·dB/dx: hace falta un campo no uniforme.</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Signal du GBF</source>
+      <translation>Señal del generador</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Triangle</source>
+      <translation>Triangular</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Sinus</source>
+      <translation>Senoidal</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Carré</source>
+      <translation>Cuadrada</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Fréquence</source>
+      <translation>Frecuencia</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Amplitude</source>
+      <translation>Amplitud</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Spires inducteur N1</source>
+      <translation>Espiras del inductor N1</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Spires induit N2</source>
+      <translation>Espiras del inducido N2</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Résistance R</source>
+      <translation>Resistencia R</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>gris : inducteur (N1), rouge : induit (N2), vert : B</source>
+      <translation>gris: inductor (N1), rojo: inducido (N2), verde: B</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Animation ralentie</source>
+      <translation>Animación ralentizada</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Temps (ms)</source>
+      <translation>Tiempo (ms)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>e2 (mV)  -  VR mis à l'échelle</source>
+      <translation>e2 (mV)  -  VR a escala</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>dVR/dt maximale</source>
+      <translation>dVR/dt máxima</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>e2 (½ crête à crête)</source>
+      <translation>e2 (½ pico a pico)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>&lt;b&gt;TP4, expérience 3.&lt;/b&gt; Un triangle donne un carré, un sinus donne un cosinus : les deux bobines réalisent une &lt;b&gt;dérivation&lt;/b&gt;, avec un signe −.&lt;br&gt;&lt;br&gt;Avec un carré, e2 est une suite de pics très brefs aux changements.&lt;br&gt;&lt;br&gt;&lt;b&gt;Formules&lt;/b&gt;&lt;br&gt;B1 = µ0·N1·i/l1 et i = VR/R&lt;br&gt;e2 = −µ0·N1·N2·S2/(l1·R)·dVR/dt&lt;br&gt;&lt;br&gt;Données : l1 = 20 cm, rayon de l'induit = 1,5 cm. Calculez e2 théorique et comparez au relevé.</source>
+      <translation>&lt;b&gt;Práctica 4, experimento 3.&lt;/b&gt; Un triángulo da un cuadrado, un seno da un coseno: las dos bobinas realizan una &lt;b&gt;derivación&lt;/b&gt;, con signo −.&lt;br&gt;&lt;br&gt;Con una onda cuadrada, e2 es una serie de picos muy breves en los cambios.&lt;br&gt;&lt;br&gt;&lt;b&gt;Fórmulas&lt;/b&gt;&lt;br&gt;B1 = µ0·N1·i/l1 e i = VR/R&lt;br&gt;e2 = −µ0·N1·N2·S2/(l1·R)·dVR/dt&lt;br&gt;&lt;br&gt;Datos: l1 = 20 cm, radio del inducido = 1,5 cm. Calcule e2 teórica y compárela con la medida.</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Fermer le circuit</source>
+      <translation>Cerrar el circuito</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Champ de l'aimant B</source>
+      <translation>Campo del imán B</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Pôle nord vers le haut</source>
+      <translation>Polo norte hacia arriba</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Remettre la barre au milieu</source>
+      <translation>Volver a poner la barra en el centro</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Force trop faible pour vaincre les frottements</source>
+      <translation>Fuerza demasiado débil para vencer el rozamiento</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>La force de Laplace pousse la barre</source>
+      <translation>La fuerza de Laplace empuja la barra</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Fermez le circuit pour faire passer le courant</source>
+      <translation>Cierre el circuito para que pase la corriente</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Position de la barre (cm)</source>
+      <translation>Posición de la barra (cm)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Sens</source>
+      <translation>Sentido</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>vers la droite</source>
+      <translation>hacia la derecha</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>vers la gauche</source>
+      <translation>hacia la izquierda</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>&lt;b&gt;TP5, expérience 1.&lt;/b&gt; Essayez les 4 cas : deux sens du courant, deux sens de l'aimant. Inverser les deux à la fois ne change pas la force.&lt;br&gt;&lt;br&gt;&lt;b&gt;Main droite&lt;/b&gt; : pouce = I, index = B, majeur = F.&lt;br&gt;&lt;br&gt;&lt;b&gt;Formules&lt;/b&gt;&lt;br&gt;dF = I·dl ∧ B, donc ici F = I·l·B&lt;br&gt;Données : écart entre les rails l = 6 cm, barre de 8 g.</source>
+      <translation>&lt;b&gt;Práctica 5, experimento 1.&lt;/b&gt; Pruebe los 4 casos: dos sentidos de la corriente, dos sentidos del imán. Invertir ambos a la vez no cambia la fuerza.&lt;br&gt;&lt;br&gt;&lt;b&gt;Mano derecha&lt;/b&gt;: pulgar = I, índice = B, corazón = F.&lt;br&gt;&lt;br&gt;&lt;b&gt;Fórmulas&lt;/b&gt;&lt;br&gt;dF = I·dl ∧ B, luego aquí F = I·l·B&lt;br&gt;Datos: separación entre raíles l = 6 cm, barra de 8 g.</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Aimant</source>
+      <translation>Imán</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Cube (0,95 g)</source>
+      <translation>Cubo (0,95 g)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Cylindre (1,26 g)</source>
+      <translation>Cilindro (1,26 g)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Tube</source>
+      <translation>Tubo</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Étroit (1,035 m)</source>
+      <translation>Estrecho (1,035 m)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Large (1,345 m)</source>
+      <translation>Ancho (1,345 m)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Matière du tube</source>
+      <translation>Material del tubo</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Cuivre</source>
+      <translation>Cobre</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Aluminium</source>
+      <translation>Aluminio</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Plastique (isolant)</source>
+      <translation>Plástico (aislante)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Lâcher l'aimant</source>
+      <translation>Soltar el imán</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Remettre en haut</source>
+      <translation>Volver arriba</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Chute libre</source>
+      <translation>Caída libre</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Dans le tube</source>
+      <translation>En el tubo</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Chute libre : %1</source>
+      <translation>Caída libre: %1</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Distance parcourue (cm)</source>
+      <translation>Distancia recorrida (cm)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Lâchez l'aimant pour tracer sa chute</source>
+      <translation>Suelte el imán para trazar su caída</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>cylindre</source>
+      <translation>cilindro</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>cube</source>
+      <translation>cubo</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Longueur</source>
+      <translation>Longitud</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Durée dans le tube</source>
+      <translation>Duración en el tubo</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Durée en chute libre</source>
+      <translation>Duración en caída libre</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>&lt;b&gt;TP5, expérience 2.&lt;/b&gt; Relevez la durée dans les 4 cas (2 aimants × 2 tubes). Essayez aussi le tube en plastique : sans courant induit, pas de freinage.&lt;br&gt;&lt;br&gt;L'aimant qui tombe fait varier le flux dans le tube : des &lt;b&gt;courants de Foucault&lt;/b&gt; apparaissent et s'opposent à la chute (loi de Lenz).&lt;br&gt;&lt;br&gt;&lt;b&gt;Formules&lt;/b&gt;&lt;br&gt;Chute libre : t = √(2·h/g)&lt;br&gt;Vitesse limite : m·g = α·v, donc α = m·g·t/h&lt;br&gt;&lt;br&gt;&lt;i&gt;Le TP ne donne ni le diamètre ni l'épaisseur des tubes : on prend 10 et 14 mm intérieurs et 1 mm d'épaisseur. Vos durées réelles peuvent différer.&lt;/i&gt;</source>
+      <translation>&lt;b&gt;Práctica 5, experimento 2.&lt;/b&gt; Anote la duración en los 4 casos (2 imanes × 2 tubos). Pruebe también el tubo de plástico: sin corriente inducida, no hay frenado.&lt;br&gt;&lt;br&gt;El imán que cae hace variar el flujo en el tubo: aparecen &lt;b&gt;corrientes de Foucault&lt;/b&gt; que se oponen a la caída (ley de Lenz).&lt;br&gt;&lt;br&gt;&lt;b&gt;Fórmulas&lt;/b&gt;&lt;br&gt;Caída libre: t = √(2·h/g)&lt;br&gt;Velocidad límite: m·g = α·v, luego α = m·g·t/h&lt;br&gt;&lt;br&gt;&lt;i&gt;El enunciado no da ni el diámetro ni el espesor de los tubos: se toman 10 y 14 mm interiores y 1 mm de espesor. Sus tiempos reales pueden ser distintos.&lt;/i&gt;</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <location filename="emlab_tp.cpp" line="+294" />
+      <source>TP de physique appliquée</source>
+      <translation>Prácticas de física aplicada</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <location filename="emlab_tp.cpp" line="+1" />
+      <source>TP1 - Sonde Pt100 et pont de Wheatstone</source>
+      <translation>Práctica 1 - Sonda Pt100 y puente de Wheatstone</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <location filename="emlab_tp.cpp" line="+1" />
+      <source>TP2 - Capteur à effet Hall</source>
+      <translation>Práctica 2 - Sensor de efecto Hall</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <location filename="emlab_tp.cpp" line="+1" />
+      <source>TP3 - Loi de Lenz-Faraday</source>
+      <translation>Práctica 3 - Ley de Lenz-Faraday</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <location filename="emlab_tp.cpp" line="+1" />
+      <source>TP4 - Expérience d'Œrsted</source>
+      <translation>Práctica 4 - Experimento de Ørsted</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <location filename="emlab_tp.cpp" line="+1" />
+      <source>TP4 - Spire suspendue et aimant</source>
+      <translation>Práctica 4 - Espira colgante e imán</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <location filename="emlab_tp.cpp" line="+1" />
+      <source>TP4 - Deux bobines concentriques</source>
+      <translation>Práctica 4 - Dos bobinas concéntricas</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <location filename="emlab_tp.cpp" line="+1" />
+      <source>TP5 - Rails de Laplace</source>
+      <translation>Práctica 5 - Raíles de Laplace</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <location filename="emlab_tp.cpp" line="+1" />
+      <source>TP5 - Aimant dans un tube</source>
+      <translation>Práctica 5 - Imán en un tubo</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Aimants</source>
+      <translation>Imanes</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Aucun (la Terre seule)</source>
+      <translation>Ninguno (solo la Tierra)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Un aimant</source>
+      <translation>Un imán</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Deux aimants</source>
+      <translation>Dos imanes</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Orientation du premier aimant</source>
+      <translation>Orientación del primer imán</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Orientation du second aimant</source>
+      <translation>Orientación del segundo imán</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Lignes de champ</source>
+      <translation>Líneas de campo</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Champ terrestre (20 µT)</source>
+      <translation>Campo terrestre (20 µT)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Nord</source>
+      <translation>Norte</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Glissez la boussole et les aimants à la souris.</source>
+      <translation>Arrastre la brújula y los imanes con el ratón.</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>répulsion</source>
+      <translation>repulsión</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>attraction</source>
+      <translation>atracción</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>B à la boussole</source>
+      <translation>B en la brújula</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Force entre aimants</source>
+      <translation>Fuerza entre imanes</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Effet</source>
+      <translation>Efecto</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>L'aiguille s'aligne sur le champ : elle est &lt;b&gt;tangente&lt;/b&gt; à la ligne de champ. Hors de l'aimant, les lignes vont du nord vers le sud.&lt;br&gt;&lt;br&gt;Éloignez la boussole de l'aimant : le champ terrestre finit par l'emporter.&lt;br&gt;&lt;br&gt;Avec deux aimants : deux pôles identiques se repoussent, deux pôles opposés s'attirent.</source>
+      <translation>La aguja se alinea con el campo: es &lt;b&gt;tangente&lt;/b&gt; a la línea de campo. Fuera del imán, las líneas van del norte al sur.&lt;br&gt;&lt;br&gt;Aleje la brújula del imán: el campo terrestre acaba imponiéndose.&lt;br&gt;&lt;br&gt;Con dos imanes: los polos iguales se repelen, los polos opuestos se atraen.</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Tension du générateur</source>
+      <translation>Tensión del generador</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Inverser les fils</source>
+      <translation>Invertir los cables</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Générateur</source>
+      <translation>Generador</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Bobine vue en coupe : le point sort vers vous, la croix s'éloigne. Glissez la boussole.</source>
+      <translation>Bobina en corte: el punto sale hacia usted, la cruz se aleja. Arrastre la brújula.</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Position sur l'axe (cm)</source>
+      <translation>Posición en el eje (cm)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Champ sur l'axe</source>
+      <translation>Campo en el eje</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>B au centre</source>
+      <translation>B en el centro</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Face nord</source>
+      <translation>Cara norte</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>à droite</source>
+      <translation>a la derecha</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>à gauche</source>
+      <translation>a la izquierda</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Alimentée, la bobine devient un &lt;b&gt;électroaimant&lt;/b&gt; avec une face nord et une face sud. Sans courant, plus de champ.&lt;br&gt;&lt;br&gt;&lt;b&gt;Main droite&lt;/b&gt; : les doigts suivent le courant dans les spires, le pouce donne le sens de B, donc la face nord.&lt;br&gt;&lt;br&gt;Inversez les fils : les faces s'échangent. Doublez la tension : B double.&lt;br&gt;&lt;br&gt;Données : 200 spires, rayon 5 cm, 12 Ω. Au centre, B ≈ µ0·N·I/(2·R).</source>
+      <translation>Alimentada, la bobina se convierte en un &lt;b&gt;electroimán&lt;/b&gt; con una cara norte y una cara sur. Sin corriente, no hay campo.&lt;br&gt;&lt;br&gt;&lt;b&gt;Mano derecha&lt;/b&gt;: los dedos siguen la corriente en las espiras, el pulgar da el sentido de B y por tanto la cara norte.&lt;br&gt;&lt;br&gt;Invierta los cables: las caras se intercambian. Duplique la tensión: B se duplica.&lt;br&gt;&lt;br&gt;Datos: 200 espiras, radio 5 cm, 12 Ω. En el centro, B ≈ µ0·N·I/(2·R).</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>%1 spires, %2 cm</source>
+      <translation>%1 espiras, %2 cm</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Portion alimentée</source>
+      <translation>Tramo alimentado</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Position de la sonde</source>
+      <translation>Posición de la sonda</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Ampèremètre</source>
+      <translation>Amperímetro</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Teslamètre</source>
+      <translation>Teslámetro</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Glissez la sonde le long de l'axe (cm depuis le centre)</source>
+      <translation>Arrastre la sonda a lo largo del eje (cm desde el centro)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>bord</source>
+      <translation>borde</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>B mesuré</source>
+      <translation>B medido</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Relevez B au centre pour plusieurs courants : B est &lt;b&gt;proportionnel à I&lt;/b&gt;.&lt;br&gt;&lt;br&gt;Déplacez la sonde : le champ est presque uniforme à l'intérieur et tombe de moitié au bord.&lt;br&gt;&lt;br&gt;Raccourcissez la bobine : la formule du solénoïde infini µ0·n·I devient fausse.&lt;br&gt;&lt;br&gt;&lt;b&gt;Formule&lt;/b&gt;&lt;br&gt;B = µ0·n·I avec n = N/L ≈ 480 spires par mètre. Diamètre : 5 cm.</source>
+      <translation>Anote B en el centro para varias corrientes: B es &lt;b&gt;proporcional a I&lt;/b&gt;.&lt;br&gt;&lt;br&gt;Desplace la sonda: el campo es casi uniforme en el interior y cae a la mitad en el borde.&lt;br&gt;&lt;br&gt;Acorte la bobina: la fórmula del solenoide infinito µ0·n·I deja de ser válida.&lt;br&gt;&lt;br&gt;&lt;b&gt;Fórmula&lt;/b&gt;&lt;br&gt;B = µ0·n·I con n = N/L ≈ 480 espiras por metro. Diámetro: 5 cm.</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Particule</source>
+      <translation>Partícula</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Électron (charge −)</source>
+      <translation>Electrón (carga −)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Positon (charge +)</source>
+      <translation>Positrón (carga +)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Champ magnétique B</source>
+      <translation>Campo magnético B</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Champ électrique E</source>
+      <translation>Campo eléctrico E</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Vitesse de départ</source>
+      <translation>Velocidad inicial</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Relancer</source>
+      <translation>Relanzar</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Ralenti environ 100 millions de fois. Cercle avec un point : B vient vers vous.</source>
+      <translation>Ralentizado unos 100 millones de veces. Círculo con punto: B viene hacia usted.</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Temps (ns)</source>
+      <translation>Tiempo (ns)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Vitesse</source>
+      <translation>Velocidad</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Rayon m·v/(q·B)</source>
+      <translation>Radio m·v/(q·B)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Période</source>
+      <translation>Período</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Dérive E/B</source>
+      <translation>Deriva E/B</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Avec B seul, la force reste perpendiculaire à la vitesse : la particule tourne en cercle et &lt;b&gt;sa vitesse ne change pas&lt;/b&gt;.&lt;br&gt;&lt;br&gt;Doublez la vitesse : le rayon double, mais la période reste la même. Changez le signe de la charge : elle tourne dans l'autre sens.&lt;br&gt;&lt;br&gt;Ajoutez E : le cercle dérive à la vitesse E/B, dans le même sens pour les deux charges.&lt;br&gt;&lt;br&gt;&lt;b&gt;Formules&lt;/b&gt;&lt;br&gt;F = q·(E + v ∧ B)&lt;br&gt;r = m·v/(q·B)&lt;br&gt;T = 2π·m/(q·B)</source>
+      <translation>Solo con B, la fuerza es siempre perpendicular a la velocidad: la partícula gira en círculo y &lt;b&gt;su rapidez no cambia&lt;/b&gt;.&lt;br&gt;&lt;br&gt;Duplique la velocidad: el radio se duplica, pero el período no cambia. Cambie el signo de la carga: gira en sentido contrario.&lt;br&gt;&lt;br&gt;Añada E: el círculo deriva a la velocidad E/B, en el mismo sentido para ambas cargas.&lt;br&gt;&lt;br&gt;&lt;b&gt;Fórmulas&lt;/b&gt;&lt;br&gt;F = q·(E + v ∧ B)&lt;br&gt;r = m·v/(q·B)&lt;br&gt;T = 2π·m/(q·B)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Champ B</source>
+      <translation>Campo B</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Tours par seconde</source>
+      <translation>Vueltas por segundo</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Faire tourner la spire</source>
+      <translation>Hacer girar la espira</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Flux Φ</source>
+      <translation>Flujo Φ</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>f.é.m. e</source>
+      <translation>f.e.m. e</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Spire vue par la tranche. Vous pouvez la tourner à la souris.</source>
+      <translation>Espira vista de canto. Puede girarla con el ratón.</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>e maximale</source>
+      <translation>e máxima</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>C'est le principe de l'&lt;b&gt;alternateur&lt;/b&gt;. Quand le flux est maximal, il ne varie plus : la f.é.m. est nulle. Quand le flux passe par zéro, il varie le plus vite : la f.é.m. est maximale.&lt;br&gt;&lt;br&gt;Doublez la vitesse : la fréquence et l'amplitude de e doublent, mais pas le flux.&lt;br&gt;&lt;br&gt;&lt;b&gt;Formules&lt;/b&gt;&lt;br&gt;Φ = N·B·S·cos θ&lt;br&gt;e = −dΦ/dt = N·B·S·ω·sin θ&lt;br&gt;Surface de la spire : 100 cm²</source>
+      <translation>Es el principio del &lt;b&gt;alternador&lt;/b&gt;. Cuando el flujo es máximo, deja de variar: la f.e.m. es nula. Cuando pasa por cero, varía más rápido: la f.e.m. es máxima.&lt;br&gt;&lt;br&gt;Duplique la velocidad: la frecuencia y la amplitud de e se duplican, pero no el flujo.&lt;br&gt;&lt;br&gt;&lt;b&gt;Fórmulas&lt;/b&gt;&lt;br&gt;Φ = N·B·S·cos θ&lt;br&gt;e = −dΦ/dt = N·B·S·ω·sin θ&lt;br&gt;Superficie de la espira: 100 cm²</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Objet chargé</source>
+      <translation>Objeto cargado</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Boule pleine</source>
+      <translation>Esfera maciza</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Sphère creuse</source>
+      <translation>Esfera hueca</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Fil infini</source>
+      <translation>Hilo infinito</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Cylindre plein infini</source>
+      <translation>Cilindro macizo infinito</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Rayon de la surface de Gauss r/R</source>
+      <translation>Radio de la superficie de Gauss r/R</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Surface de Gauss : une sphère</source>
+      <translation>Superficie de Gauss: una esfera</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Surface de Gauss : un cylindre</source>
+      <translation>Superficie de Gauss: un cilindro</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Glissez la surface en pointillés.</source>
+      <translation>Arrastre la superficie punteada.</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Objet vu en coupe. Glissez la surface en pointillés.</source>
+      <translation>Objeto visto en corte. Arrastre la superficie punteada.</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>surface de l'objet</source>
+      <translation>superficie del objeto</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Seules les charges &lt;b&gt;à l'intérieur&lt;/b&gt; de la surface de Gauss comptent.&lt;br&gt;&lt;br&gt;Dans la sphère creuse, Qint = 0 : le champ est nul. Dans la boule pleine, E augmente avec r.&lt;br&gt;&lt;br&gt;Dehors, E diminue en 1/r² pour une sphère et en 1/r pour un fil ou un cylindre.&lt;br&gt;&lt;br&gt;&lt;b&gt;Formule&lt;/b&gt;&lt;br&gt;Flux de E à travers la surface = Qint/ε0&lt;br&gt;Pour le fil, R est une distance choisie comme référence.</source>
+      <translation>Solo cuentan las cargas &lt;b&gt;en el interior&lt;/b&gt; de la superficie de Gauss.&lt;br&gt;&lt;br&gt;En la esfera hueca, Qint = 0: el campo es nulo. En la esfera maciza, E aumenta con r.&lt;br&gt;&lt;br&gt;Fuera, E disminuye como 1/r² para una esfera y como 1/r para un hilo o un cilindro.&lt;br&gt;&lt;br&gt;&lt;b&gt;Fórmula&lt;/b&gt;&lt;br&gt;Flujo de E a través de la superficie = Qint/ε0&lt;br&gt;Para el hilo, R es una distancia elegida como referencia.</translation>
+    </message>
+    <message>
+      <location line="+8" />
+      <source>Tension U</source>
+      <translation>Tensión U</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Couple de charge</source>
+      <translation>Par de carga</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Cadres sur le rotor</source>
+      <translation>Espiras en el rotor</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>1 cadre</source>
+      <translation>1 espira</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>2 cadres</source>
+      <translation>2 espiras</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>6 cadres</source>
+      <translation>6 espiras</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Collecteur et balais</source>
+      <translation>Colector y escobillas</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Champ radial</source>
+      <translation>Campo radial</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Montrer le courant</source>
+      <translation>Mostrar la corriente</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Montrer les forces</source>
+      <translation>Mostrar las fuerzas</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Lancer à la main</source>
+      <translation>Lanzar a mano</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>collecteur et balais</source>
+      <translation>colector y escobillas</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>bagues lisses : le courant ne s'inverse plus</source>
+      <translation>anillos rozantes: la corriente ya no se invierte</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>tr/min</source>
+      <translation>rpm</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Point mort : lancez-le à la main</source>
+      <translation>Punto muerto: láncelo a mano</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Sans collecteur, le cadre se bloque</source>
+      <translation>Sin colector, la espira se bloquea</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Bloqué : la charge est trop forte</source>
+      <translation>Bloqueado: la carga es demasiado grande</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Angle du rotor (°)</source>
+      <translation>Ángulo del rotor (°)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Couple au démarrage (N·m)</source>
+      <translation>Par de arranque (N·m)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Couple</source>
+      <translation>Par</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>f.c.é.m.</source>
+      <translation>f.c.e.m.</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Couple moteur</source>
+      <translation>Par motor</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Puissance mécanique</source>
+      <translation>Potencia mecánica</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Les forces de Laplace sur les deux côtés du cadre sont opposées : elles le font tourner.&lt;br&gt;&lt;br&gt;Tous les demi-tours, le &lt;b&gt;collecteur&lt;/b&gt; inverse le courant. Décochez-le : le cadre oscille puis se bloque.&lt;br&gt;&lt;br&gt;Passez à 2 puis 6 cadres, ou au champ radial : le couple devient régulier et le point mort disparaît.&lt;br&gt;&lt;br&gt;&lt;b&gt;Formules&lt;/b&gt;&lt;br&gt;F = I·l·B&lt;br&gt;U = E + R·I avec E = k·Ω&lt;br&gt;C = k·I&lt;br&gt;Ici k = 1 V·s/rad et R = 2 Ω.</source>
+      <translation>Las fuerzas de Laplace en los dos lados de la espira son opuestas: la hacen girar.&lt;br&gt;&lt;br&gt;Cada media vuelta, el &lt;b&gt;colector&lt;/b&gt; invierte la corriente. Desmárquelo: la espira oscila y se bloquea.&lt;br&gt;&lt;br&gt;Pase a 2 y luego a 6 espiras, o al campo radial: el par se vuelve regular y el punto muerto desaparece.&lt;br&gt;&lt;br&gt;&lt;b&gt;Fórmulas&lt;/b&gt;&lt;br&gt;F = I·l·B&lt;br&gt;U = E + R·I con E = k·Ω&lt;br&gt;C = k·I&lt;br&gt;Aquí k = 1 V·s/rad y R = 2 Ω.</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Type de moteur</source>
+      <translation>Tipo de motor</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Synchrone triphasé</source>
+      <translation>Síncrono trifásico</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Asynchrone (à cage)</source>
+      <translation>Asíncrono (de jaula)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Brushless (sans balais)</source>
+      <translation>Brushless (sin escobillas)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Pas à pas</source>
+      <translation>Paso a paso</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Vitesse demandée (négatif : marche arrière)</source>
+      <translation>Velocidad pedida (negativa: marcha atrás)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>tr/s</source>
+      <translation>rev/s</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Charge (1 = couple maximal)</source>
+      <translation>Carga (1 = par máximo)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Pas à pas : avancer tout seul</source>
+      <translation>Paso a paso: avanzar solo</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Pas à pas : faire un pas</source>
+      <translation>Paso a paso: dar un paso</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Repartir de l'arrêt</source>
+      <translation>Volver a arrancar desde parado</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Décroché : la charge dépasse le couple maximal</source>
+      <translation>Desenganchado: la carga supera el par máximo</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Le rotor suit exactement le champ</source>
+      <translation>El rotor sigue exactamente al campo</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Accrochage en cours</source>
+      <translation>Enganche en curso</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Calé : la charge est trop forte au démarrage</source>
+      <translation>Calado: la carga es demasiado grande en el arranque</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Le rotor glisse de %1 % derrière le champ</source>
+      <translation>El rotor desliza un %1 % respecto al campo</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Freinage régénératif : l'énergie retourne à la batterie</source>
+      <translation>Frenado regenerativo: la energía vuelve a la batería</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Le champ garde environ 90° d'avance sur le rotor</source>
+      <translation>El campo se mantiene unos 90° por delante del rotor</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Pas perdus : la charge est trop forte</source>
+      <translation>Pasos perdidos: la carga es demasiado grande</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Un pas = 60° ici, contre 1,8° sur un vrai moteur (200 pas par tour)</source>
+      <translation>Un paso = 60° aquí, frente a 1,8° en un motor real (200 pasos por vuelta)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Réseau ou onduleur triphasé</source>
+      <translation>Red o inversor trifásico</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Batterie et onduleur</source>
+      <translation>Batería e inversor</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Carte de commande</source>
+      <translation>Tarjeta de control</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Champ</source>
+      <translation>Campo</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Rotor</source>
+      <translation>Rotor</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Carrés jaunes : capteurs de position actifs. Vert : champ du stator.</source>
+      <translation>Cuadrados amarillos: sensores de posición activos. Verde: campo del estátor.</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Vert : champ du stator. Rouge et bleu : pôles N et S.</source>
+      <translation>Verde: campo del estátor. Rojo y azul: polos N y S.</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Courant (relatif)</source>
+      <translation>Corriente (relativa)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Charge</source>
+      <translation>Carga</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Glissement</source>
+      <translation>Deslizamiento</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Avance du champ</source>
+      <translation>Avance del campo</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Trois bobinages décalés de 120° et trois courants décalés de 120° créent un &lt;b&gt;champ qui tourne&lt;/b&gt;.&lt;br&gt;&lt;br&gt;&lt;b&gt;Synchrone&lt;/b&gt; : le rotor aimanté suit le champ à la même vitesse. Montez la charge au-dessus de 1 : il décroche.&lt;br&gt;&lt;br&gt;&lt;b&gt;Asynchrone&lt;/b&gt; : le champ induit des courants dans la cage. Le rotor tourne toujours un peu moins vite : c'est le glissement.&lt;br&gt;&lt;br&gt;&lt;b&gt;Brushless&lt;/b&gt; : des capteurs indiquent quelles bobines alimenter. C'est le moteur des voitures électriques. Baissez vite la vitesse pour voir le freinage régénératif.&lt;br&gt;&lt;br&gt;&lt;b&gt;Pas à pas&lt;/b&gt; : chaque commutation fait avancer le rotor d'un angle précis.</source>
+      <translation>Tres bobinados separados 120° y tres corrientes desfasadas 120° crean un &lt;b&gt;campo giratorio&lt;/b&gt;.&lt;br&gt;&lt;br&gt;&lt;b&gt;Síncrono&lt;/b&gt;: el rotor imantado sigue al campo a la misma velocidad. Suba la carga por encima de 1: se desengancha.&lt;br&gt;&lt;br&gt;&lt;b&gt;Asíncrono&lt;/b&gt;: el campo induce corrientes en la jaula. El rotor gira siempre un poco más despacio: es el deslizamiento.&lt;br&gt;&lt;br&gt;&lt;b&gt;Brushless&lt;/b&gt;: unos sensores indican qué bobinas alimentar. Es el motor de los coches eléctricos. Baje rápido la velocidad para ver el frenado regenerativo.&lt;br&gt;&lt;br&gt;&lt;b&gt;Paso a paso&lt;/b&gt;: cada conmutación hace avanzar el rotor un ángulo preciso.</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Fréquence du son</source>
+      <translation>Frecuencia del sonido</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Amplitude du courant</source>
+      <translation>Amplitud de la corriente</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>aimant</source>
+      <translation>imán</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>membrane</source>
+      <translation>membrana</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Déplacement</source>
+      <translation>Desplazamiento</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Animation ralentie : la membrane fait en réalité %1 allers-retours par seconde.</source>
+      <translation>Animación ralentizada: la membrana hace en realidad %1 vaivenes por segundo.</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Fréquence (Hz)</source>
+      <translation>Frecuencia (Hz)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Amplitude du déplacement (mm)</source>
+      <translation>Amplitud del desplazamiento (mm)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Membrane</source>
+      <translation>Membrana</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>résonance</source>
+      <translation>resonancia</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Force maximale</source>
+      <translation>Fuerza máxima</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>La bobine est placée dans le champ radial d'un aimant. Le courant du son crée une &lt;b&gt;force de Laplace&lt;/b&gt; qui pousse puis tire la membrane.&lt;br&gt;&lt;br&gt;Fréquence du courant = fréquence du son. Plus le courant est fort, plus le son est fort.&lt;br&gt;&lt;br&gt;Plus la fréquence monte, plus le mouvement est petit.&lt;br&gt;&lt;br&gt;&lt;b&gt;Formule&lt;/b&gt;&lt;br&gt;F = B·l·I avec B·l = 5 T·m</source>
+      <translation>La bobina está en el campo radial de un imán. La corriente del sonido crea una &lt;b&gt;fuerza de Laplace&lt;/b&gt; que empuja y luego tira de la membrana.&lt;br&gt;&lt;br&gt;Frecuencia de la corriente = frecuencia del sonido. Cuanto mayor es la corriente, más fuerte es el sonido.&lt;br&gt;&lt;br&gt;Cuanto más alta es la frecuencia, menor es el movimiento.&lt;br&gt;&lt;br&gt;&lt;b&gt;Fórmula&lt;/b&gt;&lt;br&gt;F = B·l·I con B·l = 5 T·m</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Servomoteur</source>
+      <translation>Servomotor</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Moteur linéaire</source>
+      <translation>Motor lineal</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Vibreur de téléphone</source>
+      <translation>Vibrador de teléfono</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Servo : angle demandé</source>
+      <translation>Servo: ángulo pedido</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Linéaire : vitesse</source>
+      <translation>Lineal: velocidad</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Vibreur : vitesse</source>
+      <translation>Vibrador: velocidad</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>moteur CC</source>
+      <translation>motor CC</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>réducteur</source>
+      <translation>reductor</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>capteur d'angle + carte</source>
+      <translation>sensor de ángulo + tarjeta</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Signal de commande (20 ms)</source>
+      <translation>Señal de mando (20 ms)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>impulsion : %1 ms</source>
+      <translation>impulso: %1 ms</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Angle</source>
+      <translation>Ángulo</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>chariot</source>
+      <translation>carro</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Un stator déroulé : le champ glisse au lieu de tourner et entraîne le chariot (ralenti).</source>
+      <translation>Un estátor desenrollado: el campo se desliza en lugar de girar y arrastra el carro (ralentizado).</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Une masse décentrée tourne : la force change sans cesse de direction, tout l'appareil vibre.</source>
+      <translation>Una masa descentrada gira: la fuerza cambia de dirección sin cesar y todo el aparato vibra.</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Force</source>
+      <translation>Fuerza</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Animation ralentie 100 fois</source>
+      <translation>Animación ralentizada 100 veces</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Angle (°)</source>
+      <translation>Ángulo (°)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Demandé</source>
+      <translation>Pedido</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Obtenu</source>
+      <translation>Obtenido</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Vitesse (m/s)</source>
+      <translation>Velocidad (m/s)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Fréquence des courants (Hz)</source>
+      <translation>Frecuencia de las corrientes (Hz)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Vitesse (tr/min)</source>
+      <translation>Velocidad (rpm)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Force (N)</source>
+      <translation>Fuerza (N)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Servo : demandé / obtenu</source>
+      <translation>Servo: pedido / obtenido</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Linéaire : fréquence</source>
+      <translation>Lineal: frecuencia</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Vibreur : force</source>
+      <translation>Vibrador: fuerza</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>&lt;b&gt;Servomoteur&lt;/b&gt; : un moteur CC, un réducteur et un capteur d'angle. La carte corrige jusqu'à atteindre l'angle demandé par la largeur de l'impulsion (1 à 2 ms).&lt;br&gt;&lt;br&gt;&lt;b&gt;Moteur linéaire&lt;/b&gt; : v = 2·τ·f, avec τ = 6 cm entre deux pôles.&lt;br&gt;&lt;br&gt;&lt;b&gt;Vibreur&lt;/b&gt; : F = m·r·ω², avec m = 1 g et r = 2 mm. Doublez la vitesse : la force est multipliée par 4.</source>
+      <translation>&lt;b&gt;Servomotor&lt;/b&gt;: un motor CC, un reductor y un sensor de ángulo. La tarjeta corrige hasta alcanzar el ángulo fijado por el ancho del impulso (1 a 2 ms).&lt;br&gt;&lt;br&gt;&lt;b&gt;Motor lineal&lt;/b&gt;: v = 2·τ·f, con τ = 6 cm entre dos polos.&lt;br&gt;&lt;br&gt;&lt;b&gt;Vibrador&lt;/b&gt;: F = m·r·ω², con m = 1 g y r = 2 mm. Duplique la velocidad: la fuerza se multiplica por 4.</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <location filename="emlab_motor.cpp" line="+226" />
+      <source>Moteurs et applications</source>
+      <translation>Motores y aplicaciones</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <location filename="emlab_motor.cpp" line="+1" />
+      <source>Moteur à courant continu</source>
+      <translation>Motor de corriente continua</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <location filename="emlab_motor.cpp" line="+1" />
+      <source>Moteurs à champ tournant</source>
+      <translation>Motores de campo giratorio</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <location filename="emlab_motor.cpp" line="+1" />
+      <source>Servomoteur, linéaire et vibreur</source>
+      <translation>Servomotor, lineal y vibrador</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <location filename="emlab_motor.cpp" line="+1" />
+      <source>Haut-parleur</source>
+      <translation>Altavoz</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Copier</source>
+      <translation>Copiar</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Courant</source>
+      <translation>Corriente</translation>
     </message>
   </context>
   <context>
@@ -4118,7 +5817,12 @@ P &lt; 0: invertir cables o pinza</translation>
   <context>
     <name>MainWindow</name>
     <message>
-      <location filename="mainwindow.cpp" line="+237" />
+      <location filename="mainwindow.ui" line="+14" />
+      <source>MainWindow</source>
+      <translation type="unfinished" />
+    </message>
+    <message>
+      <location filename="mainwindow.cpp" line="+238" />
       <source>%1 : double-cliquez dans le schéma pour le poser.</source>
       <translation>%1: haga doble clic en el esquema para colocarlo.</translation>
     </message>
@@ -4447,7 +6151,17 @@ P &lt; 0: invertir cables o pinza</translation>
       <translation>Selección (Esc)</translation>
     </message>
     <message>
-      <location line="+11" />
+      <location line="+9" />
+      <source>Laboratoire</source>
+      <translation>Laboratorio</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Revenir au laboratoire d'électromagnétisme</source>
+      <translation>Volver al laboratorio de electromagnetismo</translation>
+    </message>
+    <message>
+      <location line="+4" />
       <source>Couper (Ctrl+X)</source>
       <translation>Cortar (Ctrl+X)</translation>
     </message>
@@ -4488,12 +6202,12 @@ P &lt; 0: invertir cables o pinza</translation>
     </message>
     <message>
       <location line="+1" />
-      <location line="+364" />
+      <location line="+386" />
       <source>Numéroter le schéma</source>
       <translation>Numerar el esquema</translation>
     </message>
     <message>
-      <location line="-363" />
+      <location line="-385" />
       <source>Vue du folio entier (Ctrl+0)</source>
       <translation>Vista de la hoja entera (Ctrl+0)</translation>
     </message>
@@ -4616,7 +6330,7 @@ Redémarrer Voltix maintenant ?</source>
       <translation>Simulación animada del esquema: pulse los pulsadores, conmutadores e interruptores automáticos; contactores, pilotos, motores y autómatas reaccionan (Ctrl+F5).</translation>
     </message>
     <message>
-      <location line="+104" />
+      <location line="+126" />
       <source>Renommer le folio</source>
       <translation>Renombrar la hoja</translation>
     </message>
@@ -5582,6 +7296,111 @@ luego de las columnas y de arriba abajo</translation>
   <context>
     <name>Schema</name>
     <message>
+      <location filename="elecsim.cpp" line="+386" />
+      <source>%1 : position %2</source>
+      <translation>%1: posición %2</translation>
+    </message>
+    <message>
+      <location line="+6" />
+      <source>%1 enfoncé</source>
+      <translation>%1 pulsado</translation>
+    </message>
+    <message>
+      <location line="+4" />
+      <source>actionné</source>
+      <translation>accionado</translation>
+    </message>
+    <message>
+      <location line="+0" />
+      <source>relâché</source>
+      <translation>soltado</translation>
+    </message>
+    <message>
+      <location line="+6" />
+      <source>ouvert</source>
+      <translation>abierto</translation>
+    </message>
+    <message>
+      <location line="+0" />
+      <source>fermé</source>
+      <translation>cerrado</translation>
+    </message>
+    <message>
+      <location line="+5" />
+      <source>Relais thermique %1 %2</source>
+      <translation>Relé térmico %1 %2</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>déclenché (surcharge simulée)</source>
+      <translation>disparado (sobrecarga simulada)</translation>
+    </message>
+    <message>
+      <location line="+0" />
+      <source>réarmé</source>
+      <translation>rearmado</translation>
+    </message>
+    <message>
+      <location line="+264" />
+      <source>Le circuit ne se stabilise pas (relais qui battent) : vérifiez les auto-maintiens et verrouillages.</source>
+      <translation>El circuito no se estabiliza (relés que oscilan): compruebe las autorretenciones y los enclavamientos.</translation>
+    </message>
+    <message>
+      <location line="+2" />
+      <source>COURT-CIRCUIT : deux potentiels différents sont reliés directement (fils en orange).</source>
+      <translation>CORTOCIRCUITO: dos potenciales distintos están conectados directamente (cables en naranja).</translation>
+    </message>
+    <message>
+      <location line="+56" />
+      <source>étoile</source>
+      <translation>estrella</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>triangle</source>
+      <translation>triángulo</translation>
+    </message>
+    <message>
+      <location line="+7" />
+      <source>sens 1</source>
+      <translation>sentido 1</translation>
+    </message>
+    <message>
+      <location line="+0" />
+      <source>sens 2</source>
+      <translation>sentido 2</translation>
+    </message>
+    <message>
+      <location line="+2" />
+      <source>couplage ?</source>
+      <translation>¿conexión?</translation>
+    </message>
+    <message>
+      <location line="+0" />
+      <source>manque une phase</source>
+      <translation>falta una fase</translation>
+    </message>
+    <message>
+      <location line="+28" />
+      <source>déclenché</source>
+      <translation>disparado</translation>
+    </message>
+    <message>
+      <location line="+12" />
+      <source>ordre des phases !</source>
+      <translation>¡orden de fases!</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>phases OK</source>
+      <translation>fases OK</translation>
+    </message>
+    <message>
+      <location line="+0" />
+      <source>absence de phase</source>
+      <translation>ausencia de fase</translation>
+    </message>
+    <message>
       <location filename="schemaview.cpp" line="+86" />
       <location line="+632" />
       <location line="+159" />
@@ -6118,124 +7937,9 @@ Añada un símbolo «Llegada de red» (biblioteca Fuentes: L1 L2 L3 N PE), una f
       <source>Analyse AC : gain (dB) et phase (°)</source>
       <translation>Análisis AC: ganancia (dB) y fase (°)</translation>
     </message>
-    <message>
-      <location filename="elecsim.cpp" line="+386" />
-      <source>%1 : position %2</source>
-      <translation>%1: posición %2</translation>
-    </message>
-    <message>
-      <location line="+6" />
-      <source>%1 enfoncé</source>
-      <translation>%1 pulsado</translation>
-    </message>
-    <message>
-      <location line="+4" />
-      <source>actionné</source>
-      <translation>accionado</translation>
-    </message>
-    <message>
-      <location line="+0" />
-      <source>relâché</source>
-      <translation>soltado</translation>
-    </message>
-    <message>
-      <location line="+6" />
-      <source>ouvert</source>
-      <translation>abierto</translation>
-    </message>
-    <message>
-      <location line="+0" />
-      <source>fermé</source>
-      <translation>cerrado</translation>
-    </message>
-    <message>
-      <location line="+5" />
-      <source>Relais thermique %1 %2</source>
-      <translation>Relé térmico %1 %2</translation>
-    </message>
-    <message>
-      <location line="+1" />
-      <source>déclenché (surcharge simulée)</source>
-      <translation>disparado (sobrecarga simulada)</translation>
-    </message>
-    <message>
-      <location line="+0" />
-      <source>réarmé</source>
-      <translation>rearmado</translation>
-    </message>
-    <message>
-      <location line="+264" />
-      <source>Le circuit ne se stabilise pas (relais qui battent) : vérifiez les auto-maintiens et verrouillages.</source>
-      <translation>El circuito no se estabiliza (relés que oscilan): compruebe las autorretenciones y los enclavamientos.</translation>
-    </message>
-    <message>
-      <location line="+2" />
-      <source>COURT-CIRCUIT : deux potentiels différents sont reliés directement (fils en orange).</source>
-      <translation>CORTOCIRCUITO: dos potenciales distintos están conectados directamente (cables en naranja).</translation>
-    </message>
-    <message>
-      <location line="+56" />
-      <source>étoile</source>
-      <translation>estrella</translation>
-    </message>
-    <message>
-      <location line="+1" />
-      <source>triangle</source>
-      <translation>triángulo</translation>
-    </message>
-    <message>
-      <location line="+7" />
-      <source>sens 1</source>
-      <translation>sentido 1</translation>
-    </message>
-    <message>
-      <location line="+0" />
-      <source>sens 2</source>
-      <translation>sentido 2</translation>
-    </message>
-    <message>
-      <location line="+2" />
-      <source>couplage ?</source>
-      <translation>¿conexión?</translation>
-    </message>
-    <message>
-      <location line="+0" />
-      <source>manque une phase</source>
-      <translation>falta una fase</translation>
-    </message>
-    <message>
-      <location line="+28" />
-      <source>déclenché</source>
-      <translation>disparado</translation>
-    </message>
-    <message>
-      <location line="+12" />
-      <source>ordre des phases !</source>
-      <translation>¡orden de fases!</translation>
-    </message>
-    <message>
-      <location line="+1" />
-      <source>phases OK</source>
-      <translation>fases OK</translation>
-    </message>
-    <message>
-      <location line="+0" />
-      <source>absence de phase</source>
-      <translation>ausencia de fase</translation>
-    </message>
   </context>
   <context>
     <name>Voltix</name>
-    <message>
-      <location filename="librarypanel.h" line="+38" />
-      <source>Rechercher un composant…</source>
-      <translation>Buscar un componente…</translation>
-    </message>
-    <message>
-      <location line="+4" />
-      <source>Afficher tous les modules</source>
-      <translation>Mostrar todos los módulos</translation>
-    </message>
     <message>
       <location filename="catalog.h" line="+257" />
       <source>Électronique</source>
@@ -6255,6 +7959,16 @@ Añada un símbolo «Llegada de red» (biblioteca Fuentes: L1 L2 L3 N PE), una f
       <location line="+1" />
       <source>Tous les modules</source>
       <translation>Todos los módulos</translation>
+    </message>
+    <message>
+      <location filename="librarypanel.h" line="+38" />
+      <source>Rechercher un composant…</source>
+      <translation>Buscar un componente…</translation>
+    </message>
+    <message>
+      <location line="+4" />
+      <source>Afficher tous les modules</source>
+      <translation>Mostrar todos los módulos</translation>
     </message>
     <message>
       <location filename="welcomepage.h" line="+112" />
@@ -6288,8 +8002,8 @@ Añada un símbolo «Llegada de red» (biblioteca Fuentes: L1 L2 L3 N PE), una f
     </message>
     <message>
       <location line="+0" />
-      <source>Bobines et transformateurs</source>
-      <translation>Bobinas y transformadores</translation>
+      <source>Laboratoire : TP, champs et moteurs</source>
+      <translation>Laboratorio: prácticas, campos y motores</translation>
     </message>
     <message>
       <location line="+109" />

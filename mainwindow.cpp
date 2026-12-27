@@ -1,6 +1,7 @@
 #include "mainwindow.h"
 #include "ui_mainwindow.h"
 #include "bench.h"
+#include "emlab.h"
 #include "catalog.h"
 #include "librarypanel.h"
 #include "projectdialog.h"
@@ -263,7 +264,7 @@ MainWindow::MainWindow(QWidget *parent)
             [view](const QString &t) { view->setWireSection(QString(t).trimmed().replace(',', '.')); });
     m_wireBar->hide();
 
-    m_welcome->onChoose = [this](int m) { enterModule(m); };
+    m_welcome->onChoose = [this](int m) { if (m == ModElectromag) showLab(); else enterModule(m); };
 
     // onglets de folios
     connect(m_tabs, &QTabBar::currentChanged, this, [this](int i) {
@@ -402,7 +403,7 @@ MainWindow::MainWindow(QWidget *parent)
         mg->addAction(a);
         m_modActs << a;
         const int m = kMods[i];
-        connect(a, &QAction::triggered, this, [this, m] { enterModule(m); });
+        connect(a, &QAction::triggered, this, [this, m] { if (m == ModElectromag) showLab(); else enterModule(m); });
     }
     QAction *dockAct = m_dock->toggleViewAction();
     dockAct->setText(tr("Panneau &bibliothèque"));
@@ -460,6 +461,9 @@ MainWindow::MainWindow(QWidget *parent)
     m_toolBar->addAction(newFolioAct);
     m_toolBar->addAction(numAct);
     m_toolBarElec << newFolioAct << numAct;
+    m_labAct = m_toolBar->addAction(tr("Laboratoire"), this, [this] { showLab(); });
+    m_labAct->setToolTip(tr("Revenir au laboratoire d'électromagnétisme"));
+    m_labAct->setVisible(false);
     m_editActs << selAct;
     connect(tbAct, &QAction::toggled, m_toolBar, &QToolBar::setVisible);
     cutAct->setToolTip(tr("Couper (Ctrl+X)"));
@@ -585,6 +589,8 @@ MainWindow::MainWindow(QWidget *parent)
         m_module = ModElectronics;
     if (s.value("ui/welcome", true).toBool())
         showWelcome();
+    else if (m_module == ModElectromag)
+        showLab();
     else
         enterModule(m_module);
 
@@ -628,6 +634,7 @@ void MainWindow::enterModule(int module)
     for (QAction *a : m_toolBarElec)
         a->setVisible(sheet);
 
+    m_labAct->setVisible(module == ModElectromag);
     // Simulation SPICE : électronique seulement. Banc virtuel d'électrotechnique : électrotechnique seulement.
     for (QAction *a : m_simActs) {
         a->setVisible(module == ModElectronics);
@@ -655,6 +662,25 @@ void MainWindow::showWelcome()
     m_stack->setCurrentWidget(m_welcome);
     statusBar()->clearMessage();
     m_welcome->setFocus();
+}
+
+// Le laboratoire ne touche pas au schéma ouvert : on le retrouve tel quel en revenant à son module.
+void MainWindow::showLab()
+{
+    m_view->stopSim();
+    if (!m_lab) {
+        m_lab = new EmLab(this);
+        m_lab->onHome = [this] { showWelcome(); };
+        m_lab->onSchema = [this] { enterModule(ModElectromag); };
+        m_stack->addWidget(m_lab);
+    }
+    QSettings().setValue("ui/module", int(ModElectromag));
+    m_dock->hide();
+    m_wireBar->hide();
+    m_toolBar->hide();
+    menuBar()->setVisible(false);
+    m_stack->setCurrentWidget(m_lab);
+    statusBar()->clearMessage();
 }
 
 void MainWindow::rebuildTabs()
