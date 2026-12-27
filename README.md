@@ -19,8 +19,8 @@ Pour désinstaller : Paramètres Windows > Applications > Voltix > Désinstaller
 
 *Free code signing provided by [SignPath.io](https://about.signpath.io), certificate by [SignPath Foundation](https://signpath.org).*
 
-Demande en cours auprès de SignPath Foundation : les versions jusqu'à la 1.5.1 incluse ne sont pas signées.
-*(Application pending: releases up to and including 1.5.1 are not signed.)*
+Demande en cours auprès de SignPath Foundation : les versions jusqu'à la 1.6.0 incluse ne sont pas signées.
+*(Application pending: releases up to and including 1.6.0 are not signed.)*
 
 - Committers and reviewers: [Letyran015](https://github.com/Letyran015)
 - Approvers: [Letyran015](https://github.com/Letyran015)
