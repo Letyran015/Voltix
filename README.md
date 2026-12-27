@@ -13,6 +13,19 @@ Sous Windows, lancez `Voltix-Setup.exe`. Voltix propose ensuite d'installer lui-
 > Windows peut afficher un avertissement SmartScreen tant que l'installateur n'est pas signé :
 > cliquez sur *Informations complémentaires*, puis *Exécuter quand même*.
 
+Pour désinstaller : Paramètres Windows > Applications > Voltix > Désinstaller.
+
+## Code signing policy
+
+*Free code signing provided by [SignPath.io](https://about.signpath.io), certificate by [SignPath Foundation](https://signpath.org).*
+
+Demande en cours auprès de SignPath Foundation : les versions jusqu'à la 1.5.1 incluse ne sont pas signées.
+*(Application pending: releases up to and including 1.5.1 are not signed.)*
+
+- Committers and reviewers: [Letyran015](https://github.com/Letyran015)
+- Approvers: [Letyran015](https://github.com/Letyran015)
+- Privacy policy: [Politique de confidentialité (Privacy)](#politique-de-confidentialité-privacy)
+
 ## Compilation
 
 Prérequis : Qt 6.5 ou plus récent, CMake, un compilateur C/C++ et ngspice (voir `.github/workflows/build.yml`).

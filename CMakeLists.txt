@@ -53,9 +53,16 @@ qt_add_executable(Voltix
     schemaview_edit.cpp
 )
 
-# icône de l'application : intégrée à Voltix.exe (Explorateur, barre des tâches, raccourcis)
+# icône et fiche de version (nom, numéro) intégrées à Voltix.exe
 if(WIN32)
-    target_sources(Voltix PRIVATE resources/voltix.rc)
+    # 1.5.1 ou 1.5.1-beta -> 1,5,1,0 (Windows veut quatre nombres)
+    string(REGEX MATCH "^[0-9]+(\\.[0-9]+)*" VOLTIX_VERSION_RC "${VOLTIX_VERSION}")
+    string(REPLACE "." ";" VOLTIX_VERSION_RC "${VOLTIX_VERSION_RC}")
+    list(APPEND VOLTIX_VERSION_RC 0 0 0 0)
+    list(SUBLIST VOLTIX_VERSION_RC 0 4 VOLTIX_VERSION_RC)
+    string(REPLACE ";" "," VOLTIX_VERSION_RC "${VOLTIX_VERSION_RC}")
+    configure_file(resources/voltix.rc.in "${CMAKE_CURRENT_BINARY_DIR}/voltix.rc" @ONLY)
+    target_sources(Voltix PRIVATE "${CMAKE_CURRENT_BINARY_DIR}/voltix.rc")
 endif()
 
 # images facultatives des cartes d'accueil : resources/electronique.jpg, etc.

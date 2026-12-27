@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Slug SignPath : programme. Voltix.exe et le désinstallateur, signés avant la fabrication de l'installateur. -->
+<artifact-configuration xmlns="http://signpath.io/artifact-configuration/v1">
+  <parameters>
+    <parameter name="version" required="true" />
+  </parameters>
+  <zip-file>
+    <pe-file path="Voltix.exe" product-name="Voltix" product-version="${version}">
+      <authenticode-sign description="Voltix" description-url="https://github.com/Letyran015/Voltix" />
+    </pe-file>
+    <pe-file path="uninstall.exe" product-name="Voltix" product-version="${version}">
+      <authenticode-sign description="Voltix" description-url="https://github.com/Letyran015/Voltix" />
+    </pe-file>
+  </zip-file>
+</artifact-configuration>

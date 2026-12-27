@@ -2,6 +2,10 @@
 #ifndef MyAppVersion
   #define MyAppVersion "0.0.0"
 #endif
+; meme numero, chiffres seulement (1.5.1-beta -> 1.5.1)
+#ifndef MyAppNumVersion
+  #define MyAppNumVersion "0.0.0"
+#endif
 #ifndef SourceDir
   #define SourceDir "..\dist"
 #endif
@@ -15,6 +19,10 @@ AppId={{8F2B6C1E-4D3A-4E5B-9A7C-1B2D3E4F5A6B}
 AppName={#MyAppName}
 AppVersion={#MyAppVersion}
 AppPublisher=Voltix
+VersionInfoVersion={#MyAppNumVersion}
+VersionInfoProductName={#MyAppName}
+VersionInfoProductVersion={#MyAppNumVersion}
+VersionInfoProductTextVersion={#MyAppVersion}
 DefaultDirName={autopf}\Voltix
 DefaultGroupName=Voltix
 SetupIconFile=..\resources\voltix.ico
@@ -28,6 +36,11 @@ ArchitecturesAllowed=x64compatible
 ArchitecturesInstallIn64BitMode=x64compatible
 PrivilegesRequiredOverridesAllowed=dialog
 ChangesAssociations=yes
+; desinstallateur signe : dossier fourni par build.yml quand la signature est activee
+#ifdef UninstDir
+SignedUninstaller=yes
+SignedUninstallerDir={#UninstDir}
+#endif
 
 [Languages]
 Name: "french"; MessagesFile: "compiler:Languages\French.isl"

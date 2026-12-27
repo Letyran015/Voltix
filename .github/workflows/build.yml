@@ -9,6 +9,7 @@ on:
 
 permissions:
   contents: read
+  actions: read      # SignPath relit les fichiers à signer
 
 env:
   NGSPICE_VERSION: "47"
@@ -17,6 +18,9 @@ jobs:
   build:
     name: ${{ matrix.name }}
     runs-on: ${{ matrix.os }}
+    env:
+      # signature : seulement pour les étiquettes v…, et une fois SignPath configuré (voir .signpath/README.md)
+      SIGNER: ${{ matrix.name == 'Windows' && startsWith(github.ref, 'refs/tags/v') && vars.SIGNPATH_ORGANIZATION_ID != '' }}
     strategy:
       fail-fast: false
       matrix:
@@ -110,26 +114,122 @@ jobs:
           cmake --build build --config Release --parallel
 
       # ---------- Windows ----------
-      - name: Paquet Windows (zip portable)
-        if: runner.os == 'Windows'
-        shell: bash
-        run: |
-          cmake --install build --config Release --prefix "$GITHUB_WORKSPACE/dist"
-          mkdir -p package
-          (cd dist && 7z a ../package/Voltix-Windows.zip . > /dev/null)
-
-      - name: Installateur Windows (Inno Setup)
+      - name: Préparation Windows
         if: runner.os == 'Windows'
         shell: pwsh
         run: |
+          cmake --install build --config Release --prefix "$env:GITHUB_WORKSPACE/dist"
+          if ($LASTEXITCODE -ne 0) { exit 1 }
+          New-Item -ItemType Directory -Force package | Out-Null
           $iscc = Join-Path ${env:ProgramFiles(x86)} "Inno Setup 6\ISCC.exe"
           if (-not (Test-Path $iscc)) {
             choco install innosetup -y --no-progress
           }
           $ver = "0.0.0"
           if ($env:GITHUB_REF_TYPE -eq "tag") { $ver = $env:GITHUB_REF_NAME.TrimStart("v") }
-          & $iscc "/DMyAppVersion=$ver" "/DSourceDir=$env:GITHUB_WORKSPACE\dist" "/DOutputDir=$env:GITHUB_WORKSPACE\package" "packaging\voltix.iss"
+          $num = [regex]::Match($ver, '^\d+(\.\d+){0,3}').Value
+          if (-not $num) { $num = "0.0.0" }
+          "VER=$ver", "VER_NUM=$num" | Out-File $env:GITHUB_ENV -Append -Encoding utf8
+
+      # ---------- signature 1/2 : Voltix.exe et le désinstallateur (voir .signpath/README.md) ----------
+      - name: Programme à signer
+        if: env.SIGNER == 'true'
+        shell: pwsh
+        run: |
+          # Ce premier passage d'Inno Setup s'arrête exprès : il dépose le désinstallateur à signer dans uninst.
+          $iscc = Join-Path ${env:ProgramFiles(x86)} "Inno Setup 6\ISCC.exe"
+          New-Item -ItemType Directory -Force uninst, a-signer | Out-Null
+          & $iscc "/DMyAppVersion=$env:VER" "/DMyAppNumVersion=$env:VER_NUM" "/DSourceDir=$env:GITHUB_WORKSPACE\dist" "/DOutputDir=$env:GITHUB_WORKSPACE\package" "/DUninstDir=$env:GITHUB_WORKSPACE\uninst" "packaging\voltix.iss"
+          $u = @(Get-ChildItem uninst -Filter *.e32)
+          if ($u.Count -ne 1) { Write-Host "Désinstallateur à signer introuvable"; exit 1 }
+          "UNINST_NAME=$($u[0].Name)" | Out-File $env:GITHUB_ENV -Append -Encoding utf8
+          Copy-Item $u[0].FullName a-signer\uninstall.exe
+          Copy-Item dist\bin\Voltix.exe a-signer\Voltix.exe
+          exit 0
+
+      - name: Envoi du programme à signer
+        id: programme
+        if: env.SIGNER == 'true'
+        uses: actions/upload-artifact@v4
+        with:
+          name: a-signer-programme
+          path: a-signer/*
+          if-no-files-found: error
+
+      - name: Signature du programme (SignPath)
+        if: env.SIGNER == 'true'
+        uses: signpath/github-action-submit-signing-request@v3
+        with:
+          api-token: ${{ secrets.SIGNPATH_API_TOKEN }}
+          organization-id: ${{ vars.SIGNPATH_ORGANIZATION_ID }}
+          project-slug: voltix
+          signing-policy-slug: release-signing
+          artifact-configuration-slug: programme
+          github-artifact-id: ${{ steps.programme.outputs.artifact-id }}
+          wait-for-completion: true
+          wait-for-completion-timeout-in-seconds: 9000
+          output-artifact-directory: signe-programme
+          parameters: |
+            version: ${{ toJSON(env.VER) }}
+
+      - name: Mise en place du programme signé
+        if: env.SIGNER == 'true'
+        shell: pwsh
+        run: |
+          Copy-Item signe-programme\Voltix.exe dist\bin\Voltix.exe -Force
+          Copy-Item signe-programme\uninstall.exe "uninst\$env:UNINST_NAME" -Force
+
+      - name: Paquet Windows (zip portable)
+        if: runner.os == 'Windows'
+        shell: bash
+        run: (cd dist && 7z a ../package/Voltix-Windows.zip . > /dev/null)
+
+      - name: Installateur Windows (Inno Setup)
+        if: runner.os == 'Windows'
+        shell: pwsh
+        run: |
+          $iscc = Join-Path ${env:ProgramFiles(x86)} "Inno Setup 6\ISCC.exe"
+          $opts = @("/DMyAppVersion=$env:VER", "/DMyAppNumVersion=$env:VER_NUM", "/DSourceDir=$env:GITHUB_WORKSPACE\dist", "/DOutputDir=$env:GITHUB_WORKSPACE\package")
+          if ($env:SIGNER -eq "true") { $opts += "/DUninstDir=$env:GITHUB_WORKSPACE\uninst" }
+          & $iscc @opts "packaging\voltix.iss"
           if ($LASTEXITCODE -ne 0) { exit 1 }
+
+      # ---------- signature 2/2 : l'installateur ----------
+      - name: Installateur à signer
+        id: installateur
+        if: env.SIGNER == 'true'
+        uses: actions/upload-artifact@v4
+        with:
+          name: a-signer-installateur
+          path: package/Voltix-Setup.exe
+          if-no-files-found: error
+
+      - name: Signature de l'installateur (SignPath)
+        if: env.SIGNER == 'true'
+        uses: signpath/github-action-submit-signing-request@v3
+        with:
+          api-token: ${{ secrets.SIGNPATH_API_TOKEN }}
+          organization-id: ${{ vars.SIGNPATH_ORGANIZATION_ID }}
+          project-slug: voltix
+          signing-policy-slug: release-signing
+          artifact-configuration-slug: installateur
+          github-artifact-id: ${{ steps.installateur.outputs.artifact-id }}
+          wait-for-completion: true
+          wait-for-completion-timeout-in-seconds: 9000
+          output-artifact-directory: signe-installateur
+          parameters: |
+            version: ${{ toJSON(env.VER) }}
+
+      - name: Contrôle des signatures
+        if: env.SIGNER == 'true'
+        shell: pwsh
+        run: |
+          Copy-Item signe-installateur\Voltix-Setup.exe package\Voltix-Setup.exe -Force
+          foreach ($f in "dist\bin\Voltix.exe", "package\Voltix-Setup.exe") {
+            $s = Get-AuthenticodeSignature $f
+            Write-Host "$f : $($s.Status) - $($s.SignerCertificate.Subject)"
+            if ($s.Status -ne "Valid") { exit 1 }
+          }
 
       # ---------- macOS ----------
       - name: Paquet macOS
@@ -176,8 +276,10 @@ jobs:
       - uses: actions/download-artifact@v4
         with:
           path: release
+          pattern: Voltix-*      # sans les fichiers « a-signer-… »
           merge-multiple: true
       - uses: softprops/action-gh-release@v2
         with:
           files: release/*
+          body: "[Code signing policy](https://github.com/Letyran015/Voltix#code-signing-policy)"
           generate_release_notes: true
