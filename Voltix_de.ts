@@ -1736,8 +1736,8 @@ P &lt; 0: Leitungen oder Zange umdrehen</translation>
   <context>
     <name>Em</name>
     <message>
-      <location filename="ellab_opamp.cpp" line="+159" />
-      <location filename="emlab_i18n.h" line="+549" />
+      <location filename="ellab_opamp.cpp" line="+185" />
+      <location filename="emlab_i18n.h" line="+550" />
       <source>Amplificateur opérationnel</source>
       <translation>Operationsverstärker</translation>
     </message>
@@ -1761,7 +1761,7 @@ P &lt; 0: Leitungen oder Zange umdrehen</translation>
     </message>
     <message>
       <location filename="ellab_power.cpp" line="+215" />
-      <location filename="emlab_i18n.h" line="-69" />
+      <location filename="emlab_i18n.h" line="-70" />
       <source>Conversion d'énergie</source>
       <translation>Energiewandlung</translation>
     </message>
@@ -3671,12 +3671,12 @@ P &lt; 0: Leitungen oder Zange umdrehen</translation>
     </message>
     <message>
       <location line="+1" />
-      <location line="+182" />
+      <location line="+183" />
       <source>Courant</source>
       <translation>Strom</translation>
     </message>
     <message>
-      <location line="-181" />
+      <location line="-182" />
       <source>Temps, compté en τ</source>
       <translation>Zeit in Vielfachen von τ</translation>
     </message>
@@ -4457,23 +4457,28 @@ P &lt; 0: Leitungen oder Zange umdrehen</translation>
     </message>
     <message>
       <location line="+1" />
-      <source>Q1 et Q2 se partagent 20 µA. Le moindre écart entre V+ et V− déséquilibre le partage.</source>
-      <translation>Q1 und Q2 teilen sich 20 µA. Die kleinste Differenz zwischen V+ und V− stört das Gleichgewicht.</translation>
+      <source>Q1 et Q2 comparent les entrées. Q3 à Q6 ne gardent que la différence et l'envoient vers Q16.</source>
+      <translation>Q1 und Q2 vergleichen die Eingänge. Q3 bis Q6 behalten nur die Differenz und leiten sie an Q16.</translation>
     </message>
     <message>
       <location line="+1" />
-      <source>Q5 amplifie ce déséquilibre. Le condensateur de 30 pF évite les oscillations, mais ralentit la sortie.</source>
-      <translation>Q5 verstärkt dieses Ungleichgewicht. Der Kondensator mit 30 pF verhindert Schwingungen, bremst aber den Ausgang.</translation>
+      <source>polarisation</source>
+      <translation>Vorspannung</translation>
     </message>
     <message>
       <location line="+1" />
-      <source>Sortie positive : Q6 pousse le courant vers la charge.</source>
-      <translation>Positiver Ausgang: Q6 drückt Strom in die Last.</translation>
+      <source>Q16 et Q17 amplifient, avec Q13 comme charge. C1 évite les oscillations, mais ralentit la sortie.</source>
+      <translation>Q16 und Q17 verstärken, mit Q13 als Last. C1 verhindert Schwingungen, bremst aber den Ausgang.</translation>
     </message>
     <message>
       <location line="+1" />
-      <source>Sortie négative : Q7 tire le courant depuis la charge.</source>
-      <translation>Negativer Ausgang: Q7 zieht Strom aus der Last.</translation>
+      <source>Sortie positive : Q14 pousse le courant vers la charge.</source>
+      <translation>Positiver Ausgang: Q14 drückt Strom in die Last.</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Sortie négative : Q20 tire le courant depuis la charge.</source>
+      <translation>Negativer Ausgang: Q20 zieht Strom aus der Last.</translation>
     </message>
     <message>
       <location line="+1" />
@@ -4482,8 +4487,8 @@ P &lt; 0: Leitungen oder Zange umdrehen</translation>
     </message>
     <message>
       <location line="+1" />
-      <source>Déséquilibre Q2 − Q1</source>
-      <translation>Ungleichgewicht Q2 − Q1</translation>
+      <source>Déséquilibre Q1 − Q2</source>
+      <translation>Ungleichgewicht Q1 − Q2</translation>
     </message>
     <message>
       <location line="+1" />
@@ -4502,8 +4507,8 @@ P &lt; 0: Leitungen oder Zange umdrehen</translation>
     </message>
     <message>
       <location line="+1" />
-      <source>Un vrai 741 contient une vingtaine de transistors. Ce schéma &lt;b&gt;simplifié&lt;/b&gt; garde les trois étages essentiels.&lt;br&gt;&lt;br&gt;Observez la courbe : 67 µV d'écart suffisent pour saturer la sortie. Voilà pourquoi on reboucle toujours la sortie pour amplifier.&lt;br&gt;&lt;br&gt;Suivez la sortie : Q6 travaille pour les tensions positives, Q7 pour les négatives. Les deux diodes évitent un trou au passage par zéro.&lt;br&gt;&lt;br&gt;&lt;b&gt;Formules&lt;/b&gt;&lt;br&gt;Vout = 200 000·(V+ − V−)&lt;br&gt;Slew rate ≈ I/C = 20 µA/30 pF ≈ 0,67 V/µs</source>
-      <translation>Ein echter 741 enthält rund zwanzig Transistoren. Dieser &lt;b&gt;vereinfachte&lt;/b&gt; Schaltplan behält die drei wesentlichen Stufen.&lt;br&gt;&lt;br&gt;Sehen Sie die Kurve an: 67 µV Differenz genügen, um den Ausgang zu sättigen. Darum verwendet man zum Verstärken immer eine Rückkopplung.&lt;br&gt;&lt;br&gt;Verfolgen Sie den Ausgang: Q6 arbeitet bei positiven, Q7 bei negativen Spannungen. Die beiden Dioden vermeiden eine Lücke im Nulldurchgang.&lt;br&gt;&lt;br&gt;&lt;b&gt;Formeln&lt;/b&gt;&lt;br&gt;Vout = 200 000·(V+ − V−)&lt;br&gt;Slew-Rate ≈ I/C = 20 µA/30 pF ≈ 0,67 V/µs</translation>
+      <source>Ce schéma reprend les transistors principaux d'un &lt;b&gt;741&lt;/b&gt;, avec leurs numéros habituels. Les circuits de polarisation et de protection ne sont pas dessinés.&lt;br&gt;&lt;br&gt;Observez la courbe : 67 µV d'écart suffisent pour saturer la sortie. Voilà pourquoi on reboucle toujours la sortie pour amplifier.&lt;br&gt;&lt;br&gt;Suivez la sortie : Q14 travaille pour les tensions positives, Q20 pour les négatives. Q18 et Q19 évitent un trou au passage par zéro.&lt;br&gt;&lt;br&gt;&lt;b&gt;Formules&lt;/b&gt;&lt;br&gt;Vout = 200 000·(V+ − V−)&lt;br&gt;Slew rate ≈ I/C = 20 µA/30 pF ≈ 0,67 V/µs</source>
+      <translation>Dieser Schaltplan zeigt die wichtigsten Transistoren eines &lt;b&gt;741&lt;/b&gt; mit ihren üblichen Nummern. Vorspannungs- und Schutzschaltungen sind nicht gezeichnet.&lt;br&gt;&lt;br&gt;Sehen Sie die Kurve an: 67 µV Differenz genügen, um den Ausgang zu sättigen. Darum verwendet man zum Verstärken immer eine Rückkopplung.&lt;br&gt;&lt;br&gt;Verfolgen Sie den Ausgang: Q14 arbeitet bei positiven, Q20 bei negativen Spannungen. Q18 und Q19 vermeiden eine Lücke im Nulldurchgang.&lt;br&gt;&lt;br&gt;&lt;b&gt;Formeln&lt;/b&gt;&lt;br&gt;Vout = 200 000·(V+ − V−)&lt;br&gt;Slew-Rate ≈ I/C = 20 µA/30 pF ≈ 0,67 V/µs</translation>
     </message>
     <message>
       <location line="+5" />

@@ -1736,8 +1736,8 @@ P &lt; 0：请调换表笔或钳表方向</translation>
   <context>
     <name>Em</name>
     <message>
-      <location filename="ellab_opamp.cpp" line="+159" />
-      <location filename="emlab_i18n.h" line="+549" />
+      <location filename="ellab_opamp.cpp" line="+185" />
+      <location filename="emlab_i18n.h" line="+550" />
       <source>Amplificateur opérationnel</source>
       <translation>运算放大器</translation>
     </message>
@@ -1761,7 +1761,7 @@ P &lt; 0：请调换表笔或钳表方向</translation>
     </message>
     <message>
       <location filename="ellab_power.cpp" line="+215" />
-      <location filename="emlab_i18n.h" line="-69" />
+      <location filename="emlab_i18n.h" line="-70" />
       <source>Conversion d'énergie</source>
       <translation>电能转换</translation>
     </message>
@@ -3671,12 +3671,12 @@ P &lt; 0：请调换表笔或钳表方向</translation>
     </message>
     <message>
       <location line="+1" />
-      <location line="+182" />
+      <location line="+183" />
       <source>Courant</source>
       <translation>电流</translation>
     </message>
     <message>
-      <location line="-181" />
+      <location line="-182" />
       <source>Temps, compté en τ</source>
       <translation>时间（以 τ 计）</translation>
     </message>
@@ -4457,23 +4457,28 @@ P &lt; 0：请调换表笔或钳表方向</translation>
     </message>
     <message>
       <location line="+1" />
-      <source>Q1 et Q2 se partagent 20 µA. Le moindre écart entre V+ et V− déséquilibre le partage.</source>
-      <translation>Q1 和 Q2 分享 20 µA。V+ 与 V− 之间的微小差别就会打破平衡。</translation>
+      <source>Q1 et Q2 comparent les entrées. Q3 à Q6 ne gardent que la différence et l'envoient vers Q16.</source>
+      <translation>Q1 和 Q2 比较两个输入。Q3 至 Q6 只保留差值，并送往 Q16。</translation>
     </message>
     <message>
       <location line="+1" />
-      <source>Q5 amplifie ce déséquilibre. Le condensateur de 30 pF évite les oscillations, mais ralentit la sortie.</source>
-      <translation>Q5 放大这种不平衡。30 pF 电容防止振荡，但会减慢输出。</translation>
+      <source>polarisation</source>
+      <translation>偏置</translation>
     </message>
     <message>
       <location line="+1" />
-      <source>Sortie positive : Q6 pousse le courant vers la charge.</source>
-      <translation>输出为正：Q6 向负载送出电流。</translation>
+      <source>Q16 et Q17 amplifient, avec Q13 comme charge. C1 évite les oscillations, mais ralentit la sortie.</source>
+      <translation>Q16 和 Q17 进行放大，Q13 作为负载。C1 防止振荡，但会减慢输出。</translation>
     </message>
     <message>
       <location line="+1" />
-      <source>Sortie négative : Q7 tire le courant depuis la charge.</source>
-      <translation>输出为负：Q7 从负载吸入电流。</translation>
+      <source>Sortie positive : Q14 pousse le courant vers la charge.</source>
+      <translation>输出为正：Q14 向负载送出电流。</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Sortie négative : Q20 tire le courant depuis la charge.</source>
+      <translation>输出为负：Q20 从负载吸入电流。</translation>
     </message>
     <message>
       <location line="+1" />
@@ -4482,8 +4487,8 @@ P &lt; 0：请调换表笔或钳表方向</translation>
     </message>
     <message>
       <location line="+1" />
-      <source>Déséquilibre Q2 − Q1</source>
-      <translation>不平衡 Q2 − Q1</translation>
+      <source>Déséquilibre Q1 − Q2</source>
+      <translation>不平衡 Q1 − Q2</translation>
     </message>
     <message>
       <location line="+1" />
@@ -4502,8 +4507,8 @@ P &lt; 0：请调换表笔或钳表方向</translation>
     </message>
     <message>
       <location line="+1" />
-      <source>Un vrai 741 contient une vingtaine de transistors. Ce schéma &lt;b&gt;simplifié&lt;/b&gt; garde les trois étages essentiels.&lt;br&gt;&lt;br&gt;Observez la courbe : 67 µV d'écart suffisent pour saturer la sortie. Voilà pourquoi on reboucle toujours la sortie pour amplifier.&lt;br&gt;&lt;br&gt;Suivez la sortie : Q6 travaille pour les tensions positives, Q7 pour les négatives. Les deux diodes évitent un trou au passage par zéro.&lt;br&gt;&lt;br&gt;&lt;b&gt;Formules&lt;/b&gt;&lt;br&gt;Vout = 200 000·(V+ − V−)&lt;br&gt;Slew rate ≈ I/C = 20 µA/30 pF ≈ 0,67 V/µs</source>
-      <translation>真正的 741 含有约二十个晶体管。这张&lt;b&gt;简化&lt;/b&gt;电路图保留了三个基本级。&lt;br&gt;&lt;br&gt;观察曲线：67 µV 的差值就足以使输出饱和。因此放大时总要使用反馈。&lt;br&gt;&lt;br&gt;跟踪输出：正电压由 Q6 工作，负电压由 Q7 工作。两个二极管避免过零时出现断档。&lt;br&gt;&lt;br&gt;&lt;b&gt;公式&lt;/b&gt;&lt;br&gt;Vout = 200 000·(V+ − V−)&lt;br&gt;压摆率 ≈ I/C = 20 µA/30 pF ≈ 0.67 V/µs</translation>
+      <source>Ce schéma reprend les transistors principaux d'un &lt;b&gt;741&lt;/b&gt;, avec leurs numéros habituels. Les circuits de polarisation et de protection ne sont pas dessinés.&lt;br&gt;&lt;br&gt;Observez la courbe : 67 µV d'écart suffisent pour saturer la sortie. Voilà pourquoi on reboucle toujours la sortie pour amplifier.&lt;br&gt;&lt;br&gt;Suivez la sortie : Q14 travaille pour les tensions positives, Q20 pour les négatives. Q18 et Q19 évitent un trou au passage par zéro.&lt;br&gt;&lt;br&gt;&lt;b&gt;Formules&lt;/b&gt;&lt;br&gt;Vout = 200 000·(V+ − V−)&lt;br&gt;Slew rate ≈ I/C = 20 µA/30 pF ≈ 0,67 V/µs</source>
+      <translation>此图画出 &lt;b&gt;741&lt;/b&gt; 的主要晶体管，并采用其常用编号。偏置和保护电路未画出。&lt;br&gt;&lt;br&gt;观察曲线：67 µV 的差值就足以使输出饱和。因此放大时总要使用反馈。&lt;br&gt;&lt;br&gt;跟踪输出：正电压由 Q14 工作，负电压由 Q20 工作。Q18 和 Q19 避免过零时出现断档。&lt;br&gt;&lt;br&gt;&lt;b&gt;公式&lt;/b&gt;&lt;br&gt;Vout = 200 000·(V+ − V−)&lt;br&gt;压摆率 ≈ I/C = 20 µA/30 pF ≈ 0.67 V/µs</translation>
     </message>
     <message>
       <location line="+5" />

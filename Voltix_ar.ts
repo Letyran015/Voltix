@@ -1736,8 +1736,8 @@ P &lt; 0: اعكس الأسلاك أو الماسك</translation>
   <context>
     <name>Em</name>
     <message>
-      <location filename="ellab_opamp.cpp" line="+159" />
-      <location filename="emlab_i18n.h" line="+549" />
+      <location filename="ellab_opamp.cpp" line="+185" />
+      <location filename="emlab_i18n.h" line="+550" />
       <source>Amplificateur opérationnel</source>
       <translation>المضخم العملياتي</translation>
     </message>
@@ -1761,7 +1761,7 @@ P &lt; 0: اعكس الأسلاك أو الماسك</translation>
     </message>
     <message>
       <location filename="ellab_power.cpp" line="+215" />
-      <location filename="emlab_i18n.h" line="-69" />
+      <location filename="emlab_i18n.h" line="-70" />
       <source>Conversion d'énergie</source>
       <translation>تحويل الطاقة</translation>
     </message>
@@ -3671,12 +3671,12 @@ P &lt; 0: اعكس الأسلاك أو الماسك</translation>
     </message>
     <message>
       <location line="+1" />
-      <location line="+182" />
+      <location line="+183" />
       <source>Courant</source>
       <translation>التيار</translation>
     </message>
     <message>
-      <location line="-181" />
+      <location line="-182" />
       <source>Temps, compté en τ</source>
       <translation>الزمن مقيسا بـ τ</translation>
     </message>
@@ -4457,23 +4457,28 @@ P &lt; 0: اعكس الأسلاك أو الماسك</translation>
     </message>
     <message>
       <location line="+1" />
-      <source>Q1 et Q2 se partagent 20 µA. Le moindre écart entre V+ et V− déséquilibre le partage.</source>
-      <translation>يتقاسم Q1 و Q2 تيارا قدره 20 µA. أدنى فرق بين V+ و V− يخل بالتقاسم.</translation>
+      <source>Q1 et Q2 comparent les entrées. Q3 à Q6 ne gardent que la différence et l'envoient vers Q16.</source>
+      <translation>يقارن Q1 و Q2 المدخلين. يحتفظ Q3 إلى Q6 بالفرق فقط ويرسلونه إلى Q16.</translation>
     </message>
     <message>
       <location line="+1" />
-      <source>Q5 amplifie ce déséquilibre. Le condensateur de 30 pF évite les oscillations, mais ralentit la sortie.</source>
-      <translation>يضخم Q5 هذا الاختلال. يمنع المكثف 30 pF التذبذب لكنه يبطئ الخرج.</translation>
+      <source>polarisation</source>
+      <translation>انحياز</translation>
     </message>
     <message>
       <location line="+1" />
-      <source>Sortie positive : Q6 pousse le courant vers la charge.</source>
-      <translation>خرج موجب: يدفع Q6 التيار نحو الحمل.</translation>
+      <source>Q16 et Q17 amplifient, avec Q13 comme charge. C1 évite les oscillations, mais ralentit la sortie.</source>
+      <translation>يضخم Q16 و Q17 مع Q13 حملا لهما. يمنع C1 التذبذب لكنه يبطئ الخرج.</translation>
     </message>
     <message>
       <location line="+1" />
-      <source>Sortie négative : Q7 tire le courant depuis la charge.</source>
-      <translation>خرج سالب: يسحب Q7 التيار من الحمل.</translation>
+      <source>Sortie positive : Q14 pousse le courant vers la charge.</source>
+      <translation>خرج موجب: يدفع Q14 التيار نحو الحمل.</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Sortie négative : Q20 tire le courant depuis la charge.</source>
+      <translation>خرج سالب: يسحب Q20 التيار من الحمل.</translation>
     </message>
     <message>
       <location line="+1" />
@@ -4482,8 +4487,8 @@ P &lt; 0: اعكس الأسلاك أو الماسك</translation>
     </message>
     <message>
       <location line="+1" />
-      <source>Déséquilibre Q2 − Q1</source>
-      <translation>الاختلال Q2 − Q1</translation>
+      <source>Déséquilibre Q1 − Q2</source>
+      <translation>الاختلال Q1 − Q2</translation>
     </message>
     <message>
       <location line="+1" />
@@ -4502,8 +4507,8 @@ P &lt; 0: اعكس الأسلاك أو الماسك</translation>
     </message>
     <message>
       <location line="+1" />
-      <source>Un vrai 741 contient une vingtaine de transistors. Ce schéma &lt;b&gt;simplifié&lt;/b&gt; garde les trois étages essentiels.&lt;br&gt;&lt;br&gt;Observez la courbe : 67 µV d'écart suffisent pour saturer la sortie. Voilà pourquoi on reboucle toujours la sortie pour amplifier.&lt;br&gt;&lt;br&gt;Suivez la sortie : Q6 travaille pour les tensions positives, Q7 pour les négatives. Les deux diodes évitent un trou au passage par zéro.&lt;br&gt;&lt;br&gt;&lt;b&gt;Formules&lt;/b&gt;&lt;br&gt;Vout = 200 000·(V+ − V−)&lt;br&gt;Slew rate ≈ I/C = 20 µA/30 pF ≈ 0,67 V/µs</source>
-      <translation>يحوي 741 الحقيقي نحو عشرين ترانزستورا. يحتفظ هذا المخطط &lt;b&gt;المبسط&lt;/b&gt; بالمراحل الثلاث الأساسية.&lt;br&gt;&lt;br&gt;لاحظ المنحنى: يكفي فرق 67 µV لإشباع الخرج. لذلك نستعمل دائما تغذية راجعة للتضخيم.&lt;br&gt;&lt;br&gt;تابع الخرج: يعمل Q6 للجهود الموجبة و Q7 للسالبة. يمنع الديودان فجوة عند المرور بالصفر.&lt;br&gt;&lt;br&gt;&lt;b&gt;الصيغ&lt;/b&gt;&lt;br&gt;Vout = 200 000·(V+ − V−)&lt;br&gt;معدل الانحدار ≈ I/C = 20 µA/30 pF ≈ 0.67 V/µs</translation>
+      <source>Ce schéma reprend les transistors principaux d'un &lt;b&gt;741&lt;/b&gt;, avec leurs numéros habituels. Les circuits de polarisation et de protection ne sont pas dessinés.&lt;br&gt;&lt;br&gt;Observez la courbe : 67 µV d'écart suffisent pour saturer la sortie. Voilà pourquoi on reboucle toujours la sortie pour amplifier.&lt;br&gt;&lt;br&gt;Suivez la sortie : Q14 travaille pour les tensions positives, Q20 pour les négatives. Q18 et Q19 évitent un trou au passage par zéro.&lt;br&gt;&lt;br&gt;&lt;b&gt;Formules&lt;/b&gt;&lt;br&gt;Vout = 200 000·(V+ − V−)&lt;br&gt;Slew rate ≈ I/C = 20 µA/30 pF ≈ 0,67 V/µs</source>
+      <translation>يبين هذا المخطط الترانزستورات الرئيسية في &lt;b&gt;741&lt;/b&gt; بأرقامها المعتادة. دارات الانحياز والحماية غير مرسومة.&lt;br&gt;&lt;br&gt;لاحظ المنحنى: يكفي فرق 67 µV لإشباع الخرج. لذلك نستعمل دائما تغذية راجعة للتضخيم.&lt;br&gt;&lt;br&gt;تابع الخرج: يعمل Q14 للجهود الموجبة و Q20 للسالبة. يمنع Q18 و Q19 فجوة عند المرور بالصفر.&lt;br&gt;&lt;br&gt;&lt;b&gt;الصيغ&lt;/b&gt;&lt;br&gt;Vout = 200 000·(V+ − V−)&lt;br&gt;معدل الانحدار ≈ I/C = 20 µA/30 pF ≈ 0.67 V/µs</translation>
     </message>
     <message>
       <location line="+5" />

@@ -118,7 +118,7 @@ class InsideOpampExp : public Experiment
     int stage = 0; double vd = 20, RL = 2, t = 0, ph = 0; bool autoS = true;    // vd en µV, RL en kΩ
     static constexpr double A0 = 2e5, I0 = 20e-6, VT = 0.025, Vmax = 13.5;
     double out() const { return qBound(-Vmax, A0 * vd * 1e-6, Vmax); }
-    double dI() const { return I0 / 2 * std::tanh(vd * 1e-6 / (2 * VT)); }
+    double dI() const { return I0 / 2 * std::tanh(vd * 1e-6 / (4 * VT)); }
 public:
     void build(Controls &c) override
     {
@@ -127,30 +127,56 @@ public:
     void step(double dt) override { if (autoS) { t += dt; vd = 60 * std::sin(2 * PI * t / 8); } ph += dt * 60; }
     void draw(QPainter &p) override
     {
-        const double y0 = 46, y1 = 470, v = out(), k = v / Vmax; const QRectF z[4] = {{}, {80, 58, 300, 400}, {392, 58, 186, 400}, {590, 58, 180, 400}};
-        if (stage) { p.setPen(QPen(cI, 2, Qt::DashLine)); p.setBrush(cPale); p.drawRoundedRect(z[stage], 12, 12); }
-        seg(p, {90, y0}, {800, y0}, cHot, 3.5); seg(p, {90, y1}, {800, y1}, cVolt, 3.5); text(p, QRectF(10, y0 - 12, 72, 24), "+15 V", 15, cHot, true, Qt::AlignRight | Qt::AlignVCenter); text(p, QRectF(10, y1 - 12, 72, 24), "−15 V", 15, cVolt, true, Qt::AlignRight | Qt::AlignVCenter);
-        auto isrc = [&](const QPointF &c, const QString &n) { p.setPen(QPen(cInk, 2.5)); p.setBrush(Qt::white); p.drawEllipse(c, 21, 21); arrow(p, c + QPointF(0, -13), c + QPointF(0, 14), cI, 3); text(p, QRectF(c.x() + 26, c.y() - 11, 60, 22), n, 13, cGrey, false, Qt::AlignLeft | Qt::AlignVCenter); };
-        // étage 1 : paire différentielle Q1/Q2, miroir Q3/Q4
-        for (double x : {184.0, 296.0}) { wire(p, QPolygonF({{x, y0}, {x, 75}})); wire(p, QPolygonF({{x, 165}, {x, 215}})); wire(p, QPolygonF({{x, 305}, {x, 345}, {240, 345}, {240, 379}})); } wire(p, QPolygonF({{240, 421}, {240, y1}})); wire(p, QPolygonF({{240, 120}, {240, 182}, {184, 182}})); dot(p, {184, 182}); dot(p, {240, 345}); dot(p, {240, 120});
-        const double b = dI() / (I0 / 2) * 250; bjt(p, {198, 120}, false, 0.5, true); bjt(p, {282, 120}, false, 0.5); bjt(p, {170, 260}, true, qBound(0.1, 0.5 - b, 1.0)); bjt(p, {310, 260}, true, qBound(0.1, 0.5 + b, 1.0), true); isrc({240, 400}, "20 µA");
-        label(p, {112, 260}, "V−", 17, cF, true); wire(p, QPolygonF({{355, 260}, {364, 260}, {364, 285}})); label(p, {364, 298}, "V+", 17, cVolt, true); label(p, {154, 120}, "Q3", 13, cGrey); label(p, {332, 120}, "Q4", 13, cGrey); label(p, {150, 216}, "Q1", 13, cGrey); label(p, {334, 216}, "Q2", 13, cGrey);
-        // étage 2 : Q5 et sa compensation
-        wire(p, QPolygonF({{296, 192}, {412, 192}, {412, 130}, {445, 130}})); dot(p, {296, 192}); wire(p, QPolygonF({{412, 192}, {412, 226}, {447, 226}})); dot(p, {412, 192}); capacitor(p, {455, 226}, false); wire(p, QPolygonF({{463, 226}, {504, 226}})); label(p, {455, 262}, "30 pF", 13, cGrey);
-        wire(p, QPolygonF({{504, y0}, {504, 85}})); wire(p, QPolygonF({{504, 175}, {504, 379}})); wire(p, QPolygonF({{504, 421}, {504, y1}})); bjt(p, {490, 130}, false, 0.5 + 0.4 * k); label(p, {540, 112}, "Q5", 13, cGrey); dot(p, {504, 226}); isrc({504, 400}, ""); diode(p, {504, 268}, 90, true, 0.8); diode(p, {504, 308}, 90, true, 0.8);
-        // étage 3 : paire complémentaire Q6/Q7
-        wire(p, QPolygonF({{504, 226}, {610, 226}, {610, 160}, {655, 160}})); wire(p, QPolygonF({{504, 345}, {610, 345}, {655, 345}})); dot(p, {504, 345}); wire(p, QPolygonF({{714, y0}, {714, 115}})); wire(p, QPolygonF({{714, 205}, {714, 300}})); wire(p, QPolygonF({{714, 390}, {714, y1}})); bjt(p, {700, 160}, true, k > 0.01 ? 0.3 + 0.7 * k : 0); bjt(p, {700, 345}, false, k < -0.01 ? 0.3 - 0.7 * k : 0); label(p, {640, 128}, "Q6", 13, cGrey); label(p, {640, 378}, "Q7", 13, cGrey);
-        wire(p, QPolygonF({{714, 252}, {880, 252}, {880, 290}})); dot(p, {714, 252}); resistor(p, QRectF(866, 290, 28, 80), "", true); text(p, QRectF(900, 318, 80, 24), L("Charge"), 14, cInk, false, Qt::AlignLeft | Qt::AlignVCenter); wire(p, QPolygonF({{880, 370}, {880, 390}})); ground(p, {880, 390}); label(p, {880, 224}, num(v, 1) + " V", 24, cHot, true); label(p, {880, 196}, "Vout", 15, cGrey);
-        if (k > 0.01) flow(p, QPolygonF({{714, y0}, {714, 252}, {880, 252}, {880, 388}}), ph * (1 + 2 * k));
-        if (k < -0.01) flow(p, QPolygonF({{880, 388}, {880, 252}, {714, 252}, {714, y1}}), ph * (1 - 2 * k));
-        const QString w[4] = {L("Trois étages : comparer les entrées, amplifier l'écart, puis fournir le courant."), L("Q1 et Q2 se partagent 20 µA. Le moindre écart entre V+ et V− déséquilibre le partage."), L("Q5 amplifie ce déséquilibre. Le condensateur de 30 pF évite les oscillations, mais ralentit la sortie."), k > 0.01 ? L("Sortie positive : Q6 pousse le courant vers la charge.") : k < -0.01 ? L("Sortie négative : Q7 tire le courant depuis la charge.") : L("Sortie à 0 V : aucun courant dans la charge.")};
+        const double y0 = 40, y1 = 485, v = out(), k = v / Vmax, z = 0.85;       // z : échelle des transistors (bornes à ±12, ±38)
+        if (stage) {
+            QPainterPath a; a.addRoundedRect(stage == 1 ? QRectF(62, 52, 306, 421) : stage == 2 ? QRectF(372, 52, 278, 421) : QRectF(652, 52, 150, 421), 12, 12);
+            if (stage == 3) { QPainterPath b; b.addRoundedRect(QRectF(568, 178, 120, 96), 12, 12); a = a.united(b); }
+            p.setPen(QPen(cI, 2, Qt::DashLine)); p.setBrush(cPale); p.drawPath(a);
+        }
+        seg(p, {90, y0}, {800, y0}, cHot, 3.5); seg(p, {90, y1}, {800, y1}, cVolt, 3.5);
+        text(p, QRectF(10, y0 - 12, 72, 24), "+15 V", 15, cHot, true, Qt::AlignRight | Qt::AlignVCenter); text(p, QRectF(10, y1 - 12, 72, 24), "−15 V", 15, cVolt, true, Qt::AlignRight | Qt::AlignVCenter);
+        auto tr = [&](double x, double y, bool npn, double on, bool mirror, const QPointF &at, const char *n) {
+            p.save(); p.translate(x, y); p.scale(z, z); bjt(p, {0, 0}, npn, on > 0 ? qBound(0.1, on, 1.0) : 0, mirror); p.restore(); label(p, at, n, 13, cGrey);
+        };
+        auto res = [&](double x, double y, double lx, const char *n) { resistor(p, QRectF(x - 11, y, 22, 54), "", true); label(p, {lx, y + 27}, n, 13, cGrey); };
+        auto bias = [&](const QPointF &c) { p.setPen(QPen(cInk, 2)); p.setBrush(Qt::white); p.drawEllipse(c, 5, 5); };
+
+        // étage 1 : Q1/Q2 comparent, Q3/Q4 transmettent, Q5/Q6 (miroir) font la différence
+        for (double x : {150.0, 290.0}) { seg(p, {x, y0}, {x, 72}); seg(p, {x, 148}, {x, 177}); seg(p, {x, 253}, {x, 292}); seg(p, {x, 368}, {x, y1}); }
+        seg(p, {200, 215}, {240, 215}); seg(p, {220, 215}, {220, 172}); bias({220, 167}); label(p, {220, 150}, L("polarisation"), 12, cGrey);
+        seg(p, {200, 330}, {240, 330}); wire(p, QPolygonF({{150, 272}, {220, 272}, {220, 330}})); dot(p, {220, 215}); dot(p, {150, 272}); dot(p, {220, 330});
+        const double b = dI() / (I0 / 2) * 500, i1 = 0.5 + b, i2 = 0.5 - b;
+        tr(138, 110, true, i1, false, {106, 78}, "Q1"); tr(302, 110, true, i2, true, {334, 78}, "Q2");
+        tr(162, 215, false, i1, true, {115, 215}, "Q3"); tr(278, 215, false, i2, false, {325, 215}, "Q4");
+        tr(162, 330, true, i1, true, {115, 330}, "Q5"); tr(278, 330, true, i1, false, {325, 330}, "Q6");
+        label(p, {83, 110}, "V+", 17, cVolt, true); label(p, {354, 110}, "V−", 17, cF, true);
+
+        // étage 2 : Q16 puis Q17, chargés par Q13 ; C1 assure la stabilité
+        const double g2 = 0.5 - 0.35 * k;
+        seg(p, {290, 272}, {422, 272}); dot(p, {290, 272}); seg(p, {472, y0}, {472, 234}); seg(p, {472, 310}, {472, 390}); seg(p, {472, 444}, {472, y1}); seg(p, {472, 345}, {550, 345}); dot(p, {472, 345});
+        seg(p, {600, y0}, {600, 62}); seg(p, {600, 138}, {600, 190}); seg(p, {600, 262}, {600, 307}); seg(p, {600, 383}, {600, 400}); seg(p, {600, 454}, {600, y1}); seg(p, {545, 100}, {552, 100}); bias({540, 100});
+        wire(p, QPolygonF({{392, 272}, {392, 228}})); wire(p, QPolygonF({{392, 212}, {392, 160}, {600, 160}})); capacitor(p, {392, 220}, true); dot(p, {392, 272}); label(p, {438, 212}, "C1", 13, cGrey); label(p, {438, 229}, "30 pF", 13, cGrey);
+        tr(460, 272, true, g2, false, {434, 312}, "Q16"); tr(588, 345, true, g2, false, {548, 378}, "Q17"); tr(588, 100, false, 0.5, false, {633, 100}, "Q13");
+        res(472, 390, 440, "R12"); res(600, 400, 631, "R11");
+
+        // étage 3 : Q14 pousse, Q20 tire ; Q18 et Q19 les gardent prêts
+        wire(p, QPolygonF({{600, 160}, {664, 160}, {664, 110}, {690, 110}})); wire(p, QPolygonF({{600, 286}, {664, 286}, {664, 390}, {690, 390}})); dot(p, {600, 160}); dot(p, {600, 286});
+        p.setPen(QPen(cInk, 2.5)); p.setBrush(Qt::white); p.drawRoundedRect(QRectF(578, 190, 44, 72), 7, 7); label(p, {600, 214}, "Q18", 13, cInk); label(p, {600, 238}, "Q19", 13, cInk);
+        seg(p, {740, y0}, {740, 72}); seg(p, {740, 148}, {740, 166}); seg(p, {740, 220}, {740, 280}); seg(p, {740, 334}, {740, 352}); seg(p, {740, 428}, {740, y1});
+        tr(728, 110, true, k > 0.01 ? 0.3 + 0.7 * k : 0, false, {776, 110}, "Q14"); tr(728, 390, false, k < -0.01 ? 0.3 - 0.7 * k : 0, false, {776, 390}, "Q20");
+        res(740, 166, 772, "R9"); res(740, 280, 772, "R10");
+        wire(p, QPolygonF({{740, 250}, {890, 250}, {890, 290}})); dot(p, {740, 250}); resistor(p, QRectF(876, 290, 28, 80), "", true); text(p, QRectF(909, 318, 80, 24), L("Charge"), 14, cInk, false, Qt::AlignLeft | Qt::AlignVCenter); wire(p, QPolygonF({{890, 370}, {890, 390}})); ground(p, {890, 390});
+        label(p, {890, 222}, num(v, 1) + " V", 24, cHot, true); label(p, {890, 194}, "Vout", 15, cGrey);
+        if (k > 0.01) flow(p, QPolygonF({{740, y0}, {740, 250}, {890, 250}, {890, 388}}), ph * (1 + 2 * k));
+        if (k < -0.01) flow(p, QPolygonF({{890, 388}, {890, 250}, {740, 250}, {740, y1}}), ph * (1 - 2 * k));
+        const QString w[4] = {L("Trois étages : comparer les entrées, amplifier l'écart, puis fournir le courant."), L("Q1 et Q2 comparent les entrées. Q3 à Q6 ne gardent que la différence et l'envoient vers Q16."), L("Q16 et Q17 amplifient, avec Q13 comme charge. C1 évite les oscillations, mais ralentit la sortie."), k > 0.01 ? L("Sortie positive : Q14 pousse le courant vers la charge.") : k < -0.01 ? L("Sortie négative : Q20 tire le courant depuis la charge.") : L("Sortie à 0 V : aucun courant dans la charge.")};
         note(p, QRectF(60, 488, 880, 44), w[stage], 17, cInk, true);
     }
-    QVector<Readout> read() const override { return {{L("Écart V+ − V−"), num(vd, 0) + " µV"}, {L("Déséquilibre Q2 − Q1"), si(2 * dI(), "A", 1)}, {"Vout", num(out()) + " V"}, {L("Courant de charge"), si(out() / (RL * 1000), "A")}, {L("Transistor actif"), out() > 0.1 ? "Q6" : out() < -0.1 ? "Q7" : "-"}}; }
+    QVector<Readout> read() const override { return {{L("Écart V+ − V−"), num(vd, 0) + " µV"}, {L("Déséquilibre Q1 − Q2"), si(2 * dI(), "A", 1)}, {"Vout", num(out()) + " V"}, {L("Courant de charge"), si(out() / (RL * 1000), "A")}, {L("Transistor actif"), out() > 0.1 ? "Q14" : out() < -0.1 ? "Q20" : "-"}}; }
     void plot(Plot &q) const override { q.begin(L("Écart V+ − V− (µV)"), "Vout (V)"); QVector<QPointF> a; for (int i = -100; i <= 100; ++i) a << QPointF(i, qBound(-Vmax, A0 * i * 1e-6, Vmax)); q.add(QString(), cHot, a); q.xRange(-100, 100); q.yRange(-16, 16); q.mark({vd, out()}, cI); }
     QString help() const override
     {
-        return L("Un vrai 741 contient une vingtaine de transistors. Ce schéma <b>simplifié</b> garde les trois étages essentiels.<br><br>Observez la courbe : 67 µV d'écart suffisent pour saturer la sortie. Voilà pourquoi on reboucle toujours la sortie pour amplifier.<br><br>Suivez la sortie : Q6 travaille pour les tensions positives, Q7 pour les négatives. Les deux diodes évitent un trou au passage par zéro.<br><br><b>Formules</b><br>Vout = 200 000·(V+ − V−)<br>Slew rate ≈ I/C = 20 µA/30 pF ≈ 0,67 V/µs");
+        return L("Ce schéma reprend les transistors principaux d'un <b>741</b>, avec leurs numéros habituels. Les circuits de polarisation et de protection ne sont pas dessinés.<br><br>Observez la courbe : 67 µV d'écart suffisent pour saturer la sortie. Voilà pourquoi on reboucle toujours la sortie pour amplifier.<br><br>Suivez la sortie : Q14 travaille pour les tensions positives, Q20 pour les négatives. Q18 et Q19 évitent un trou au passage par zéro.<br><br><b>Formules</b><br>Vout = 200 000·(V+ − V−)<br>Slew rate ≈ I/C = 20 µA/30 pF ≈ 0,67 V/µs");
     }
 };
 

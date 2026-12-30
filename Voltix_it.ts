@@ -1736,8 +1736,8 @@ P &lt; 0: invertire cavi o pinza</translation>
   <context>
     <name>Em</name>
     <message>
-      <location filename="ellab_opamp.cpp" line="+159" />
-      <location filename="emlab_i18n.h" line="+549" />
+      <location filename="ellab_opamp.cpp" line="+185" />
+      <location filename="emlab_i18n.h" line="+550" />
       <source>Amplificateur opérationnel</source>
       <translation>Amplificatore operazionale</translation>
     </message>
@@ -1761,7 +1761,7 @@ P &lt; 0: invertire cavi o pinza</translation>
     </message>
     <message>
       <location filename="ellab_power.cpp" line="+215" />
-      <location filename="emlab_i18n.h" line="-69" />
+      <location filename="emlab_i18n.h" line="-70" />
       <source>Conversion d'énergie</source>
       <translation>Conversione di energia</translation>
     </message>
@@ -3671,12 +3671,12 @@ P &lt; 0: invertire cavi o pinza</translation>
     </message>
     <message>
       <location line="+1" />
-      <location line="+182" />
+      <location line="+183" />
       <source>Courant</source>
       <translation>Corrente</translation>
     </message>
     <message>
-      <location line="-181" />
+      <location line="-182" />
       <source>Temps, compté en τ</source>
       <translation>Tempo, contato in τ</translation>
     </message>
@@ -4457,23 +4457,28 @@ P &lt; 0: invertire cavi o pinza</translation>
     </message>
     <message>
       <location line="+1" />
-      <source>Q1 et Q2 se partagent 20 µA. Le moindre écart entre V+ et V− déséquilibre le partage.</source>
-      <translation>Q1 e Q2 si dividono 20 µA. La minima differenza tra V+ e V− sbilancia la ripartizione.</translation>
+      <source>Q1 et Q2 comparent les entrées. Q3 à Q6 ne gardent que la différence et l'envoient vers Q16.</source>
+      <translation>Q1 e Q2 confrontano gli ingressi. Q3-Q6 mantengono solo la differenza e la inviano a Q16.</translation>
     </message>
     <message>
       <location line="+1" />
-      <source>Q5 amplifie ce déséquilibre. Le condensateur de 30 pF évite les oscillations, mais ralentit la sortie.</source>
-      <translation>Q5 amplifica questo squilibrio. Il condensatore da 30 pF evita le oscillazioni, ma rallenta l'uscita.</translation>
+      <source>polarisation</source>
+      <translation>polarizzazione</translation>
     </message>
     <message>
       <location line="+1" />
-      <source>Sortie positive : Q6 pousse le courant vers la charge.</source>
-      <translation>Uscita positiva: Q6 spinge la corrente verso il carico.</translation>
+      <source>Q16 et Q17 amplifient, avec Q13 comme charge. C1 évite les oscillations, mais ralentit la sortie.</source>
+      <translation>Q16 e Q17 amplificano, con Q13 come carico. C1 evita le oscillazioni, ma rallenta l'uscita.</translation>
     </message>
     <message>
       <location line="+1" />
-      <source>Sortie négative : Q7 tire le courant depuis la charge.</source>
-      <translation>Uscita negativa: Q7 assorbe la corrente dal carico.</translation>
+      <source>Sortie positive : Q14 pousse le courant vers la charge.</source>
+      <translation>Uscita positiva: Q14 spinge la corrente verso il carico.</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Sortie négative : Q20 tire le courant depuis la charge.</source>
+      <translation>Uscita negativa: Q20 assorbe la corrente dal carico.</translation>
     </message>
     <message>
       <location line="+1" />
@@ -4482,8 +4487,8 @@ P &lt; 0: invertire cavi o pinza</translation>
     </message>
     <message>
       <location line="+1" />
-      <source>Déséquilibre Q2 − Q1</source>
-      <translation>Squilibrio Q2 − Q1</translation>
+      <source>Déséquilibre Q1 − Q2</source>
+      <translation>Squilibrio Q1 − Q2</translation>
     </message>
     <message>
       <location line="+1" />
@@ -4502,8 +4507,8 @@ P &lt; 0: invertire cavi o pinza</translation>
     </message>
     <message>
       <location line="+1" />
-      <source>Un vrai 741 contient une vingtaine de transistors. Ce schéma &lt;b&gt;simplifié&lt;/b&gt; garde les trois étages essentiels.&lt;br&gt;&lt;br&gt;Observez la courbe : 67 µV d'écart suffisent pour saturer la sortie. Voilà pourquoi on reboucle toujours la sortie pour amplifier.&lt;br&gt;&lt;br&gt;Suivez la sortie : Q6 travaille pour les tensions positives, Q7 pour les négatives. Les deux diodes évitent un trou au passage par zéro.&lt;br&gt;&lt;br&gt;&lt;b&gt;Formules&lt;/b&gt;&lt;br&gt;Vout = 200 000·(V+ − V−)&lt;br&gt;Slew rate ≈ I/C = 20 µA/30 pF ≈ 0,67 V/µs</source>
-      <translation>Un vero 741 contiene una ventina di transistor. Questo schema &lt;b&gt;semplificato&lt;/b&gt; mantiene i tre stadi essenziali.&lt;br&gt;&lt;br&gt;Osserva la curva: bastano 67 µV di differenza per saturare l'uscita. Per questo si usa sempre una retroazione per amplificare.&lt;br&gt;&lt;br&gt;Segui l'uscita: Q6 lavora per le tensioni positive, Q7 per quelle negative. I due diodi evitano un buco al passaggio per lo zero.&lt;br&gt;&lt;br&gt;&lt;b&gt;Formule&lt;/b&gt;&lt;br&gt;Vout = 200 000·(V+ − V−)&lt;br&gt;Slew rate ≈ I/C = 20 µA/30 pF ≈ 0,67 V/µs</translation>
+      <source>Ce schéma reprend les transistors principaux d'un &lt;b&gt;741&lt;/b&gt;, avec leurs numéros habituels. Les circuits de polarisation et de protection ne sont pas dessinés.&lt;br&gt;&lt;br&gt;Observez la courbe : 67 µV d'écart suffisent pour saturer la sortie. Voilà pourquoi on reboucle toujours la sortie pour amplifier.&lt;br&gt;&lt;br&gt;Suivez la sortie : Q14 travaille pour les tensions positives, Q20 pour les négatives. Q18 et Q19 évitent un trou au passage par zéro.&lt;br&gt;&lt;br&gt;&lt;b&gt;Formules&lt;/b&gt;&lt;br&gt;Vout = 200 000·(V+ − V−)&lt;br&gt;Slew rate ≈ I/C = 20 µA/30 pF ≈ 0,67 V/µs</source>
+      <translation>Questo schema mostra i transistor principali di un &lt;b&gt;741&lt;/b&gt;, con i loro numeri abituali. I circuiti di polarizzazione e di protezione non sono disegnati.&lt;br&gt;&lt;br&gt;Osserva la curva: bastano 67 µV di differenza per saturare l'uscita. Per questo si usa sempre una retroazione per amplificare.&lt;br&gt;&lt;br&gt;Segui l'uscita: Q14 lavora per le tensioni positive, Q20 per quelle negative. Q18 e Q19 evitano un buco al passaggio per lo zero.&lt;br&gt;&lt;br&gt;&lt;b&gt;Formule&lt;/b&gt;&lt;br&gt;Vout = 200 000·(V+ − V−)&lt;br&gt;Slew rate ≈ I/C = 20 µA/30 pF ≈ 0,67 V/µs</translation>
     </message>
     <message>
       <location line="+5" />
