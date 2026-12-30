@@ -1,0 +1,22 @@
+name: Proposer une idée / Feature request
+description: Un composant, une expérience ou une fonction à ajouter. / A component, experiment or feature to add.
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: idee
+    attributes:
+      label: Votre idée / Your idea
+    validations:
+      required: true
+  - type: textarea
+    id: besoin
+    attributes:
+      label: À quoi servirait-elle ? / What would it be useful for?
+      placeholder: Un TP, un projet, un cours… / A lab, a project, a class…
+    validations:
+      required: true
+  - type: textarea
+    id: complements
+    attributes:
+      label: Compléments / Additional details
+      description: Schéma, documentation technique, capture… / Diagram, datasheet, screenshot…

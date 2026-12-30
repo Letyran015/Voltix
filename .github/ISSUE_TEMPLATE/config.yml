@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Problème de sécurité / Security problem
+    url: https://github.com/Letyran015/Voltix/blob/main/SECURITY.md
+    about: Ne pas ouvrir de ticket public. / Please do not open a public issue.

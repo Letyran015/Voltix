@@ -1,0 +1,31 @@
+name: Corriger une traduction / Translation fix
+description: Un texte mal traduit ou resté en français. / Text that is badly translated or still in French.
+labels: ["documentation"]
+body:
+  - type: dropdown
+    id: langue
+    attributes:
+      label: Langue / Language
+      options:
+        - Français
+        - English
+        - Español
+        - Deutsch
+        - Italiano
+        - Português
+        - 中文
+        - العربية
+    validations:
+      required: true
+  - type: textarea
+    id: actuel
+    attributes:
+      label: Texte affiché, et où / Text shown, and where
+    validations:
+      required: true
+  - type: textarea
+    id: propose
+    attributes:
+      label: Texte proposé / Suggested text
+    validations:
+      required: true
