@@ -1,5 +1,5 @@
 #pragma once
-// Laboratoire d'électromagnétisme : expériences animées des TP de physique appliquée, champs, forces et moteurs.
+// Laboratoires d'électromagnétisme et d'électronique : expériences animées, réglages, courbes et relevés.
 #include "emlab_core.h"
 
 class QLabel;
@@ -15,7 +15,8 @@ class EmScene;
 class EmLab : public QWidget
 {
 public:
-    explicit EmLab(QWidget *parent = nullptr);
+    enum Kind { Electromagnetics, Electronics };
+    explicit EmLab(Kind kind, QWidget *parent = nullptr);
     ~EmLab() override;
     std::function<void()> onHome, onSchema;                    // boutons « Accueil » et « Schéma »
 

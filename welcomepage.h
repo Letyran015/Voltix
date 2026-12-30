@@ -121,16 +121,15 @@ private:
         int module;
         const char *title, *sub, *img, *glyph;
         QColor c1, c2;
-        bool beta;
     };
     static constexpr int kCount = 3;
     inline static const Info kInfo[kCount] = {
-                                               {ModElectronics, QT_TRANSLATE_NOOP("Voltix", "ÉLECTRONIQUE"), QT_TRANSLATE_NOOP("Voltix", "Circuits, composants et simulation SPICE"), "electronique",
-                                                "Ω", QColor(110, 50, 200), QColor(20, 15, 70), false},
+                                               {ModElectronics, QT_TRANSLATE_NOOP("Voltix", "ÉLECTRONIQUE"), QT_TRANSLATE_NOOP("Voltix", "Schémas, simulation SPICE et laboratoire"), "electronique",
+                                                "Ω", QColor(110, 50, 200), QColor(20, 15, 70)},
                                                {ModElectrotech, QT_TRANSLATE_NOOP("Voltix", "ÉLECTROTECHNIQUE"), QT_TRANSLATE_NOOP("Voltix", "Puissance, commande, contacteurs (CEI 60617)"),
-                                                "electrotechnique", "3~", QColor(70, 100, 130), QColor(15, 25, 40), false},
-                                               {ModElectromag, QT_TRANSLATE_NOOP("Voltix", "ÉLECTROMAGNÉTIQUE"), QT_TRANSLATE_NOOP("Voltix", "Laboratoire : TP, champs et moteurs"), "electromagnetique",
-                                                "Φ", QColor(210, 110, 30), QColor(20, 45, 110), true},
+                                                "electrotechnique", "3~", QColor(70, 100, 130), QColor(15, 25, 40)},
+                                               {ModElectromag, QT_TRANSLATE_NOOP("Voltix", "ÉLECTROMAGNÉTIQUE"), QT_TRANSLATE_NOOP("Voltix", "Schémas et laboratoire : TP, champs et moteurs"), "electromagnetique",
+                                                "Φ", QColor(210, 110, 30), QColor(20, 45, 110)},
                                                };
 
     void choose(int i)
@@ -245,19 +244,6 @@ private:
         p.setBrush(Qt::NoBrush);
         p.setPen(QPen(act ? QColor(Qt::white) : QColor(190, 195, 202), act ? 4 : 3));
         p.drawRoundedRect(r, 4, 4);
-
-        if (in.beta) {                               // étiquette BÊTA
-            QFont bf = font();
-            bf.setBold(true);
-            bf.setPixelSize(12);
-            p.setFont(bf);
-            const QRectF b(r.left() + 10, r.top() + 10, 52, 20);
-            p.setPen(Qt::NoPen);
-            p.setBrush(QColor(255, 140, 0));
-            p.drawRoundedRect(b, 4, 4);
-            p.setPen(Qt::white);
-            p.drawText(b, Qt::AlignCenter, "BÊTA");
-        }
     }
 
     QPixmap m_img[3];

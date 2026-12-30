@@ -50,6 +50,10 @@ qt_add_executable(Voltix
     emlab_tp.cpp
     emlab_field.cpp
     emlab_motor.cpp
+    ellab_core.h
+    ellab_signal.cpp
+    ellab_power.cpp
+    ellab_opamp.cpp
     elecsim.h
     elecsim.cpp
     plc.h

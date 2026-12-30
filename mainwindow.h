@@ -42,7 +42,8 @@ private:
     Ui::MainWindow *ui;
     SchemaView *m_view = nullptr;
     WelcomePage *m_welcome = nullptr;
-    EmLab *m_lab = nullptr;       // laboratoire d'électromagnétisme (créé à la première ouverture)
+    EmLab *m_lab = nullptr;       // laboratoires d'électromagnétisme et d'électronique (créés à la première ouverture)
+    EmLab *m_labElec = nullptr;
     LibraryPanel *m_lib = nullptr;
     QStackedWidget *m_stack = nullptr;
     QWidget *m_editor = nullptr;
@@ -60,7 +61,7 @@ private:
     QList<QAction *> m_simActs;     // simulation SPICE : visible en electronique seulement
     QList<QAction *> m_benchActs;
     QAction *m_simElecAct = nullptr;  // simulation animée du schéma d'électrotechnique
-    QAction *m_labAct = nullptr;      // retour au laboratoire depuis le schéma d'électromagnétisme
+    QAction *m_labAct = nullptr;      // ouvre le laboratoire du module affiché
     QToolButton *m_simBtn = nullptr;   // banc virtuel d'electrotechnique : visible en electrotechnique seulement
     QAction *m_wireToolAct = nullptr;  // outil « Placer un conducteur »
     QList<QAction *> m_editActs;       // actions d'édition (inactives pendant la simulation)
@@ -76,7 +77,7 @@ private:
 
     void enterModule(int module);
     void showWelcome();
-    void showLab();                    // laboratoire du module électromagnétique
+    void showLab(int module);          // laboratoire du module électronique ou électromagnétique
     void rebuildTabs();
     void renameFolio(int i);
     void editProject();

@@ -35,12 +35,13 @@ QString bidi(const QString &s)
 {
     if (!hasArabic(s)) return s;
     static const QRegularExpression re(QString::fromUtf8(
-        "<[^>]*>|[%A-Za-z0-9\\x{370}-\\x{3FF}µ√|½−+×](?:[^\\x{600}-\\x{6FF}<>:]*[A-Za-z0-9\\x{370}-\\x{3FF}Ω°²%|)])?"));
+        "<[^>]*>|[%±A-Za-z0-9\\x{370}-\\x{3FF}µ√|½−+×](?:[^\\x{600}-\\x{6FF}<>:]*[A-Za-z0-9\\x{370}-\\x{3FF}Ω°²%|)])?(?:(?<=V)[+−])?"));
     QString out; qsizetype at = 0;
     for (auto it = re.globalMatch(s); it.hasNext();) {
-        const auto m = it.next(); QString t = m.captured();
+        const auto m = it.next(); QString t = m.captured(); qsizetype from = m.capturedStart();
+        if (t.count(')') > t.count('(') && from > at && s[from - 1] == '(') { t.prepend('('); --from; }
         while (t.endsWith(')') && t.count(')') > t.count('(')) t.chop(1);
-        out += s.mid(at, m.capturedStart() - at) + (t.startsWith('<') ? t : isolate(t)); at = m.capturedStart() + t.size();
+        out += s.mid(at, from - at) + (t.startsWith('<') ? t : isolate(t)); at = from + t.size();
     }
     return out + s.mid(at);
 }
@@ -136,7 +137,7 @@ Plot::Plot(QWidget *parent) : QWidget(parent) { setMinimumHeight(130); }
 void Plot::begin(const QString &x, const QString &y)
 {
     m_xl = x; m_yl = y; m_s.clear(); m_m.clear(); m_v.clear(); m_msg.clear();
-    m_fx = m_fy = false; m_minSpan = 0;
+    m_fx = m_fy = m_log = false; m_minSpan = 0;
 }
 static double niceStep(double span, int n)
 {
@@ -173,7 +174,14 @@ void Plot::paintEvent(QPaintEvent *)
     auto Y = [&](double v) { return r.bottom() - (v - y0) / (y1 - y0) * r.height(); };
     const double sx = niceStep(x1 - x0, 8), sy = niceStep(y1 - y0, qMax(2, int(r.height() / 32)));
     auto decs = [](double s) { return qBound(0, int(std::ceil(-std::log10(s) - 1e-9)), 6); };
-    for (double v = std::ceil(x0 / sx) * sx; v <= x1 + 1e-9 * sx; v += sx) {
+    if (m_log)                                                 // x = log10(valeur) : une graduation par décade
+        for (int d = int(std::floor(x0)); d <= int(std::ceil(x1)); ++d)
+            for (int k = 1; k < 10; ++k) {
+                const double v = d + std::log10(double(k)); if (v < x0 - 1e-9 || v > x1 + 1e-9) continue;
+                p.setPen(k == 1 ? QColor(200, 205, 213) : QColor(236, 238, 242)); p.drawLine(QPointF(X(v), r.top()), QPointF(X(v), r.bottom()));
+                if (k == 1) text(p, QRectF(X(v) - 40, r.bottom() + 2, 80, 16), si(std::pow(10, d), "", 0).trimmed(), 11, cGrey);
+            }
+    else for (double v = std::ceil(x0 / sx) * sx; v <= x1 + 1e-9 * sx; v += sx) {
         p.setPen(QColor(228, 231, 236)); p.drawLine(QPointF(X(v), r.top()), QPointF(X(v), r.bottom()));
         text(p, QRectF(X(v) - 40, r.bottom() + 2, 80, 16), num(v, decs(sx)), 11, cGrey);
     }
@@ -198,7 +206,7 @@ void Plot::paintEvent(QPaintEvent *)
     p.setClipRect(r.adjusted(-1, -1, 1, 1));
     for (const auto &v : std::as_const(m_v)) {
         p.setPen(QPen(cGrey, 1.4, Qt::DashLine)); p.drawLine(QPointF(X(v.first), r.top()), QPointF(X(v.first), r.bottom()));
-        text(p, QRectF(X(v.first) + 5, r.top() + 2, 220, 16), v.second, 11, cGrey, false, Qt::AlignLeft | Qt::AlignVCenter);
+        text(p, QRectF(X(v.first) + 5, m_log ? r.bottom() - 18 : r.top() + 2, 220, 16), v.second, 11, cGrey, false, Qt::AlignLeft | Qt::AlignVCenter);
     }
     for (const Series &s : std::as_const(m_s)) {
         QPolygonF poly;
@@ -233,6 +241,25 @@ void Controls::slider(const QString &name, double *v, double lo, double hi, doub
         *last = *v;
         if (s->value() != pos()) { QSignalBlocker b(s); s->setValue(pos()); }
         show();
+    });
+}
+void Controls::logSlider(const QString &name, double *v, double lo, double hi, const QString &unit, std::function<void()> changed)
+{
+    auto *lab = new QLabel; auto *s = new QSlider(Qt::Horizontal); lab->setWordWrap(true);
+    const int n = int(std::lround(std::log10(hi / lo) * 60));  // 60 crans par décade
+    s->setRange(0, n); s->setValue(int(std::lround(std::log10(*v / lo) * 60)));
+    const QString sep = QLocale().language() == QLocale::French ? " : <b>" : ": <b>";
+    auto show = [=] { const QString val = si(*v, unit); lab->setText(name + sep + (hasArabic(name) ? isolate(val) : val) + "</b>"); };
+    show();
+    QObject::connect(s, &QSlider::valueChanged, s, [=](int k) {
+        const double raw = lo * std::pow(10, k / 60.0), e = std::pow(10, std::floor(std::log10(raw)) - 1);
+        *v = std::round(raw / e) * e; show(); if (changed) changed();      // deux chiffres significatifs
+    });
+    m_l->addWidget(lab); m_l->addWidget(s);
+    auto last = std::make_shared<double>(*v);
+    m_sync.append([=] {
+        if (*last == *v) return;
+        *last = *v; QSignalBlocker b(s); s->setValue(int(std::lround(std::log10(*v / lo) * 60))); show();
     });
 }
 void Controls::check(const QString &name, bool *v, std::function<void()> changed)
@@ -429,12 +456,18 @@ private:
 };
 
 // =================================================================== fenêtre
-EmLab::EmLab(QWidget *parent) : QWidget(parent), m_clock(new QElapsedTimer)
+EmLab::EmLab(Kind kind, QWidget *parent) : QWidget(parent), m_clock(new QElapsedTimer)
 {
     using em::L;
-    em::addTpExperiments(m_entries);
-    em::addFieldExperiments(m_entries);
-    em::addMotorExperiments(m_entries);
+    if (kind == Electronics) {
+        em::addSignalExperiments(m_entries);
+        em::addPowerExperiments(m_entries);
+        em::addOpampExperiments(m_entries);
+    } else {
+        em::addTpExperiments(m_entries);
+        em::addFieldExperiments(m_entries);
+        em::addMotorExperiments(m_entries);
+    }
 
     auto *home = new QPushButton(L("← Accueil"));
     auto *schema = new QPushButton(L("Schéma…"));

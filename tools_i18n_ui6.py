@@ -2,8 +2,6 @@
 # Traductions du laboratoire d'électromagnétisme : contexte « Em » (E) et textes de la fenêtre (U).
 U = [
 ("Laboratoire", "Laboratory", "Laboratorio", "Labor", "Laboratorio", "Laboratório", "实验室", "المختبر"),
-("Revenir au laboratoire d'électromagnétisme", "Back to the electromagnetism laboratory", "Volver al laboratorio de electromagnetismo", "Zurück zum Elektromagnetismus-Labor", "Torna al laboratorio di elettromagnetismo", "Voltar ao laboratório de eletromagnetismo", "返回电磁学实验室", "العودة إلى مختبر الكهرومغناطيسية"),
-("Laboratoire : TP, champs et moteurs", "Laboratory: experiments, fields and motors", "Laboratorio: prácticas, campos y motores", "Labor: Versuche, Felder und Motoren", "Laboratorio: esperimenti, campi e motori", "Laboratório: experiências, campos e motores", "实验室：实验、场与电机", "المختبر: تجارب ومجالات ومحركات"),
 ]
 
 E = [

@@ -11,11 +11,13 @@ from tools_i18n_ui2 import U as U2
 from tools_i18n_ui3 import U as U3
 from tools_i18n_ui4 import U as U4
 from tools_i18n_ui5 import U as U5
-from tools_i18n_ui6 import U as U6, E as EM
+from tools_i18n_ui6 import U as U6, E as EM6
+from tools_i18n_ui7 import U as U7, E as EM7
+EM = EM6 + EM7
 LANGS = ["en","es","de","it","pt","zh_CN","ar"]
-tab = {r[0]: r[1:] for r in T + U1 + U2 + U3 + U4 + U5 + U6}   # fenêtre, schéma, automate, banc
+tab = {r[0]: r[1:] for r in T + U1 + U2 + U3 + U4 + U5 + U6 + U7}   # fenêtre, schéma, automate, banc
 lib = {r[0]: r[1:] for r in L1 + L2 + L3 + L4}   # contexte « Lib » : bibliothèque
-em = {**tab, **{r[0]: r[1:] for r in EM}}         # contexte « Em » : laboratoire d'électromagnétisme
+em = {**tab, **{r[0]: r[1:] for r in EM}}         # contexte « Em » : laboratoires
 src = sys.argv[1]; missing = set()
 for i, lang in enumerate(LANGS):
     tree = ET.parse(src); root = tree.getroot(); root.set("language", lang); root.set("sourcelanguage", "fr_FR")
@@ -44,7 +46,7 @@ open('lib_i18n.h', 'w', encoding='utf-8').write('\n'.join(out))
 
 # emlab_i18n.h : même principe pour le laboratoire (contexte « Em », textes appelés par L("...") dans le code)
 out = ['// Fichier généré par tools_i18n.py - ne pas modifier à la main.',
-       "// Textes du laboratoire d'électromagnétisme, à traduire (contexte « Em ») : sert seulement à lupdate.",
+       "// Textes des laboratoires, à traduire (contexte « Em ») : sert seulement à lupdate.",
        '#pragma once', '#include <QtGlobal>', '', '[[maybe_unused]] static const char *const kEmTexts[] = {']
 out += ['    QT_TRANSLATE_NOOP("Em", "%s"),' % esc(k) for k in [r[0] for r in EM] + ["Copier", "Courant"]]
 out += ['};', '']

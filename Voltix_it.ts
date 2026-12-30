@@ -1736,8 +1736,92 @@ P &lt; 0: invertire cavi o pinza</translation>
   <context>
     <name>Em</name>
     <message>
+      <location filename="ellab_opamp.cpp" line="+159" />
+      <location filename="emlab_i18n.h" line="+549" />
+      <source>Amplificateur opérationnel</source>
+      <translation>Amplificatore operazionale</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <location filename="emlab_i18n.h" line="+1" />
+      <source>Les cinq montages de base</source>
+      <translation>I cinque circuiti di base</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <location filename="emlab_i18n.h" line="+1" />
+      <source>Limites d'un ampli op réel (741)</source>
+      <translation>Limiti di un operazionale reale (741)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <location filename="emlab_i18n.h" line="+1" />
+      <source>À l'intérieur de l'ampli op</source>
+      <translation>Dentro l'operazionale</translation>
+    </message>
+    <message>
+      <location filename="ellab_power.cpp" line="+215" />
+      <location filename="emlab_i18n.h" line="-69" />
+      <source>Conversion d'énergie</source>
+      <translation>Conversione di energia</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <location filename="emlab_i18n.h" line="+1" />
+      <source>Pont en H (continu vers alternatif)</source>
+      <translation>Ponte H (da continua ad alternata)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <location filename="emlab_i18n.h" line="+1" />
+      <source>Hacheur élévateur (boost)</source>
+      <translation>Convertitore elevatore (boost)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <location filename="emlab_i18n.h" line="+1" />
+      <source>Chargeur de téléphone</source>
+      <translation>Caricatore per telefono</translation>
+    </message>
+    <message>
+      <location filename="ellab_signal.cpp" line="+247" />
+      <location filename="emlab_i18n.h" line="-78" />
+      <source>Composants</source>
+      <translation>Componenti</translation>
+    </message>
+    <message>
+      <location line="+0" />
+      <location filename="emlab_i18n.h" line="+1" />
+      <source>Filtres</source>
+      <translation>Filtri</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <location filename="emlab_i18n.h" line="+1" />
+      <source>Transistor NPN</source>
+      <translation>Transistor NPN</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <location filename="emlab_i18n.h" line="+1" />
+      <source>Charge d'une bobine ou d'un condensateur</source>
+      <translation>Carica di un induttore o un condensatore</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <location filename="emlab_i18n.h" line="+1" />
+      <source>Passe-bas ou passe-haut (RC)</source>
+      <translation>Passa-basso o passa-alto (RC)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <location filename="emlab_i18n.h" line="+1" />
+      <source>Passe-bande (RLC parallèle)</source>
+      <translation>Passa-banda (RLC parallelo)</translation>
+    </message>
+    <message>
       <location filename="emlab_field.cpp" line="+333" />
-      <location filename="emlab_i18n.h" line="+231" />
+      <location filename="emlab_i18n.h" line="-182" />
       <source>Champs, forces et induction</source>
       <translation>Campi, forze e induzione</translation>
     </message>
@@ -1778,7 +1862,115 @@ P &lt; 0: invertire cavi o pinza</translation>
       <translation>Teorema di Gauss</translation>
     </message>
     <message>
-      <location filename="emlab_i18n.h" line="-230" />
+      <location filename="emlab_motor.cpp" line="+226" />
+      <location filename="emlab_i18n.h" line="+97" />
+      <source>Moteurs et applications</source>
+      <translation>Motori e applicazioni</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <location filename="emlab_i18n.h" line="+1" />
+      <source>Moteur à courant continu</source>
+      <translation>Motore a corrente continua</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <location filename="emlab_i18n.h" line="+1" />
+      <source>Moteurs à champ tournant</source>
+      <translation>Motori a campo rotante</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <location filename="emlab_i18n.h" line="+1" />
+      <source>Servomoteur, linéaire et vibreur</source>
+      <translation>Servomotore, lineare e vibrazione</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <location filename="emlab_i18n.h" line="+1" />
+      <source>Haut-parleur</source>
+      <translation>Altoparlante</translation>
+    </message>
+    <message>
+      <location filename="emlab_tp.cpp" line="+288" />
+      <location filename="emlab_i18n.h" line="-262" />
+      <source>N</source>
+      <translation>N</translation>
+    </message>
+    <message>
+      <location line="+0" />
+      <location filename="emlab_i18n.h" line="+1" />
+      <source>E</source>
+      <translation>E</translation>
+    </message>
+    <message>
+      <location line="+0" />
+      <location filename="emlab_i18n.h" line="+1" />
+      <source>S</source>
+      <translation>S</translation>
+    </message>
+    <message>
+      <location line="+0" />
+      <location filename="emlab_i18n.h" line="+1" />
+      <source>O</source>
+      <translation>O</translation>
+    </message>
+    <message>
+      <location line="+294" />
+      <location filename="emlab_i18n.h" line="+73" />
+      <source>TP de physique appliquée</source>
+      <translation>Esercitazioni di fisica applicata</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <location filename="emlab_i18n.h" line="+1" />
+      <source>TP1 - Sonde Pt100 et pont de Wheatstone</source>
+      <translation>Lab 1 - Sonda Pt100 e ponte di Wheatstone</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <location filename="emlab_i18n.h" line="+1" />
+      <source>TP2 - Capteur à effet Hall</source>
+      <translation>Lab 2 - Sensore a effetto Hall</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <location filename="emlab_i18n.h" line="+1" />
+      <source>TP3 - Loi de Lenz-Faraday</source>
+      <translation>Lab 3 - Legge di Lenz-Faraday</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <location filename="emlab_i18n.h" line="+1" />
+      <source>TP4 - Expérience d'Œrsted</source>
+      <translation>Lab 4 - Esperimento di Ørsted</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <location filename="emlab_i18n.h" line="+1" />
+      <source>TP4 - Spire suspendue et aimant</source>
+      <translation>Lab 4 - Spira sospesa e magnete</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <location filename="emlab_i18n.h" line="+1" />
+      <source>TP4 - Deux bobines concentriques</source>
+      <translation>Lab 4 - Due bobine concentriche</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <location filename="emlab_i18n.h" line="+1" />
+      <source>TP5 - Rails de Laplace</source>
+      <translation>Lab 5 - Rotaie di Laplace</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <location filename="emlab_i18n.h" line="+1" />
+      <source>TP5 - Aimant dans un tube</source>
+      <translation>Lab 5 - Magnete in un tubo</translation>
+    </message>
+    <message>
+      <location filename="emlab_i18n.h" line="-153" />
       <source>Ucond</source>
       <translation>Uout</translation>
     </message>
@@ -2123,31 +2315,7 @@ P &lt; 0: invertire cavi o pinza</translation>
       <translation>Inverti la corrente</translation>
     </message>
     <message>
-      <location line="+1" />
-      <location filename="emlab_tp.cpp" line="+288" />
-      <source>N</source>
-      <translation>N</translation>
-    </message>
-    <message>
-      <location line="+1" />
-      <location filename="emlab_tp.cpp" line="+0" />
-      <source>E</source>
-      <translation>E</translation>
-    </message>
-    <message>
-      <location line="+1" />
-      <location filename="emlab_tp.cpp" line="+0" />
-      <source>S</source>
-      <translation>S</translation>
-    </message>
-    <message>
-      <location line="+1" />
-      <location filename="emlab_tp.cpp" line="+0" />
-      <source>O</source>
-      <translation>O</translation>
-    </message>
-    <message>
-      <location line="+1" />
+      <location line="+5" />
       <source>Composition des champs</source>
       <translation>Composizione dei campi</translation>
     </message>
@@ -2507,61 +2675,7 @@ P &lt; 0: invertire cavi o pinza</translation>
       <translation>&lt;b&gt;Lab 5, esperimento 2.&lt;/b&gt; Misura la durata nei 4 casi (2 magneti × 2 tubi). Prova anche il tubo di plastica: senza corrente indotta, niente frenata.&lt;br&gt;&lt;br&gt;Il magnete che cade fa variare il flusso nel tubo: nascono &lt;b&gt;correnti di Foucault&lt;/b&gt; che si oppongono alla caduta (legge di Lenz).&lt;br&gt;&lt;br&gt;&lt;b&gt;Formule&lt;/b&gt;&lt;br&gt;Caduta libera: t = √(2·h/g)&lt;br&gt;Velocità limite: m·g = α·v, quindi α = m·g·t/h&lt;br&gt;&lt;br&gt;&lt;i&gt;La scheda non indica né il diametro né lo spessore dei tubi: si assumono 10 e 14 mm interni e 1 mm di spessore. Le durate reali possono essere diverse.&lt;/i&gt;</translation>
     </message>
     <message>
-      <location line="+1" />
-      <location filename="emlab_tp.cpp" line="+294" />
-      <source>TP de physique appliquée</source>
-      <translation>Esercitazioni di fisica applicata</translation>
-    </message>
-    <message>
-      <location line="+1" />
-      <location filename="emlab_tp.cpp" line="+1" />
-      <source>TP1 - Sonde Pt100 et pont de Wheatstone</source>
-      <translation>Lab 1 - Sonda Pt100 e ponte di Wheatstone</translation>
-    </message>
-    <message>
-      <location line="+1" />
-      <location filename="emlab_tp.cpp" line="+1" />
-      <source>TP2 - Capteur à effet Hall</source>
-      <translation>Lab 2 - Sensore a effetto Hall</translation>
-    </message>
-    <message>
-      <location line="+1" />
-      <location filename="emlab_tp.cpp" line="+1" />
-      <source>TP3 - Loi de Lenz-Faraday</source>
-      <translation>Lab 3 - Legge di Lenz-Faraday</translation>
-    </message>
-    <message>
-      <location line="+1" />
-      <location filename="emlab_tp.cpp" line="+1" />
-      <source>TP4 - Expérience d'Œrsted</source>
-      <translation>Lab 4 - Esperimento di Ørsted</translation>
-    </message>
-    <message>
-      <location line="+1" />
-      <location filename="emlab_tp.cpp" line="+1" />
-      <source>TP4 - Spire suspendue et aimant</source>
-      <translation>Lab 4 - Spira sospesa e magnete</translation>
-    </message>
-    <message>
-      <location line="+1" />
-      <location filename="emlab_tp.cpp" line="+1" />
-      <source>TP4 - Deux bobines concentriques</source>
-      <translation>Lab 4 - Due bobine concentriche</translation>
-    </message>
-    <message>
-      <location line="+1" />
-      <location filename="emlab_tp.cpp" line="+1" />
-      <source>TP5 - Rails de Laplace</source>
-      <translation>Lab 5 - Rotaie di Laplace</translation>
-    </message>
-    <message>
-      <location line="+1" />
-      <location filename="emlab_tp.cpp" line="+1" />
-      <source>TP5 - Aimant dans un tube</source>
-      <translation>Lab 5 - Magnete in un tubo</translation>
-    </message>
-    <message>
-      <location line="+1" />
+      <location line="+10" />
       <source>Aimants</source>
       <translation>Magneti</translation>
     </message>
@@ -3391,44 +3505,1010 @@ P &lt; 0: invertire cavi o pinza</translation>
       <translation>&lt;b&gt;Servomotore&lt;/b&gt;: un motore CC, un riduttore e un sensore d'angolo. La scheda corregge fino a raggiungere l'angolo richiesto dalla larghezza dell'impulso (da 1 a 2 ms).&lt;br&gt;&lt;br&gt;&lt;b&gt;Motore lineare&lt;/b&gt;: v = 2·τ·f, con τ = 6 cm tra due poli.&lt;br&gt;&lt;br&gt;&lt;b&gt;Vibrazione&lt;/b&gt;: F = m·r·ω², con m = 1 g e r = 2 mm. Raddoppia la velocità: la forza si moltiplica per 4.</translation>
     </message>
     <message>
-      <location line="+1" />
-      <location filename="emlab_motor.cpp" line="+226" />
-      <source>Moteurs et applications</source>
-      <translation>Motori e applicazioni</translation>
+      <location line="+6" />
+      <source>Bloqué</source>
+      <translation>Interdetto</translation>
     </message>
     <message>
       <location line="+1" />
-      <location filename="emlab_motor.cpp" line="+1" />
-      <source>Moteur à courant continu</source>
-      <translation>Motore a corrente continua</translation>
+      <source>Amplification</source>
+      <translation>Amplificazione</translation>
     </message>
     <message>
       <location line="+1" />
-      <location filename="emlab_motor.cpp" line="+1" />
-      <source>Moteurs à champ tournant</source>
-      <translation>Motori a campo rotante</translation>
+      <source>Saturé</source>
+      <translation>Saturo</translation>
     </message>
     <message>
       <location line="+1" />
-      <location filename="emlab_motor.cpp" line="+1" />
-      <source>Servomoteur, linéaire et vibreur</source>
-      <translation>Servomotore, lineare e vibrazione</translation>
+      <source>Tension de commande Vin</source>
+      <translation>Tensione di comando Vin</translation>
     </message>
     <message>
       <location line="+1" />
-      <location filename="emlab_motor.cpp" line="+1" />
-      <source>Haut-parleur</source>
-      <translation>Altoparlante</translation>
+      <source>Balayage automatique</source>
+      <translation>Scansione automatica</translation>
     </message>
     <message>
       <location line="+1" />
-      <source>Copier</source>
-      <translation>Copia</translation>
+      <source>Résistance de base Rb</source>
+      <translation>Resistenza di base Rb</translation>
     </message>
     <message>
       <location line="+1" />
+      <source>Gain en courant β</source>
+      <translation>Guadagno di corrente β</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Résistance du moteur</source>
+      <translation>Resistenza del motore</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Moteur</source>
+      <translation>Motore</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Collecteur</source>
+      <translation>Collettore</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Émetteur</source>
+      <translation>Emettitore</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Base</source>
+      <translation>Base</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>À l'intérieur du transistor</source>
+      <translation>Dentro il transistor</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Émetteur (N)</source>
+      <translation>Emettitore (N)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Base (P)</source>
+      <translation>Base (P)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Collecteur (N)</source>
+      <translation>Collettore (N)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>La barrière de la jonction arrête les électrons : il faut environ 0,7 V sur la base.</source>
+      <translation>La barriera della giunzione ferma gli elettroni: servono circa 0,7 V sulla base.</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Environ 1 électron sur %1 ressort par la base.</source>
+      <translation>Circa 1 elettrone su %1 esce dalla base.</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Le transistor laisse passer tout ce que le moteur peut prendre.</source>
+      <translation>Il transistor lascia passare tutto ciò che il motore può assorbire.</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Dans les fils, les points montrent le sens conventionnel du courant, opposé à celui des électrons.</source>
+      <translation>Nei fili i punti mostrano il verso convenzionale della corrente, opposto a quello degli elettroni.</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Montez Vin lentement. Sous 0,7 V, rien ne passe : le transistor est &lt;b&gt;bloqué&lt;/b&gt;.&lt;br&gt;&lt;br&gt;Ensuite, un petit courant de base commande un courant 100 fois plus grand : c'est l'&lt;b&gt;amplification&lt;/b&gt;.&lt;br&gt;&lt;br&gt;Plus haut, Ic ne monte plus : le transistor est &lt;b&gt;saturé&lt;/b&gt;. En commutation, on passe directement de bloqué à saturé.&lt;br&gt;&lt;br&gt;&lt;b&gt;Formules&lt;/b&gt;&lt;br&gt;Ib = (Vin − 0,7)/Rb&lt;br&gt;Ic = β·Ib, limité à (9 − 0,2)/R&lt;br&gt;Vce = 9 − R·Ic</source>
+      <translation>Aumenta Vin lentamente. Sotto 0,7 V non passa nulla: il transistor è &lt;b&gt;interdetto&lt;/b&gt;.&lt;br&gt;&lt;br&gt;Poi una piccola corrente di base comanda una corrente 100 volte più grande: è l'&lt;b&gt;amplificazione&lt;/b&gt;.&lt;br&gt;&lt;br&gt;Più in alto, Ic non sale più: il transistor è &lt;b&gt;saturo&lt;/b&gt;. In commutazione si passa direttamente da interdetto a saturo.&lt;br&gt;&lt;br&gt;&lt;b&gt;Formule&lt;/b&gt;&lt;br&gt;Ib = (Vin − 0,7)/Rb&lt;br&gt;Ic = β·Ib, limitata a (9 − 0,2)/R&lt;br&gt;Vce = 9 − R·Ic</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Composant</source>
+      <translation>Componente</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Bobine (circuit RL)</source>
+      <translation>Induttore (circuito RL)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Condensateur (circuit RC)</source>
+      <translation>Condensatore (circuito RC)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Basculer l'interrupteur</source>
+      <translation>Commuta l'interruttore</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Basculer tout seul</source>
+      <translation>Commuta da solo</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Inductance L</source>
+      <translation>Induttanza L</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Capacité C</source>
+      <translation>Capacità C</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Le condensateur se remplit : sa tension monte, le courant diminue.</source>
+      <translation>Il condensatore si carica: la tensione sale, la corrente diminuisce.</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Source débranchée : le condensateur se vide, le courant change de sens.</source>
+      <translation>Sorgente scollegata: il condensatore si scarica, la corrente cambia verso.</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>La bobine s'oppose au changement : le courant monte progressivement.</source>
+      <translation>L'induttore si oppone al cambiamento: la corrente sale gradualmente.</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Source débranchée : l'énergie de la bobine fait encore circuler le courant.</source>
+      <translation>Sorgente scollegata: l'energia dell'induttore fa ancora circolare la corrente.</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Énergie stockée</source>
+      <translation>Energia immagazzinata</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <location line="+182" />
       <source>Courant</source>
       <translation>Corrente</translation>
+    </message>
+    <message>
+      <location line="-181" />
+      <source>Temps, compté en τ</source>
+      <translation>Tempo, contato in τ</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Au bout d'une durée τ, on atteint &lt;b&gt;63 %&lt;/b&gt; de la valeur finale. Au bout de 5τ, c'est presque terminé.&lt;br&gt;&lt;br&gt;Dans la bobine, le courant ne peut pas sauter. Dans le condensateur, c'est la tension.&lt;br&gt;&lt;br&gt;À l'ouverture, uL change de signe : sans chemin pour le courant, la tension deviendrait énorme. C'est pourquoi on ajoute une &lt;b&gt;diode de roue libre&lt;/b&gt; près d'un relais ou d'un moteur.&lt;br&gt;&lt;br&gt;&lt;b&gt;Formules&lt;/b&gt;&lt;br&gt;τ = L/R ou τ = R·C&lt;br&gt;uL = L·di/dt et iC = C·du/dt&lt;br&gt;E = ½·L·i² ou E = ½·C·u²</source>
+      <translation>Dopo un tempo τ si raggiunge il &lt;b&gt;63 %&lt;/b&gt; del valore finale. Dopo 5τ è quasi finito.&lt;br&gt;&lt;br&gt;Nell'induttore la corrente non può fare salti. Nel condensatore è la tensione.&lt;br&gt;&lt;br&gt;All'apertura uL cambia segno: senza un percorso per la corrente, la tensione diventerebbe enorme. Per questo si aggiunge un &lt;b&gt;diodo di ricircolo&lt;/b&gt; vicino a un relè o a un motore.&lt;br&gt;&lt;br&gt;&lt;b&gt;Formule&lt;/b&gt;&lt;br&gt;τ = L/R o τ = R·C&lt;br&gt;uL = L·di/dt e iC = C·du/dt&lt;br&gt;E = ½·L·i² o E = ½·C·u²</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Courbe affichée</source>
+      <translation>Curva visualizzata</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Gain (diagramme de Bode)</source>
+      <translation>Guadagno (diagramma di Bode)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Phase</source>
+      <translation>Fase</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>presque coupé</source>
+      <translation>quasi aperto</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>presque un fil</source>
+      <translation>quasi un filo</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>intermédiaire</source>
+      <translation>intermedio</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Gain Vout/Vin</source>
+      <translation>Guadagno Vout/Vin</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Gain en décibels</source>
+      <translation>Guadagno in decibel</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Déphasage</source>
+      <translation>Sfasamento</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Temps (en périodes)</source>
+      <translation>Tempo (in periodi)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Tension (V)</source>
+      <translation>Tensione (V)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Phase (°)</source>
+      <translation>Fase (°)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Gain (dB)</source>
+      <translation>Guadagno (dB)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>fc : −3 dB</source>
+      <translation>fc: −3 dB</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Filtre</source>
+      <translation>Filtro</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Résistance puis condensateur</source>
+      <translation>Resistenza poi condensatore</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Condensateur puis résistance</source>
+      <translation>Condensatore poi resistenza</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>À cette fréquence</source>
+      <translation>A questa frequenza</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Le signal passe</source>
+      <translation>Il segnale passa</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Le signal est presque supprimé</source>
+      <translation>Il segnale è quasi soppresso</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Le signal est affaibli</source>
+      <translation>Il segnale è attenuato</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>C'est un filtre passe-haut : il laisse passer les hautes fréquences.</source>
+      <translation>È un filtro passa-alto: lascia passare le alte frequenze.</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>C'est un filtre passe-bas : il laisse passer les basses fréquences.</source>
+      <translation>È un filtro passa-basso: lascia passare le basse frequenze.</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>&lt;b&gt;Sans calcul&lt;/b&gt; : à basse fréquence, le condensateur est un interrupteur ouvert. À haute fréquence, c'est un fil. Regardez alors si Vout suit Vin.&lt;br&gt;&lt;br&gt;Réglez f sur fc : le gain vaut 0,707, soit −3 dB, et le déphasage 45°.&lt;br&gt;&lt;br&gt;Loin de fc, le gain perd &lt;b&gt;20 dB par décade&lt;/b&gt; : 10 fois moins chaque fois que la fréquence varie d'un facteur 10.&lt;br&gt;&lt;br&gt;&lt;b&gt;Formules&lt;/b&gt;&lt;br&gt;Zc = 1/(2π·f·C)&lt;br&gt;fc = 1/(2π·R·C)&lt;br&gt;GdB = 20·log(Vout/Vin)</source>
+      <translation>&lt;b&gt;Senza calcoli&lt;/b&gt;: a bassa frequenza il condensatore è un interruttore aperto. Ad alta frequenza è un filo. Guarda allora se Vout segue Vin.&lt;br&gt;&lt;br&gt;Imposta f su fc: il guadagno vale 0,707, cioè −3 dB, e lo sfasamento 45°.&lt;br&gt;&lt;br&gt;Lontano da fc il guadagno perde &lt;b&gt;20 dB per decade&lt;/b&gt;: 10 volte meno per ogni fattore 10 in frequenza.&lt;br&gt;&lt;br&gt;&lt;b&gt;Formule&lt;/b&gt;&lt;br&gt;Zc = 1/(2π·f·C)&lt;br&gt;fc = 1/(2π·R·C)&lt;br&gt;GdB = 20·log(Vout/Vin)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Se placer à la résonance</source>
+      <translation>Vai alla risonanza</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Résistance de la source Rs</source>
+      <translation>Resistenza della sorgente Rs</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Résonance : L et C se compensent, seule R reste</source>
+      <translation>Risonanza: L e C si compensano, resta solo R</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Trop bas : la bobine court-circuite la sortie</source>
+      <translation>Troppo bassa: l'induttore cortocircuita l'uscita</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Trop haut : le condensateur court-circuite la sortie</source>
+      <translation>Troppo alta: il condensatore cortocircuita l'uscita</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>C'est un filtre passe-bande : il ne laisse passer que les fréquences proches de f0.</source>
+      <translation>È un filtro passa-banda: lascia passare solo le frequenze vicine a f0.</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Facteur de qualité Q</source>
+      <translation>Fattore di qualità Q</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Bande passante</source>
+      <translation>Larghezza di banda</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Étudiez les deux extrêmes. À basse fréquence, la bobine est un fil : Vout = 0. À haute fréquence, c'est le condensateur : Vout = 0. Entre les deux, le signal passe.&lt;br&gt;&lt;br&gt;Augmentez R et Rs : le pic devient plus étroit et Q augmente. C'est ainsi qu'une radio choisit une station.&lt;br&gt;&lt;br&gt;Rs est nécessaire : avec une source parfaite branchée directement, Vout serait toujours égal à Vin.&lt;br&gt;&lt;br&gt;&lt;b&gt;Formules&lt;/b&gt;&lt;br&gt;f0 = 1/(2π·√(L·C))&lt;br&gt;Q = Req·√(C/L), avec Req = R en parallèle avec Rs&lt;br&gt;Bande passante = f0/Q</source>
+      <translation>Studia i due estremi. A bassa frequenza l'induttore è un filo: Vout = 0. Ad alta frequenza lo è il condensatore: Vout = 0. Nel mezzo il segnale passa.&lt;br&gt;&lt;br&gt;Aumenta R e Rs: il picco si stringe e Q aumenta. Così una radio sceglie una stazione.&lt;br&gt;&lt;br&gt;Rs è necessaria: con una sorgente perfetta collegata direttamente, Vout sarebbe sempre uguale a Vin.&lt;br&gt;&lt;br&gt;&lt;b&gt;Formule&lt;/b&gt;&lt;br&gt;f0 = 1/(2π·√(L·C))&lt;br&gt;Q = Req·√(C/L), con Req = R in parallelo con Rs&lt;br&gt;Larghezza di banda = f0/Q</translation>
+    </message>
+    <message>
+      <location line="+7" />
+      <source>Commande</source>
+      <translation>Comando</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Onde carrée</source>
+      <translation>Onda quadra</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>MLI : sinus comparé à un triangle</source>
+      <translation>PWM: seno confrontato con un triangolo</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Fréquence de sortie</source>
+      <translation>Frequenza di uscita</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Amplitude du sinus (MLI)</source>
+      <translation>Ampiezza del seno (PWM)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Triangles par période (MLI)</source>
+      <translation>Triangoli per periodo (PWM)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Interrupteurs fermés</source>
+      <translation>Interruttori chiusi</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Tension vAB</source>
+      <translation>Tensione vAB</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Le courant de la bobine passe par une diode</source>
+      <translation>La corrente dell'induttore passa per un diodo</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Roue libre : la charge est court-circuitée</source>
+      <translation>Ricircolo: il carico è in cortocircuito</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>La source alimente la charge</source>
+      <translation>La sorgente alimenta il carico</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Le sinus dépasse le triangle : S1 se ferme</source>
+      <translation>Il seno supera il triangolo: S1 si chiude</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Deux interrupteurs en diagonale à la fois : la charge voit +24 V puis −24 V. Fermer S1 et S2 ensemble mettrait la source en court-circuit.</source>
+      <translation>Due interruttori in diagonale alla volta: il carico vede +24 V poi −24 V. Chiudere S1 e S2 insieme metterebbe la sorgente in cortocircuito.</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Fondamental de vAB</source>
+      <translation>Fondamentale di vAB</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Courant maximal (fondamental)</source>
+      <translation>Corrente massima (fondamentale)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Distorsion du courant</source>
+      <translation>Distorsione della corrente</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Tension (V) - courant mis à l'échelle</source>
+      <translation>Tensione (V) - corrente in scala</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Courant × R</source>
+      <translation>Corrente × R</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Quatre interrupteurs transforment une tension continue en tension &lt;b&gt;alternative&lt;/b&gt;. C'est le cœur d'un onduleur et d'un variateur de moteur.&lt;br&gt;&lt;br&gt;L'onde carrée contient beaucoup d'harmoniques. Passez en &lt;b&gt;MLI&lt;/b&gt; : les impulsions sont larges au sommet du sinus et fines près de zéro. L'inductance lisse alors le courant.&lt;br&gt;&lt;br&gt;Relevez la distorsion du courant dans les deux cas, puis avec plus de triangles ou plus d'inductance.&lt;br&gt;&lt;br&gt;&lt;b&gt;Formules&lt;/b&gt;&lt;br&gt;Onde carrée : fondamental = 4·Vdc/π&lt;br&gt;MLI : fondamental = m·Vdc, avec m l'amplitude du sinus</source>
+      <translation>Quattro interruttori trasformano una tensione continua in &lt;b&gt;alternata&lt;/b&gt;. È il cuore di un inverter e di un azionamento per motori.&lt;br&gt;&lt;br&gt;L'onda quadra contiene molte armoniche. Passa al &lt;b&gt;PWM&lt;/b&gt;: gli impulsi sono larghi al picco del seno e sottili vicino a zero. L'induttanza livella poi la corrente.&lt;br&gt;&lt;br&gt;Rileva la distorsione della corrente nei due casi, poi con più triangoli o più induttanza.&lt;br&gt;&lt;br&gt;&lt;b&gt;Formule&lt;/b&gt;&lt;br&gt;Onda quadra: fondamentale = 4·Vdc/π&lt;br&gt;PWM: fondamentale = m·Vdc, con m ampiezza del seno</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Tension d'entrée</source>
+      <translation>Tensione di ingresso</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Rapport cyclique D</source>
+      <translation>Duty cycle D</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Résistance de la charge</source>
+      <translation>Resistenza di carico</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Courant dans la bobine</source>
+      <translation>Corrente nell'induttore</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Tension de sortie</source>
+      <translation>Tensione di uscita</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Démarrage</source>
+      <translation>Avvio</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>en sortie</source>
+      <translation>in uscita</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Interrupteur fermé : la bobine se charge, le condensateur alimente la sortie</source>
+      <translation>Interruttore chiuso: l'induttore si carica, il condensatore alimenta l'uscita</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Interrupteur ouvert : la bobine ajoute sa tension à celle de la source</source>
+      <translation>Interruttore aperto: l'induttore somma la sua tensione a quella della sorgente</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Bobine vide : le condensateur alimente seul la sortie</source>
+      <translation>Induttore scarico: il condensatore alimenta da solo l'uscita</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>fermé</source>
+      <translation>chiuso</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>ouvert</source>
+      <translation>aperto</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Une période de 10 µs, ralentie 500 000 fois</source>
+      <translation>Un periodo di 10 µs, rallentato 500 000 volte</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Courant d'entrée</source>
+      <translation>Corrente di ingresso</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Courant de sortie</source>
+      <translation>Corrente di uscita</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Puissance d'entrée</source>
+      <translation>Potenza di ingresso</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Puissance de sortie</source>
+      <translation>Potenza di uscita</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Conduction</source>
+      <translation>Conduzione</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>discontinue</source>
+      <translation>discontinua</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>continue</source>
+      <translation>continua</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Tension de sortie (V)</source>
+      <translation>Tensione di uscita (V)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Temps (µs)</source>
+      <translation>Tempo (µs)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Courant dans la bobine (A)</source>
+      <translation>Corrente nell'induttore (A)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Pas de transformateur : seulement un interrupteur et une bobine. Fermé, la bobine emmagasine de l'énergie. Ouvert, elle la pousse vers la sortie à travers la diode.&lt;br&gt;&lt;br&gt;Augmentez D : la tension monte. Mais la puissance ne se crée pas : le courant d'entrée augmente d'autant.&lt;br&gt;&lt;br&gt;Prenez une petite bobine et une charge de 100 Ω : le courant s'annule à chaque période. C'est la &lt;b&gt;conduction discontinue&lt;/b&gt;, et la formule ne marche plus.&lt;br&gt;&lt;br&gt;&lt;b&gt;Formules&lt;/b&gt;&lt;br&gt;Vout = Vin/(1 − D)&lt;br&gt;Vin·Iin = Vout·Iout&lt;br&gt;E = ½·L·i²&lt;br&gt;&lt;i&gt;Composants supposés parfaits, C = 10 µF, 100 kHz.&lt;/i&gt;</source>
+      <translation>Nessun trasformatore: solo un interruttore e un induttore. Chiuso, l'induttore immagazzina energia. Aperto, la spinge verso l'uscita attraverso il diodo.&lt;br&gt;&lt;br&gt;Aumenta D: la tensione sale. Ma la potenza non si crea: la corrente di ingresso aumenta di conseguenza.&lt;br&gt;&lt;br&gt;Prendi un induttore piccolo e un carico da 100 Ω: la corrente si annulla a ogni periodo. È la &lt;b&gt;conduzione discontinua&lt;/b&gt;, e la formula non vale più.&lt;br&gt;&lt;br&gt;&lt;b&gt;Formule&lt;/b&gt;&lt;br&gt;Vout = Vin/(1 − D)&lt;br&gt;Vin·Iin = Vout·Iout&lt;br&gt;E = ½·L·i²&lt;br&gt;&lt;i&gt;Componenti supposti ideali, C = 10 µF, 100 kHz.&lt;/i&gt;</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Étape observée</source>
+      <translation>Fase osservata</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>1. Redressement</source>
+      <translation>1. Raddrizzamento</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>2. Lissage</source>
+      <translation>2. Livellamento</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>3. Découpage</source>
+      <translation>3. Commutazione</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>4. Transformateur</source>
+      <translation>4. Trasformatore</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>5. Sortie</source>
+      <translation>5. Uscita</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Puissance fournie au téléphone</source>
+      <translation>Potenza fornita al telefono</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Condensateur de lissage</source>
+      <translation>Condensatore di livellamento</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>régulation</source>
+      <translation>regolazione</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Quatre diodes : à chaque demi-période, deux conduisent. La tension garde toujours le même signe.</source>
+      <translation>Quattro diodi: a ogni semiperiodo ne conducono due. La tensione mantiene sempre lo stesso segno.</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Le condensateur se remplit au sommet, puis se vide lentement : la tension reste proche de 325 V.</source>
+      <translation>Il condensatore si carica al picco, poi si scarica lentamente: la tensione resta vicina a 325 V.</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Un transistor coupe et rétablit cette tension environ 100 000 fois par seconde.</source>
+      <translation>Un transistor interrompe e ripristina questa tensione circa 100 000 volte al secondo.</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>À cette fréquence, un minuscule transformateur suffit. Il abaisse la tension et isole le téléphone du secteur.</source>
+      <translation>A questa frequenza basta un trasformatore minuscolo. Abbassa la tensione e isola il telefono dalla rete.</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Une diode et un condensateur redonnent une tension continue. La régulation ajuste le découpage pour rester à 5 V.</source>
+      <translation>Un diodo e un condensatore ridanno una tensione continua. La regolazione adatta la commutazione per restare a 5 V.</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>N'ouvrez jamais un vrai chargeur : le condensateur reste chargé à 325 V, même débranché.</source>
+      <translation>Non aprite mai un vero caricatore: il condensatore resta carico a 325 V, anche scollegato.</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Tension lissée maximale</source>
+      <translation>Tensione livellata massima</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Tension lissée minimale</source>
+      <translation>Tensione livellata minima</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Ondulation</source>
+      <translation>Ondulazione</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Rapport cyclique</source>
+      <translation>Duty cycle</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Redressée</source>
+      <translation>Raddrizzata</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Secteur</source>
+      <translation>Rete</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Lissée</source>
+      <translation>Livellata</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Primaire</source>
+      <translation>Primario</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Secondaire</source>
+      <translation>Secondario</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Sortie</source>
+      <translation>Uscita</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Suivez les 5 étapes, du secteur (230 V efficaces) jusqu'au téléphone (5 V continus).&lt;br&gt;&lt;br&gt;À l'étape 2, réduisez le condensateur ou augmentez la puissance : l'ondulation grandit.&lt;br&gt;&lt;br&gt;Pourquoi découper à 100 kHz ? Plus la fréquence est haute, plus le transformateur est petit. À 50 Hz, il pèserait plusieurs centaines de grammes.&lt;br&gt;&lt;br&gt;&lt;b&gt;Formules&lt;/b&gt;&lt;br&gt;Tension crête : 230·√2 ≈ 325 V&lt;br&gt;Ondulation ≈ I/(2·f·C)&lt;br&gt;&lt;i&gt;Modèle simplifié : transformateur de rapport 1/15, rendement 85 %.&lt;/i&gt;</source>
+      <translation>Segui le 5 fasi, dalla rete (230 V efficaci) al telefono (5 V continui).&lt;br&gt;&lt;br&gt;Alla fase 2, riduci il condensatore o aumenta la potenza: l'ondulazione cresce.&lt;br&gt;&lt;br&gt;Perché commutare a 100 kHz? Più alta è la frequenza, più piccolo è il trasformatore. A 50 Hz peserebbe diverse centinaia di grammi.&lt;br&gt;&lt;br&gt;&lt;b&gt;Formule&lt;/b&gt;&lt;br&gt;Tensione di picco: 230·√2 ≈ 325 V&lt;br&gt;Ondulazione ≈ I/(2·f·C)&lt;br&gt;&lt;i&gt;Modello semplificato: trasformatore con rapporto 1/15, rendimento 85 %.&lt;/i&gt;</translation>
+    </message>
+    <message>
+      <location line="+5" />
+      <source>Comparateur (sans rebouclage)</source>
+      <translation>Comparatore (senza retroazione)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Suiveur</source>
+      <translation>Inseguitore</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Amplificateur non inverseur</source>
+      <translation>Amplificatore non invertente</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Amplificateur inverseur</source>
+      <translation>Amplificatore invertente</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Sommateur inverseur</source>
+      <translation>Sommatore invertente</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Amplitude de Vin (V1)</source>
+      <translation>Ampiezza di Vin (V1)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Résistance R1</source>
+      <translation>Resistenza R1</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Résistance Rf</source>
+      <translation>Resistenza Rf</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Alimentation ±Vcc</source>
+      <translation>Alimentazione ±Vcc</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Amplitude de V2 (sommateur)</source>
+      <translation>Ampiezza di V2 (sommatore)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Amplitude de V3 (sommateur)</source>
+      <translation>Ampiezza di V3 (sommatore)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Écart V+ − V−</source>
+      <translation>Differenza V+ − V−</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Il compare, c'est tout</source>
+      <translation>Confronta e basta</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Sortie saturée</source>
+      <translation>Uscita satura</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Court-circuit virtuel</source>
+      <translation>Cortocircuito virtuale</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Sans rebouclage, le gain de 200 000 envoie la sortie d'une butée à l'autre.</source>
+      <translation>Senza retroazione, il guadagno di 200 000 manda l'uscita da un estremo all'altro.</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>La sortie recopie l'entrée, mais peut fournir du courant : gain de 1.</source>
+      <translation>L'uscita copia l'ingresso, ma può fornire corrente: guadagno di 1.</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>La sortie s'ajuste pour que V− rejoigne V+. Seules les résistances fixent le gain.</source>
+      <translation>L'uscita si regola finché V− raggiunge V+. Solo le resistenze fissano il guadagno.</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>L'entrée − reste à 0 V : c'est une masse virtuelle. Le signal est retourné.</source>
+      <translation>L'ingresso − resta a 0 V: è una massa virtuale. Il segnale è invertito.</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Les courants des trois entrées s'ajoutent dans Rf : c'est le principe d'une table de mixage.</source>
+      <translation>Le correnti dei tre ingressi si sommano in Rf: è il principio di un mixer.</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Gain prévu</source>
+      <translation>Guadagno previsto</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Entrée maximale</source>
+      <translation>Ingresso massimo</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Sortie maximale</source>
+      <translation>Uscita massima</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Gain mesuré</source>
+      <translation>Guadagno misurato</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>L'ampli op amplifie l'&lt;b&gt;écart&lt;/b&gt; entre ses deux entrées, environ 200 000 fois. Seul, il ne sait que saturer.&lt;br&gt;&lt;br&gt;En renvoyant la sortie sur l'entrée −, elle se corrige toute seule : V− rejoint V+. Le gain ne dépend plus que des résistances.&lt;br&gt;&lt;br&gt;Augmentez Vin ou Rf jusqu'à la saturation : V+ et V− se séparent.&lt;br&gt;&lt;br&gt;&lt;b&gt;Formules&lt;/b&gt;&lt;br&gt;Suiveur : G = 1&lt;br&gt;Non inverseur : G = 1 + Rf/R1&lt;br&gt;Inverseur : G = −Rf/R1&lt;br&gt;Sommateur : Vout = −Rf/R1·(V1 + V2 + V3)&lt;br&gt;&lt;i&gt;Ici la sortie atteint ±Vcc. Un vrai 741 s'arrête 1 à 2 V avant.&lt;/i&gt;</source>
+      <translation>L'operazionale amplifica la &lt;b&gt;differenza&lt;/b&gt; tra i suoi due ingressi, circa 200 000 volte. Da solo sa soltanto saturare.&lt;br&gt;&lt;br&gt;Riportando l'uscita sull'ingresso −, si corregge da sola: V− raggiunge V+. Il guadagno dipende solo dalle resistenze.&lt;br&gt;&lt;br&gt;Aumenta Vin o Rf fino alla saturazione: V+ e V− si separano.&lt;br&gt;&lt;br&gt;&lt;b&gt;Formule&lt;/b&gt;&lt;br&gt;Inseguitore: G = 1&lt;br&gt;Non invertente: G = 1 + Rf/R1&lt;br&gt;Invertente: G = −Rf/R1&lt;br&gt;Sommatore: Vout = −Rf/R1·(V1 + V2 + V3)&lt;br&gt;&lt;i&gt;Qui l'uscita raggiunge ±Vcc. Un vero 741 si ferma da 1 a 2 V prima.&lt;/i&gt;</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Ampli op</source>
+      <translation>Amplificatore operazionale</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Signal</source>
+      <translation>Segnale</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Gain du montage</source>
+      <translation>Guadagno del circuito</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Amplitude de Vin</source>
+      <translation>Ampiezza di Vin</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Fréquence / bande passante</source>
+      <translation>Frequenza / larghezza di banda</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Vitesse demandée / vitesse maximale</source>
+      <translation>Velocità richiesta / velocità massima</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Courant demandé / courant maximal</source>
+      <translation>Corrente richiesta / corrente massima</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Tension demandée / tension maximale</source>
+      <translation>Tensione richiesta / tensione massima</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Courant limité : la charge est trop petite</source>
+      <translation>Corrente limitata: il carico è troppo piccolo</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Saturation : la sortie demandée est trop grande</source>
+      <translation>Saturazione: l'uscita richiesta è troppo grande</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Trop rapide : la sortie ne monte plus qu'en ligne droite</source>
+      <translation>Troppo rapido: l'uscita sale solo in linea retta</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Fréquence trop haute : le gain s'effondre</source>
+      <translation>Frequenza troppo alta: il guadagno crolla</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Tout va bien : il se comporte comme un ampli op parfait</source>
+      <translation>Tutto bene: si comporta come un operazionale perfetto</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Sortie idéale</source>
+      <translation>Uscita ideale</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Sortie réelle</source>
+      <translation>Uscita reale</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Gain réel</source>
+      <translation>Guadagno reale</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Fréquence maximale à cette amplitude</source>
+      <translation>Frequenza massima a questa ampiezza</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Idéale</source>
+      <translation>Ideale</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Réelle</source>
+      <translation>Reale</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Partez de 1 kHz et montez la fréquence : la sortie devient un &lt;b&gt;triangle&lt;/b&gt;, puis s'écrase. Un 741 ne peut pas varier plus vite que 0,5 V par microseconde : c'est le &lt;b&gt;slew rate&lt;/b&gt;.&lt;br&gt;&lt;br&gt;Prenez un petit signal (Vin = 0,05 V) : cette fois, c'est la bande passante qui limite. Gain × bande passante = 1 MHz.&lt;br&gt;&lt;br&gt;Descendez la charge sous 200 Ω : le courant plafonne à 25 mA. Il faut alors un amplificateur de puissance.&lt;br&gt;&lt;br&gt;Comparez avec le TL081.&lt;br&gt;&lt;br&gt;&lt;b&gt;Formules&lt;/b&gt;&lt;br&gt;Bande passante = 1 MHz/G&lt;br&gt;fmax = SR/(2π·Vmax)&lt;br&gt;&lt;i&gt;Valeurs typiques, arrondies.&lt;/i&gt;</source>
+      <translation>Parti da 1 kHz e aumenta la frequenza: l'uscita diventa un &lt;b&gt;triangolo&lt;/b&gt;, poi si schiaccia. Un 741 non può variare più in fretta di 0,5 V al microsecondo: è lo &lt;b&gt;slew rate&lt;/b&gt;.&lt;br&gt;&lt;br&gt;Prendi un segnale piccolo (Vin = 0,05 V): stavolta limita la larghezza di banda. Guadagno × larghezza di banda = 1 MHz.&lt;br&gt;&lt;br&gt;Porta il carico sotto 200 Ω: la corrente si ferma a 25 mA. Serve allora un amplificatore di potenza.&lt;br&gt;&lt;br&gt;Confronta con il TL081.&lt;br&gt;&lt;br&gt;&lt;b&gt;Formule&lt;/b&gt;&lt;br&gt;Larghezza di banda = 1 MHz/G&lt;br&gt;fmax = SR/(2π·Vmax)&lt;br&gt;&lt;i&gt;Valori tipici, arrotondati.&lt;/i&gt;</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Étage observé</source>
+      <translation>Stadio osservato</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Vue d'ensemble</source>
+      <translation>Vista d'insieme</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>1. Entrée différentielle</source>
+      <translation>1. Ingresso differenziale</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>2. Étage de gain</source>
+      <translation>2. Stadio di guadagno</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>3. Étage de sortie</source>
+      <translation>3. Stadio di uscita</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Faire varier l'écart tout seul</source>
+      <translation>Varia la differenza da sola</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Trois étages : comparer les entrées, amplifier l'écart, puis fournir le courant.</source>
+      <translation>Tre stadi: confrontare gli ingressi, amplificare la differenza, poi fornire la corrente.</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Q1 et Q2 se partagent 20 µA. Le moindre écart entre V+ et V− déséquilibre le partage.</source>
+      <translation>Q1 e Q2 si dividono 20 µA. La minima differenza tra V+ e V− sbilancia la ripartizione.</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Q5 amplifie ce déséquilibre. Le condensateur de 30 pF évite les oscillations, mais ralentit la sortie.</source>
+      <translation>Q5 amplifica questo squilibrio. Il condensatore da 30 pF evita le oscillazioni, ma rallenta l'uscita.</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Sortie positive : Q6 pousse le courant vers la charge.</source>
+      <translation>Uscita positiva: Q6 spinge la corrente verso il carico.</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Sortie négative : Q7 tire le courant depuis la charge.</source>
+      <translation>Uscita negativa: Q7 assorbe la corrente dal carico.</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Sortie à 0 V : aucun courant dans la charge.</source>
+      <translation>Uscita a 0 V: nessuna corrente nel carico.</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Déséquilibre Q2 − Q1</source>
+      <translation>Squilibrio Q2 − Q1</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Courant de charge</source>
+      <translation>Corrente di carico</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Transistor actif</source>
+      <translation>Transistor attivo</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Écart V+ − V− (µV)</source>
+      <translation>Differenza V+ − V− (µV)</translation>
+    </message>
+    <message>
+      <location line="+1" />
+      <source>Un vrai 741 contient une vingtaine de transistors. Ce schéma &lt;b&gt;simplifié&lt;/b&gt; garde les trois étages essentiels.&lt;br&gt;&lt;br&gt;Observez la courbe : 67 µV d'écart suffisent pour saturer la sortie. Voilà pourquoi on reboucle toujours la sortie pour amplifier.&lt;br&gt;&lt;br&gt;Suivez la sortie : Q6 travaille pour les tensions positives, Q7 pour les négatives. Les deux diodes évitent un trou au passage par zéro.&lt;br&gt;&lt;br&gt;&lt;b&gt;Formules&lt;/b&gt;&lt;br&gt;Vout = 200 000·(V+ − V−)&lt;br&gt;Slew rate ≈ I/C = 20 µA/30 pF ≈ 0,67 V/µs</source>
+      <translation>Un vero 741 contiene una ventina di transistor. Questo schema &lt;b&gt;semplificato&lt;/b&gt; mantiene i tre stadi essenziali.&lt;br&gt;&lt;br&gt;Osserva la curva: bastano 67 µV di differenza per saturare l'uscita. Per questo si usa sempre una retroazione per amplificare.&lt;br&gt;&lt;br&gt;Segui l'uscita: Q6 lavora per le tensioni positive, Q7 per quelle negative. I due diodi evitano un buco al passaggio per lo zero.&lt;br&gt;&lt;br&gt;&lt;b&gt;Formule&lt;/b&gt;&lt;br&gt;Vout = 200 000·(V+ − V−)&lt;br&gt;Slew rate ≈ I/C = 20 µA/30 pF ≈ 0,67 V/µs</translation>
+    </message>
+    <message>
+      <location line="+5" />
+      <source>Copier</source>
+      <translation>Copia</translation>
     </message>
   </context>
   <context>
@@ -5822,7 +6902,7 @@ P &lt; 0: invertire cavi o pinza</translation>
       <translation type="unfinished" />
     </message>
     <message>
-      <location filename="mainwindow.cpp" line="+238" />
+      <location filename="mainwindow.cpp" line="+246" />
       <source>%1 : double-cliquez dans le schéma pour le poser.</source>
       <translation>%1: fai doppio clic nello schema per posizionarlo.</translation>
     </message>
@@ -6157,11 +7237,11 @@ P &lt; 0: invertire cavi o pinza</translation>
     </message>
     <message>
       <location line="+1" />
-      <source>Revenir au laboratoire d'électromagnétisme</source>
-      <translation>Torna al laboratorio di elettromagnetismo</translation>
+      <source>Ouvrir le laboratoire : expériences animées</source>
+      <translation>Apri il laboratorio: esperimenti animati</translation>
     </message>
     <message>
-      <location line="+4" />
+      <location line="+7" />
       <source>Couper (Ctrl+X)</source>
       <translation>Taglia (Ctrl+X)</translation>
     </message>
@@ -6202,12 +7282,12 @@ P &lt; 0: invertire cavi o pinza</translation>
     </message>
     <message>
       <location line="+1" />
-      <location line="+386" />
+      <location line="+384" />
       <source>Numéroter le schéma</source>
       <translation>Numera lo schema</translation>
     </message>
     <message>
-      <location line="-385" />
+      <location line="-383" />
       <source>Vue du folio entier (Ctrl+0)</source>
       <translation>Vista del foglio intero (Ctrl+0)</translation>
     </message>
@@ -6330,7 +7410,7 @@ Riavviare Voltix adesso?</translation>
       <translation>Simulazione animata dello schema: clicca su pulsanti, commutatori e interruttori; contattori, spie, motori e PLC reagiscono (Ctrl+F5).</translation>
     </message>
     <message>
-      <location line="+126" />
+      <location line="+124" />
       <source>Renommer le folio</source>
       <translation>Rinomina il foglio</translation>
     </message>
@@ -7976,14 +9056,14 @@ Aggiungi un simbolo «Arrivo rete» (libreria Sorgenti: L1 L2 L3 N PE), un alime
       <translation>SELEZIONA UN MODULO</translation>
     </message>
     <message>
-      <location line="+16" />
+      <location line="+15" />
       <source>ÉLECTRONIQUE</source>
       <translation>ELETTRONICA</translation>
     </message>
     <message>
       <location line="+0" />
-      <source>Circuits, composants et simulation SPICE</source>
-      <translation>Circuiti, componenti e simulazione SPICE</translation>
+      <source>Schémas, simulation SPICE et laboratoire</source>
+      <translation>Schemi, simulazione SPICE e laboratorio</translation>
     </message>
     <message>
       <location line="+2" />
@@ -8002,8 +9082,8 @@ Aggiungi un simbolo «Arrivo rete» (libreria Sorgenti: L1 L2 L3 N PE), un alime
     </message>
     <message>
       <location line="+0" />
-      <source>Laboratoire : TP, champs et moteurs</source>
-      <translation>Laboratorio: esperimenti, campi e motori</translation>
+      <source>Schémas et laboratoire : TP, champs et moteurs</source>
+      <translation>Schemi e laboratorio: esperimenti, campi e motori</translation>
     </message>
     <message>
       <location line="+109" />

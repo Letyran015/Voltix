@@ -1,5 +1,5 @@
 #pragma once
-// Laboratoire d'électromagnétisme : briques communes aux expériences (réglages, courbes, dessin, formules).
+// Laboratoires : briques communes aux expériences (réglages, courbes, dessin, formules).
 #include <QCoreApplication>
 #include <QLocale>
 #include <QPainter>
@@ -62,6 +62,7 @@ public:
     void xRange(double a, double b) { m_x0 = a; m_x1 = b; m_fx = true; }
     void yRange(double a, double b) { m_y0 = a; m_y1 = b; m_fy = true; }
     void yMin(double span) { m_minSpan = span; }               // étendue minimale (évite de zoomer sur zéro)
+    void xLog() { m_log = true; }                              // les x donnés sont des log10
     void message(const QString &t) { m_msg = t; }
 protected:
     void paintEvent(QPaintEvent *) override;
@@ -69,7 +70,7 @@ private:
     QString m_xl, m_yl, m_msg;
     QVector<Series> m_s; QVector<Mark> m_m; QVector<QPair<double, QString>> m_v;
     double m_x0 = 0, m_x1 = 1, m_y0 = 0, m_y1 = 1, m_minSpan = 0;
-    bool m_fx = false, m_fy = false;
+    bool m_fx = false, m_fy = false, m_log = false;
 };
 
 // enregistreur : garde les dernières secondes d'une grandeur
@@ -87,6 +88,7 @@ public:
     explicit Controls(QVBoxLayout *l) : m_l(l) {}
     void slider(const QString &name, double *v, double lo, double hi, double step, const QString &unit, int dec,
                 std::function<void()> changed = {});
+    void logSlider(const QString &name, double *v, double lo, double hi, const QString &unit, std::function<void()> changed = {});
     void check(const QString &name, bool *v, std::function<void()> changed = {});
     void combo(const QString &name, int *v, const QStringList &items, std::function<void()> changed = {});
     void button(const QString &name, std::function<void()> f);
@@ -122,6 +124,9 @@ struct Entry { const char *group; const char *title; std::function<std::unique_p
 void addTpExperiments(std::vector<Entry> &v);                  // emlab_tp.cpp
 void addFieldExperiments(std::vector<Entry> &v);               // emlab_field.cpp
 void addMotorExperiments(std::vector<Entry> &v);               // emlab_motor.cpp
+void addSignalExperiments(std::vector<Entry> &v);              // ellab_signal.cpp
+void addPowerExperiments(std::vector<Entry> &v);               // ellab_power.cpp
+void addOpampExperiments(std::vector<Entry> &v);               // ellab_opamp.cpp
 
 // ------------------------------------------------------------------ dessin
 const QColor cN(214, 48, 49), cS(45, 98, 200), cCu(200, 117, 51), cI(230, 126, 34), cB(39, 134, 84),
