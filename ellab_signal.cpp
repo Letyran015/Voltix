@@ -30,7 +30,7 @@ public:
     {
         const int s = state(); const double k = ic(vin) / icMax();
         const QPolygonF main({{500, 231}, {500, 50}, {350, 50}, {350, 210}, {350, 300}, {350, 430}, {500, 430}, {500, 259}}), base({{90, 304}, {90, 255}, {291, 255}, {336, 255}, {350, 300}, {350, 430}, {90, 430}, {90, 356}});
-        wire(p, QPolygonF({{500, 231}, {500, 50}, {350, 50}, {350, 210}}), cHot); wire(p, QPolygonF({{350, 300}, {350, 430}, {500, 430}, {500, 259}})); wire(p, QPolygonF({{90, 304}, {90, 255}, {291, 255}})); wire(p, QPolygonF({{350, 430}, {90, 430}, {90, 356}}));
+        wire(p, poly({{500, 231}, {500, 50}, {350, 50}, {350, 210}}), cHot); wire(p, poly({{350, 300}, {350, 430}, {500, 430}, {500, 259}})); wire(p, poly({{90, 304}, {90, 255}, {291, 255}})); wire(p, poly({{350, 430}, {90, 430}, {90, 356}}));
         battery(p, {500, 245}, "9 V"); acSource(p, {90, 330}); text(p, QRectF(122, 318, 90, 24), "Vin", 16, cInk, true, Qt::AlignLeft | Qt::AlignVCenter);
         resistor(p, QRectF(165, 243, 80, 24), "Rb"); bjt(p, {336, 255}, true, k); ground(p, {220, 430}); dot(p, {350, 430});
         if (k > 0) flow(p, main, ph);
@@ -99,7 +99,7 @@ public:
     void draw(QPainter &p) override
     {
         const double y0 = 90, y1 = 400;
-        wire(p, QPolygonF({{100, 221}, {100, y0}, {180, y0}})); wire(p, QPolygonF({{260, y0}, {600, y0}, {600, kind ? 237.0 : 180.0}})); wire(p, QPolygonF({{600, kind ? 253.0 : 310.0}, {600, y1}, {100, y1}, {100, 249}})); wire(p, QPolygonF({{180, 160}, {180, y1}})); dot(p, {180, y1});
+        wire(p, poly({{100, 221}, {100, y0}, {180, y0}})); wire(p, poly({{260, y0}, {600, y0}, {600, kind ? 237.0 : 180.0}})); wire(p, poly({{600, kind ? 253.0 : 310.0}, {600, y1}, {100, y1}, {100, 249}})); wire(p, poly({{180, 160}, {180, y1}})); dot(p, {180, y1});
         battery(p, {100, 235}, "12 V"); resistor(p, QRectF(350, y0 - 14, 100, 28), "R");
         seg(p, {260, y0}, on ? QPointF(180, y0) : QPointF(180, 160), cOn, 5); for (const QPointF &q : {QPointF(180, y0), QPointF(180, 160), QPointF(260, y0)}) { p.setPen(QPen(cInk, 2)); p.setBrush(Qt::white); p.drawEllipse(q, 5, 5); }
         if (kind) {
@@ -107,7 +107,7 @@ public:
             for (int i = 0; i < n; ++i) { label(p, {585.0 + 8 * i - 1, 224}, "+", 15, cHot, true); label(p, {585.0 + 8 * i - 1, 265}, "−", 15, cVolt, true); }
             text(p, QRectF(634, 233, 40, 24), "C", 17, cInk, true, Qt::AlignLeft | Qt::AlignVCenter);
         } else { field(p, {600, 245}, 60, 90, x); inductor(p, {600, 180}, {600, 310}, 4); text(p, QRectF(528, 233, 40, 24), "L", 17, cInk, true, Qt::AlignRight | Qt::AlignVCenter); }
-        if (std::abs(cur() * R / E) > 0.004) flow(p, on ? QPolygonF({{100, 221}, {100, y0}, {600, y0}, {600, y1}, {100, y1}, {100, 249}}) : QPolygonF({{180, y1}, {180, 160}, {260, y0}, {600, y0}, {600, y1}, {180, y1}}), ph);
+        if (std::abs(cur() * R / E) > 0.004) flow(p, on ? poly({{100, 221}, {100, y0}, {600, y0}, {600, y1}, {100, y1}, {100, 249}}) : poly({{180, y1}, {180, 160}, {260, y0}, {600, y0}, {600, y1}, {180, y1}}), ph);
         note(p, QRectF(60, 440, 640, 60), kind ? (on ? L("Le condensateur se remplit : sa tension monte, le courant diminue.") : L("Source débranchée : le condensateur se vide, le courant change de sens.")) : (on ? L("La bobine s'oppose au changement : le courant monte progressivement.") : L("Source débranchée : l'énergie de la bobine fait encore circuler le courant.")), 17, cInk, true);
         panel(p, QRectF(760, 60, 200, 400)); note(p, QRectF(770, 70, 180, 40), L("Énergie stockée"), 15, cInk, true);
         p.setPen(QPen(cGrey, 2)); p.setBrush(QColor(238, 241, 246)); p.drawRect(QRectF(825, 125, 70, 270)); const double h = 270 * qBound(0.0, energy() / energyMax(), 1.0); p.setPen(Qt::NoPen); p.setBrush(kind ? cVolt : cF); p.drawRect(QRectF(826, 395 - h, 68, h)); label(p, {860, 425}, si(energy(), "J", 1), 18, cInk, true);
@@ -135,7 +135,7 @@ protected:
     void viewCombo(Controls &c) { c.combo(L("Courbe affichée"), &view, {L("Gain (diagramme de Bode)"), L("Phase"), L("Oscilloscope")}); }
     void source(QPainter &p, double x, double top, double bot) const
     {
-        wire(p, QPolygonF({{x, 224}, {x, top}})); wire(p, QPolygonF({{x, 276}, {x, bot}})); acSource(p, {x, 250}); text(p, QRectF(x - 80, 238, 46, 24), "Vin", 16, cVolt, true, Qt::AlignRight | Qt::AlignVCenter);
+        wire(p, poly({{x, 224}, {x, top}})); wire(p, poly({{x, 276}, {x, bot}})); acSource(p, {x, 250}); text(p, QRectF(x - 80, 238, 46, 24), "Vin", 16, cVolt, true, Qt::AlignRight | Qt::AlignVCenter);
     }
     void output(QPainter &p, double x, double top, double bot) const
     {
@@ -196,9 +196,9 @@ public:
     void draw(QPainter &p) override
     {
         const double top = 120, bot = 400; source(p, 110, top, bot);
-        wire(p, QPolygonF({{110, top}, {kind ? 272.0 : 230.0, top}})); wire(p, QPolygonF({{kind ? 288.0 : 330.0, top}, {600, top}})); wire(p, QPolygonF({{110, bot}, {600, bot}}));
-        if (kind) { capacitor(p, {280, top}, false); label(p, {280, top - 40}, "C", 17, cInk, true); wire(p, QPolygonF({{450, top}, {450, 210}})); wire(p, QPolygonF({{450, 300}, {450, bot}})); resistor(p, QRectF(436, 210, 28, 90), "R"); }
-        else { resistor(p, QRectF(230, top - 14, 100, 28), "R"); wire(p, QPolygonF({{450, top}, {450, 247}})); wire(p, QPolygonF({{450, 263}, {450, bot}})); capacitor(p, {450, 255}, true); text(p, QRectF(482, 243, 40, 24), "C", 17, cInk, true, Qt::AlignLeft | Qt::AlignVCenter); }
+        wire(p, poly({{110, top}, {kind ? 272.0 : 230.0, top}})); wire(p, poly({{kind ? 288.0 : 330.0, top}, {600, top}})); wire(p, poly({{110, bot}, {600, bot}}));
+        if (kind) { capacitor(p, {280, top}, false); label(p, {280, top - 40}, "C", 17, cInk, true); wire(p, poly({{450, top}, {450, 210}})); wire(p, poly({{450, 300}, {450, bot}})); resistor(p, QRectF(436, 210, 28, 90), "R"); }
+        else { resistor(p, QRectF(230, top - 14, 100, 28), "R"); wire(p, poly({{450, top}, {450, 247}})); wire(p, poly({{450, 263}, {450, bot}})); capacitor(p, {450, 255}, true); text(p, QRectF(482, 243, 40, 24), "C", 17, cInk, true, Qt::AlignLeft | Qt::AlignVCenter); }
         dot(p, {450, top}); dot(p, {450, bot}); output(p, 600, top, bot);
         label(p, {830, 70}, L("À cette fréquence"), 16, cInk, true); equiv(p, QRectF(690, 95, 285, 86), "Zc", zc(f), R); bars(p, QRectF(690, 205, 285, 78));
         const double g = std::abs(H(f)); note(p, QRectF(690, 300, 285, 70), g > 0.95 ? L("Le signal passe") : g < 0.1 ? L("Le signal est presque supprimé") : L("Le signal est affaibli"), 18, g > 0.95 ? cOn : g < 0.1 ? cHot : cI, true);
@@ -226,10 +226,10 @@ public:
     }
     void draw(QPainter &p) override
     {
-        const double top = 120, bot = 400; source(p, 90, top, bot); wire(p, QPolygonF({{90, top}, {150, top}})); wire(p, QPolygonF({{230, top}, {620, top}})); wire(p, QPolygonF({{90, bot}, {620, bot}})); resistor(p, QRectF(150, top - 14, 80, 28), "Rs");
-        wire(p, QPolygonF({{310, top}, {310, 247}})); wire(p, QPolygonF({{310, 263}, {310, bot}})); capacitor(p, {310, 255}, true); text(p, QRectF(340, 243, 40, 24), "C", 17, cInk, true, Qt::AlignLeft | Qt::AlignVCenter);
-        wire(p, QPolygonF({{420, top}, {420, 210}})); wire(p, QPolygonF({{420, 300}, {420, bot}})); resistor(p, QRectF(406, 210, 28, 90), "R");
-        wire(p, QPolygonF({{520, top}, {520, 195}})); wire(p, QPolygonF({{520, 315}, {520, bot}})); inductor(p, {520, 195}, {520, 315}, 4); text(p, QRectF(546, 243, 40, 24), "L", 17, cInk, true, Qt::AlignLeft | Qt::AlignVCenter);
+        const double top = 120, bot = 400; source(p, 90, top, bot); wire(p, poly({{90, top}, {150, top}})); wire(p, poly({{230, top}, {620, top}})); wire(p, poly({{90, bot}, {620, bot}})); resistor(p, QRectF(150, top - 14, 80, 28), "Rs");
+        wire(p, poly({{310, top}, {310, 247}})); wire(p, poly({{310, 263}, {310, bot}})); capacitor(p, {310, 255}, true); text(p, QRectF(340, 243, 40, 24), "C", 17, cInk, true, Qt::AlignLeft | Qt::AlignVCenter);
+        wire(p, poly({{420, top}, {420, 210}})); wire(p, poly({{420, 300}, {420, bot}})); resistor(p, QRectF(406, 210, 28, 90), "R");
+        wire(p, poly({{520, top}, {520, 195}})); wire(p, poly({{520, 315}, {520, bot}})); inductor(p, {520, 195}, {520, 315}, 4); text(p, QRectF(546, 243, 40, 24), "L", 17, cInk, true, Qt::AlignLeft | Qt::AlignVCenter);
         for (double x : {310.0, 420.0, 520.0}) { dot(p, {x, top}); dot(p, {x, bot}); } output(p, 620, top, bot);
         const double w = 2 * PI * f; label(p, {840, 40}, L("À cette fréquence"), 16, cInk, true); equiv(p, QRectF(705, 60, 275, 86), "Zc", 1 / (w * C), req()); equiv(p, QRectF(705, 156, 275, 86), "ZL", w * Lh, req()); bars(p, QRectF(705, 256, 275, 78));
         const double q = f / f0(); note(p, QRectF(700, 345, 285, 80), std::abs(q - 1) < 0.03 ? L("Résonance : L et C se compensent, seule R reste") : q < 1 ? L("Trop bas : la bobine court-circuite la sortie") : L("Trop haut : le condensateur court-circuite la sortie"), 16, std::abs(q - 1) < 0.03 ? cOn : cHot, true);

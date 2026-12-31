@@ -30,18 +30,18 @@ public:
     void draw(QPainter &p) override
     {
         const QPointF c(460, 230), m(400, 200), q(400, 260), o(530, 230); const double o1 = outV(t); const bool s = sat(t);
-        wire(p, QPolygonF({o, {650, 230}})); p.setPen(QPen(cInk, 2)); p.setBrush(Qt::white); p.drawEllipse(QPointF(650, 230), 5, 5); label(p, {656, 200}, "Vout", 17, cHot, true); label(p, {656, 262}, num(o1) + " V", 18, cHot, true);
+        wire(p, poly({o, {650, 230}})); p.setPen(QPen(cInk, 2)); p.setBrush(Qt::white); p.drawEllipse(QPointF(650, 230), 5, 5); label(p, {656, 200}, "Vout", 17, cHot, true); label(p, {656, 262}, num(o1) + " V", 18, cHot, true);
         auto input = [&](const QPointF &a, const QString &n, double v) { p.setPen(QPen(cInk, 2)); p.setBrush(Qt::white); p.drawEllipse(a, 5, 5); text(p, QRectF(a.x() - 118, a.y() - 22, 106, 22), n, 16, cVolt, true, Qt::AlignRight | Qt::AlignVCenter); text(p, QRectF(a.x() - 118, a.y() - 1, 106, 20), num(v) + " V", 14, cVolt, false, Qt::AlignRight | Qt::AlignVCenter); };
         if (kind) {                                            // rebouclage de la sortie sur l'entrée −
             const double top = kind == 4 ? 50 : 100, x = kind == 4 ? 330 : 350; const QPolygonF back({{590, 230}, {590, top}, {x, top}, {x, 200}, m});
-            wire(p, back, cOn); if (kind > 1) resistor(p, QRectF(420, top - 14, 90, 28), "Rf"); dot(p, {590, 230}, cOn); dot(p, {x, 200}, cOn); if (kind > 1) flow(p, QPolygonF({{590, 230}, {590, top}, {x, top}, {x, 200}}), ph);
+            wire(p, back, cOn); if (kind > 1) resistor(p, QRectF(420, top - 14, 90, 28), "Rf"); dot(p, {590, 230}, cOn); dot(p, {x, 200}, cOn); if (kind > 1) flow(p, poly({{590, 230}, {590, top}, {x, top}, {x, 200}}), ph);
         }
-        if (kind == 0) { wire(p, QPolygonF({m, {340, 200}, {340, 300}})); ground(p, {340, 300}); }
-        if (kind == 2) { wire(p, QPolygonF({{350, 200}, {210, 200}, {210, 290}})); resistor(p, QRectF(240, 186, 80, 28), "R1"); ground(p, {210, 290}); }
-        if (kind < 3) { wire(p, QPolygonF({q, {380, 260}, {380, 350}, {160, 350}})); input({160, 350}, "Vin", v1(t)); }
-        else { wire(p, QPolygonF({q, {380, 260}, {380, 310}})); ground(p, {380, 310}); }
-        if (kind == 3) { wire(p, QPolygonF({{160, 200}, {350, 200}})); resistor(p, QRectF(215, 186, 80, 28), "R1"); input({160, 200}, "Vin", v1(t)); }
-        if (kind == 4) for (int k = 0; k < 3; ++k) { const double y = 100 + 100 * k; wire(p, QPolygonF({{160, y}, {330, y}, {330, 200}})); resistor(p, QRectF(205, y - 14, 80, 28), "R1"); input({160, y}, QString("V%1").arg(k + 1), k == 0 ? v1(t) : k == 1 ? v2(t) : v3(t)); }
+        if (kind == 0) { wire(p, poly({m, {340, 200}, {340, 300}})); ground(p, {340, 300}); }
+        if (kind == 2) { wire(p, poly({{350, 200}, {210, 200}, {210, 290}})); resistor(p, QRectF(240, 186, 80, 28), "R1"); ground(p, {210, 290}); }
+        if (kind < 3) { wire(p, poly({q, {380, 260}, {380, 350}, {160, 350}})); input({160, 350}, "Vin", v1(t)); }
+        else { wire(p, poly({q, {380, 260}, {380, 310}})); ground(p, {380, 310}); }
+        if (kind == 3) { wire(p, poly({{160, 200}, {350, 200}})); resistor(p, QRectF(215, 186, 80, 28), "R1"); input({160, 200}, "Vin", v1(t)); }
+        if (kind == 4) for (int k = 0; k < 3; ++k) { const double y = 100 + 100 * k; wire(p, poly({{160, y}, {330, y}, {330, 200}})); resistor(p, QRectF(205, y - 14, 80, 28), "R1"); input({160, y}, QString("V%1").arg(k + 1), k == 0 ? v1(t) : k == 1 ? v2(t) : v3(t)); }
         opamp(p, c, s ? QColor(255, 222, 218) : QColor(255, 248, 230)); label(p, {448, 160}, "+" + num(Vcc, 0) + " V", 13, cGrey); label(p, {448, 300}, "−" + num(Vcc, 0) + " V", 13, cGrey);
         // niveaux des deux entrées
         panel(p, QRectF(740, 40, 240, 330)); const double lim = qMax(0.5, qMax(A1, qMax(std::abs(vm(t)), std::abs(vp(t)))));
@@ -90,9 +90,9 @@ public:
     void step(double dt) override { u = std::fmod(u + dt / 4, 1.0); }
     void draw(QPainter &p) override
     {
-        const int n = qBound(0, int(u * N), N - 1); wire(p, QPolygonF({{190, 260}, {120, 260}})); wire(p, QPolygonF({{320, 230}, {440, 230}, {440, 270}})); wire(p, QPolygonF({{190, 200}, {160, 200}, {160, 120}, {370, 120}, {370, 230}}), cOn); resistor(p, QRectF(220, 106, 90, 28), "Rf"); wire(p, QPolygonF({{160, 200}, {50, 200}, {50, 206}})); resistor(p, QRectF(72, 186, 64, 28), "R1"); dot(p, {160, 200}, cOn); dot(p, {370, 230}, cOn);
+        const int n = qBound(0, int(u * N), N - 1); wire(p, poly({{190, 260}, {120, 260}})); wire(p, poly({{320, 230}, {440, 230}, {440, 270}})); wire(p, poly({{190, 200}, {160, 200}, {160, 120}, {370, 120}, {370, 230}}), cOn); resistor(p, QRectF(220, 106, 90, 28), "Rf"); wire(p, poly({{160, 200}, {50, 200}, {50, 206}})); resistor(p, QRectF(72, 186, 64, 28), "R1"); dot(p, {160, 200}, cOn); dot(p, {370, 230}, cOn);
         opamp(p, {250, 230}, slew || curLim || clip || f > fc() ? QColor(255, 222, 218) : QColor(255, 248, 230)); label(p, {240, 230}, chip ? "TL081" : "741", 16, cInk, true); label(p, {96, 260}, "Vin", 16, cVolt, true); label(p, {470, 216}, "Vout", 16, cHot, true); ground(p, {50, 204});
-        resistor(p, QRectF(426, 270, 28, 70), L("Charge")); wire(p, QPolygonF({{440, 340}, {440, 356}})); ground(p, {440, 356}); label(p, {250, 330}, num(vo[n]) + " V", 26, cHot, true);
+        resistor(p, QRectF(426, 270, 28, 70), L("Charge")); wire(p, poly({{440, 340}, {440, 356}})); ground(p, {440, 356}); label(p, {250, 330}, num(vo[n]) + " V", 26, cHot, true);
         const double want = G * A, slope = wave ? want * 2 * PI * fc() * 2 : 2 * PI * f * want / std::hypot(1.0, f / fc());
         gauge(p, QRectF(600, 60, 360, 22), L("Fréquence / bande passante"), f / fc(), si(f, "Hz") + " / " + si(fc(), "Hz")); gauge(p, QRectF(600, 150, 360, 22), L("Vitesse demandée / vitesse maximale"), slope / sr(), num(slope / 1e6) + " / " + num(sr() / 1e6, 1) + " V/µs");
         gauge(p, QRectF(600, 240, 360, 22), L("Courant demandé / courant maximal"), qMin(want, Vmax) / RL / Imax, si(qMin(want, Vmax) / RL, "A", 1) + " / 25 mA"); gauge(p, QRectF(600, 330, 360, 22), L("Tension demandée / tension maximale"), want / Vmax, num(want, 1) + " / " + num(Vmax, 1) + " V");
@@ -144,7 +144,7 @@ public:
         // étage 1 : Q1/Q2 comparent, Q3/Q4 transmettent, Q5/Q6 (miroir) font la différence
         for (double x : {150.0, 290.0}) { seg(p, {x, y0}, {x, 72}); seg(p, {x, 148}, {x, 177}); seg(p, {x, 253}, {x, 292}); seg(p, {x, 368}, {x, y1}); }
         seg(p, {200, 215}, {240, 215}); seg(p, {220, 215}, {220, 172}); bias({220, 167}); label(p, {220, 150}, L("polarisation"), 12, cGrey);
-        seg(p, {200, 330}, {240, 330}); wire(p, QPolygonF({{150, 272}, {220, 272}, {220, 330}})); dot(p, {220, 215}); dot(p, {150, 272}); dot(p, {220, 330});
+        seg(p, {200, 330}, {240, 330}); wire(p, poly({{150, 272}, {220, 272}, {220, 330}})); dot(p, {220, 215}); dot(p, {150, 272}); dot(p, {220, 330});
         const double b = dI() / (I0 / 2) * 500, i1 = 0.5 + b, i2 = 0.5 - b;
         tr(138, 110, true, i1, false, {106, 78}, "Q1"); tr(302, 110, true, i2, true, {334, 78}, "Q2");
         tr(162, 215, false, i1, true, {115, 215}, "Q3"); tr(278, 215, false, i2, false, {325, 215}, "Q4");
@@ -155,20 +155,20 @@ public:
         const double g2 = 0.5 - 0.35 * k;
         seg(p, {290, 272}, {422, 272}); dot(p, {290, 272}); seg(p, {472, y0}, {472, 234}); seg(p, {472, 310}, {472, 390}); seg(p, {472, 444}, {472, y1}); seg(p, {472, 345}, {550, 345}); dot(p, {472, 345});
         seg(p, {600, y0}, {600, 62}); seg(p, {600, 138}, {600, 190}); seg(p, {600, 262}, {600, 307}); seg(p, {600, 383}, {600, 400}); seg(p, {600, 454}, {600, y1}); seg(p, {545, 100}, {552, 100}); bias({540, 100});
-        wire(p, QPolygonF({{392, 272}, {392, 228}})); wire(p, QPolygonF({{392, 212}, {392, 160}, {600, 160}})); capacitor(p, {392, 220}, true); dot(p, {392, 272}); label(p, {438, 212}, "C1", 13, cGrey); label(p, {438, 229}, "30 pF", 13, cGrey);
+        wire(p, poly({{392, 272}, {392, 228}})); wire(p, poly({{392, 212}, {392, 160}, {600, 160}})); capacitor(p, {392, 220}, true); dot(p, {392, 272}); label(p, {438, 212}, "C1", 13, cGrey); label(p, {438, 229}, "30 pF", 13, cGrey);
         tr(460, 272, true, g2, false, {434, 312}, "Q16"); tr(588, 345, true, g2, false, {548, 378}, "Q17"); tr(588, 100, false, 0.5, false, {633, 100}, "Q13");
         res(472, 390, 440, "R12"); res(600, 400, 631, "R11");
 
         // étage 3 : Q14 pousse, Q20 tire ; Q18 et Q19 les gardent prêts
-        wire(p, QPolygonF({{600, 160}, {664, 160}, {664, 110}, {690, 110}})); wire(p, QPolygonF({{600, 286}, {664, 286}, {664, 390}, {690, 390}})); dot(p, {600, 160}); dot(p, {600, 286});
+        wire(p, poly({{600, 160}, {664, 160}, {664, 110}, {690, 110}})); wire(p, poly({{600, 286}, {664, 286}, {664, 390}, {690, 390}})); dot(p, {600, 160}); dot(p, {600, 286});
         p.setPen(QPen(cInk, 2.5)); p.setBrush(Qt::white); p.drawRoundedRect(QRectF(578, 190, 44, 72), 7, 7); label(p, {600, 214}, "Q18", 13, cInk); label(p, {600, 238}, "Q19", 13, cInk);
         seg(p, {740, y0}, {740, 72}); seg(p, {740, 148}, {740, 166}); seg(p, {740, 220}, {740, 280}); seg(p, {740, 334}, {740, 352}); seg(p, {740, 428}, {740, y1});
         tr(728, 110, true, k > 0.01 ? 0.3 + 0.7 * k : 0, false, {776, 110}, "Q14"); tr(728, 390, false, k < -0.01 ? 0.3 - 0.7 * k : 0, false, {776, 390}, "Q20");
         res(740, 166, 772, "R9"); res(740, 280, 772, "R10");
-        wire(p, QPolygonF({{740, 250}, {890, 250}, {890, 290}})); dot(p, {740, 250}); resistor(p, QRectF(876, 290, 28, 80), "", true); text(p, QRectF(909, 318, 80, 24), L("Charge"), 14, cInk, false, Qt::AlignLeft | Qt::AlignVCenter); wire(p, QPolygonF({{890, 370}, {890, 390}})); ground(p, {890, 390});
+        wire(p, poly({{740, 250}, {890, 250}, {890, 290}})); dot(p, {740, 250}); resistor(p, QRectF(876, 290, 28, 80), "", true); text(p, QRectF(909, 318, 80, 24), L("Charge"), 14, cInk, false, Qt::AlignLeft | Qt::AlignVCenter); wire(p, poly({{890, 370}, {890, 390}})); ground(p, {890, 390});
         label(p, {890, 222}, num(v, 1) + " V", 24, cHot, true); label(p, {890, 194}, "Vout", 15, cGrey);
-        if (k > 0.01) flow(p, QPolygonF({{740, y0}, {740, 250}, {890, 250}, {890, 388}}), ph * (1 + 2 * k));
-        if (k < -0.01) flow(p, QPolygonF({{890, 388}, {890, 250}, {740, 250}, {740, y1}}), ph * (1 - 2 * k));
+        if (k > 0.01) flow(p, poly({{740, y0}, {740, 250}, {890, 250}, {890, 388}}), ph * (1 + 2 * k));
+        if (k < -0.01) flow(p, poly({{890, 388}, {890, 250}, {740, 250}, {740, y1}}), ph * (1 - 2 * k));
         const QString w[4] = {L("Trois étages : comparer les entrées, amplifier l'écart, puis fournir le courant."), L("Q1 et Q2 comparent les entrées. Q3 à Q6 ne gardent que la différence et l'envoient vers Q16."), L("Q16 et Q17 amplifient, avec Q13 comme charge. C1 évite les oscillations, mais ralentit la sortie."), k > 0.01 ? L("Sortie positive : Q14 pousse le courant vers la charge.") : k < -0.01 ? L("Sortie négative : Q20 tire le courant depuis la charge.") : L("Sortie à 0 V : aucun courant dans la charge.")};
         note(p, QRectF(60, 488, 880, 44), w[stage], 17, cInk, true);
     }

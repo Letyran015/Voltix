@@ -6,8 +6,11 @@ namespace em {
 
 const QColor cOn(39, 134, 84), cHot(214, 48, 49), cVolt(45, 98, 200), cOff(178, 184, 194), cPale(255, 246, 214);
 
+// Liste de points explicite : QPolygonF({a, b}) est ambigu pour Clang (macOS), qui peut aussi y lire un QRectF.
+inline QPolygonF poly(std::initializer_list<QPointF> pts) { return QPolygonF(QList<QPointF>(pts)); }
+
 inline void dot(QPainter &p, const QPointF &c, const QColor &col = cInk) { p.setPen(Qt::NoPen); p.setBrush(col); p.drawEllipse(c, 4.5, 4.5); }
-inline void seg(QPainter &p, const QPointF &a, const QPointF &b, const QColor &c = cInk, double w = 3) { wire(p, QPolygonF({a, b}), c, w); }
+inline void seg(QPainter &p, const QPointF &a, const QPointF &b, const QColor &c = cInk, double w = 3) { wire(p, poly({a, b}), c, w); }
 inline void label(QPainter &p, const QPointF &c, const QString &t, int px = 15, const QColor &col = cInk, bool bold = false)
 {
     text(p, QRectF(c.x() - 90, c.y() - 11, 180, 22), t, px, col, bold);
@@ -62,7 +65,7 @@ inline void diode(QPainter &p, const QPointF &c, double angle, bool on, double s
     p.save(); p.translate(c); p.rotate(angle); p.scale(s, s);
     const QColor col = on ? cOn : cInk;
     p.setPen(QPen(col, 2.8)); p.setBrush(on ? QColor(150, 220, 175) : QColor(Qt::white));
-    p.drawPolygon(QPolygonF({QPointF(-12, -13), QPointF(-12, 13), QPointF(12, 0)})); p.drawLine(QPointF(12, -13), QPointF(12, 13));
+    p.drawPolygon(poly({QPointF(-12, -13), QPointF(-12, 13), QPointF(12, 0)})); p.drawLine(QPointF(12, -13), QPointF(12, 13));
     p.restore();
 }
 inline void switchV(QPainter &p, const QPointF &a, const QPointF &b, bool closed)     // interrupteur vertical, de a (haut) à b (bas)
@@ -78,7 +81,7 @@ inline void bjt(QPainter &p, const QPointF &c, bool npn, double on, bool mirror 
     p.setPen(QPen(cInk, 2)); p.setBrush(on > 0.02 ? QColor(int(255 - 85 * qMin(on, 1.0)), 246, int(255 - 65 * qMin(on, 1.0))) : QColor(Qt::white)); p.drawEllipse(QPointF(0, 0), 34, 34);
     const QColor col = on > 0.02 ? cOn : cInk;
     seg(p, {-45, 0}, {-10, 0}, col, 3); seg(p, {-10, -18}, {-10, 18}, cInk, 5);
-    wire(p, QPolygonF({QPointF(-10, -8), QPointF(14, -25), QPointF(14, -45)}), col, 3); wire(p, QPolygonF({QPointF(-10, 8), QPointF(14, 25), QPointF(14, 45)}), col, 3);
+    wire(p, poly({QPointF(-10, -8), QPointF(14, -25), QPointF(14, -45)}), col, 3); wire(p, poly({QPointF(-10, 8), QPointF(14, 25), QPointF(14, 45)}), col, 3);
     npn ? arrow(p, {-7, 10}, {11, 23}, col, 2.6) : arrow(p, {14, -25}, {-5, -11.5}, col, 2.6);
     p.restore();
 }
@@ -86,7 +89,7 @@ inline void bjt(QPainter &p, const QPointF &c, bool npn, double on, bool mirror 
 inline void opamp(QPainter &p, const QPointF &c, const QColor &fill = QColor(255, 248, 230))
 {
     p.setPen(QPen(cInk, 3, Qt::SolidLine, Qt::RoundCap, Qt::RoundJoin)); p.setBrush(fill);
-    p.drawPolygon(QPolygonF({c + QPointF(-60, -62), c + QPointF(-60, 62), c + QPointF(70, 0)}));
+    p.drawPolygon(poly({c + QPointF(-60, -62), c + QPointF(-60, 62), c + QPointF(70, 0)}));
     label(p, c + QPointF(-44, -30), "−", 22, cInk, true); label(p, c + QPointF(-44, 30), "+", 22, cInk, true);
 }
 inline void gauge(QPainter &p, const QRectF &r, const QString &name, double k, const QString &val)   // k : part de la limite, rouge au-delà de 1

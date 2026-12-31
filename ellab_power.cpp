@@ -35,14 +35,14 @@ public:
     void draw(QPainter &p) override
     {
         const int n = at(); const bool a = A[n], b = B[n]; const double c = i[n], ck = c * R / V;
-        wire(p, QPolygonF({{90, 186}, {90, 50}, {650, 50}, {650, 90}})); wire(p, QPolygonF({{90, 214}, {90, 350}, {650, 350}, {650, 310}})); battery(p, {90, 200}, "24 V");
-        for (double x : {300.0, 650.0}) { wire(p, QPolygonF({{x, 50}, {x, 90}})); wire(p, QPolygonF({{x, 150}, {x, 250}})); wire(p, QPolygonF({{x, 310}, {x, 350}})); }
+        wire(p, poly({{90, 186}, {90, 50}, {650, 50}, {650, 90}})); wire(p, poly({{90, 214}, {90, 350}, {650, 350}, {650, 310}})); battery(p, {90, 200}, "24 V");
+        for (double x : {300.0, 650.0}) { wire(p, poly({{x, 50}, {x, 90}})); wire(p, poly({{x, 150}, {x, 250}})); wire(p, poly({{x, 310}, {x, 350}})); }
         const bool on[4] = {a, !a, b, !b}; const double sx[4] = {300, 300, 650, 650}, sy[4] = {90, 250, 90, 250}; const bool dio[4] = {a && c < 0, !a && c > 0, b && c > 0, !b && c < 0};
         for (int s = 0; s < 4; ++s) {
-            const double x = sx[s], y = sy[s]; wire(p, QPolygonF({{x, y - 8}, {x + 52, y - 8}, {x + 52, y + 68}, {x, y + 68}}), dio[s] && std::abs(ck) > 0.01 ? cOn : cGrey, 2.4); diode(p, {x + 52, y + 30}, -90, dio[s] && std::abs(ck) > 0.01, 0.95);
+            const double x = sx[s], y = sy[s]; wire(p, poly({{x, y - 8}, {x + 52, y - 8}, {x + 52, y + 68}, {x, y + 68}}), dio[s] && std::abs(ck) > 0.01 ? cOn : cGrey, 2.4); diode(p, {x + 52, y + 30}, -90, dio[s] && std::abs(ck) > 0.01, 0.95);
             switchV(p, {x, y}, {x, y + 60}, on[s]); text(p, QRectF(x - 62, y + 20, 36, 22), QString("S%1").arg(s + 1), 16, on[s] ? cOn : cGrey, true, Qt::AlignRight | Qt::AlignVCenter);
         }
-        wire(p, QPolygonF({{300, 200}, {400, 200}})); resistor(p, QRectF(400, 187, 70, 26), "R"); wire(p, QPolygonF({{470, 200}, {490, 200}})); inductor(p, {490, 200}, {590, 200}, 4); label(p, {540, 164}, "L", 15); wire(p, QPolygonF({{590, 200}, {650, 200}}));
+        wire(p, poly({{300, 200}, {400, 200}})); resistor(p, QRectF(400, 187, 70, 26), "R"); wire(p, poly({{470, 200}, {490, 200}})); inductor(p, {490, 200}, {590, 200}, 4); label(p, {540, 164}, "L", 15); wire(p, poly({{590, 200}, {650, 200}}));
         dot(p, {300, 200}); dot(p, {650, 200}); label(p, {280, 200}, "A", 18, cInk, true); label(p, {672, 200}, "B", 18, cInk, true);
         const double yA = a ? 50 : 350, yB = b ? 50 : 350, dA = dio[a ? 0 : 1] ? 52 : 0, dB = dio[b ? 2 : 3] ? 52 : 0;
         if (std::abs(ck) > 0.01) {                             // chemin du courant, compté de A vers B
@@ -108,12 +108,12 @@ public:
     void draw(QPainter &p) override
     {
         const int n = at(); const bool on = u < D, dio = !on && iL[n] > 1e-6; const double k = iL[n] / qMax(imax, 1e-6), y0 = 120, y1 = 390;
-        wire(p, QPolygonF({{100, 241}, {100, y0}, {190, y0}})); wire(p, QPolygonF({{310, y0}, {820, y0}, {820, 200}})); wire(p, QPolygonF({{820, 290}, {820, y1}, {100, y1}, {100, 269}})); wire(p, QPolygonF({{420, y0}, {420, 215}})); wire(p, QPolygonF({{420, 295}, {420, y1}})); wire(p, QPolygonF({{660, y0}, {660, 247}})); wire(p, QPolygonF({{660, 263}, {660, y1}}));
+        wire(p, poly({{100, 241}, {100, y0}, {190, y0}})); wire(p, poly({{310, y0}, {820, y0}, {820, 200}})); wire(p, poly({{820, 290}, {820, y1}, {100, y1}, {100, 269}})); wire(p, poly({{420, y0}, {420, 215}})); wire(p, poly({{420, 295}, {420, y1}})); wire(p, poly({{660, y0}, {660, 247}})); wire(p, poly({{660, 263}, {660, y1}}));
         field(p, {250, y0}, 84, 46, k); inductor(p, {190, y0}, {310, y0}, 4); label(p, {250, y0 + 26}, "L", 17, cInk, true); battery(p, {100, 255}, num(Vin, 1) + " V");
         switchV(p, {420, 215}, {420, 295}, on); text(p, QRectF(440, 243, 40, 24), "S", 17, on ? cOn : cGrey, true, Qt::AlignLeft | Qt::AlignVCenter); diode(p, {540, y0}, 0, dio, 1.2); label(p, {540, y0 - 32}, "D", 17, cInk, true); capacitor(p, {660, 255}, true); text(p, QRectF(690, 243, 40, 24), "C", 17, cInk, true, Qt::AlignLeft | Qt::AlignVCenter); resistor(p, QRectF(806, 200, 28, 90), L("Charge"));
         for (double x : {420.0, 660.0}) { dot(p, {x, y0}); dot(p, {x, y1}); }
-        if (on) flow(p, QPolygonF({{100, 241}, {100, y0}, {420, y0}, {420, y1}, {100, y1}, {100, 269}}), phL); else if (dio) flow(p, QPolygonF({{100, 241}, {100, y0}, {660, y0}, {820, y0}, {820, y1}, {100, y1}, {100, 269}}), phL);
-        if (!dio) flow(p, QPolygonF({{660, 247}, {660, y0}, {820, y0}, {820, y1}, {660, y1}, {660, 263}}), ph, cVolt); else if (iL[n] > vm / R) flow(p, QPolygonF({{660, y0}, {660, y1}}), ph, cVolt);
+        if (on) flow(p, poly({{100, 241}, {100, y0}, {420, y0}, {420, y1}, {100, y1}, {100, 269}}), phL); else if (dio) flow(p, poly({{100, 241}, {100, y0}, {660, y0}, {820, y0}, {820, y1}, {100, y1}, {100, 269}}), phL);
+        if (!dio) flow(p, poly({{660, 247}, {660, y0}, {820, y0}, {820, y1}, {660, y1}, {660, 263}}), ph, cVolt); else if (iL[n] > vm / R) flow(p, poly({{660, y0}, {660, y1}}), ph, cVolt);
         label(p, {900, 325}, num(vm, 1) + " V", 28, cHot, true); label(p, {900, 354}, L("en sortie"), 14, cGrey);
         note(p, QRectF(130, 14, 740, 44), on ? L("Interrupteur fermé : la bobine se charge, le condensateur alimente la sortie") : dio ? L("Interrupteur ouvert : la bobine ajoute sa tension à celle de la source") : L("Bobine vide : le condensateur alimente seul la sortie"), 19, on ? cI : dio ? cOn : cVolt, true);
         const QRectF b(130, 440, 740, 34); p.setPen(Qt::NoPen); p.setBrush(QColor(250, 214, 170)); p.drawRect(QRectF(b.left(), b.top(), b.width() * D, b.height())); p.setBrush(QColor(190, 228, 205)); p.drawRect(QRectF(b.left() + b.width() * D, b.top(), b.width() * (1 - D), b.height()));
@@ -165,19 +165,19 @@ public:
         const double zx[6] = {12, 232, 332, 452, 562, 775};
         p.setPen(QPen(cI, 2, Qt::DashLine)); p.setBrush(cPale); p.drawRoundedRect(QRectF(zx[stage], 22, zx[stage + 1] - zx[stage] - 6, 262), 10, 10);
         const QColor h = cond ? (pos ? cHot : cVolt) : cInk, l = cond ? (pos ? cVolt : cHot) : cInk;
-        wire(p, QPolygonF({{45, 129}, {45, y0}, {140, y0}, {140, 105}}), h); wire(p, QPolygonF({{45, 181}, {45, 230}, {140, 230}, {140, 205}}), l); acSource(p, {45, 155}); label(p, {52, 40}, "230 V ~", 15, cInk, true);
+        wire(p, poly({{45, 129}, {45, y0}, {140, y0}, {140, 105}}), h); wire(p, poly({{45, 181}, {45, 230}, {140, 230}, {140, 205}}), l); acSource(p, {45, 155}); label(p, {52, 40}, "230 V ~", 15, cInk, true);
         const QPointF T(140, 105), Rr(190, 155), Bb(140, 205), Lf(90, 155);
-        for (int k = 0; k < 4; ++k) { const QPointF a = k == 0 ? T : k == 1 ? Bb : Lf, b = k < 2 ? Rr : k == 2 ? T : Bb; const bool d = cond && (pos ? (k == 0 || k == 3) : (k == 1 || k == 2)); wire(p, QPolygonF({a, b}), d ? cOn : cInk); diode(p, (a + b) / 2, std::atan2(b.y() - a.y(), b.x() - a.x()) * 180 / PI, d, 0.8); }
+        for (int k = 0; k < 4; ++k) { const QPointF a = k == 0 ? T : k == 1 ? Bb : Lf, b = k < 2 ? Rr : k == 2 ? T : Bb; const bool d = cond && (pos ? (k == 0 || k == 3) : (k == 1 || k == 2)); wire(p, poly({a, b}), d ? cOn : cInk); diode(p, (a + b) / 2, std::atan2(b.y() - a.y(), b.x() - a.x()) * 180 / PI, d, 0.8); }
         for (const QPointF &q : {T, Rr, Bb, Lf}) dot(p, q);
-        wire(p, QPolygonF({Rr, {215, 155}, {215, y0}, {430, y0}, {430, 95}})); wire(p, QPolygonF({Lf, {90, y1}, {420, y1}, {420, 250}})); wire(p, QPolygonF({{275, y0}, {275, 147}})); wire(p, QPolygonF({{275, 163}, {275, y1}})); capacitor(p, {275, 155}, true, cVolt); dot(p, {275, y0}); dot(p, {275, y1});
-        bjt(p, {406, 205}, true, on ? 1 : 0); wire(p, QPolygonF({{420, 160}, {430, 160}, {430, 155}})); panel(p, QRectF(338, 188, 24, 34), QColor(220, 228, 242)); label(p, {350, 205}, "⎍", 15); inductor(p, {430, 95}, {430, 155}, 4); inductor(p, {490, 155}, {490, 95}, 4);
+        wire(p, poly({Rr, {215, 155}, {215, y0}, {430, y0}, {430, 95}})); wire(p, poly({Lf, {90, y1}, {420, y1}, {420, 250}})); wire(p, poly({{275, y0}, {275, 147}})); wire(p, poly({{275, 163}, {275, y1}})); capacitor(p, {275, 155}, true, cVolt); dot(p, {275, y0}); dot(p, {275, y1});
+        bjt(p, {406, 205}, true, on ? 1 : 0); wire(p, poly({{420, 160}, {430, 160}, {430, 155}})); panel(p, QRectF(338, 188, 24, 34), QColor(220, 228, 242)); label(p, {350, 205}, "⎍", 15); inductor(p, {430, 95}, {430, 155}, 4); inductor(p, {490, 155}, {490, 95}, 4);
         for (double x : {456.0, 464.0}) seg(p, {x, 92}, {x, 158}, cGrey, 3);
-        wire(p, QPolygonF({{490, 95}, {490, y0}, {650, y0}, {650, 80}})); wire(p, QPolygonF({{490, 155}, {490, 200}, {650, 200}, {650, 180}})); diode(p, {585, y0}, 0, !on, 0.9); wire(p, QPolygonF({{620, y0}, {620, 122}})); wire(p, QPolygonF({{620, 138}, {620, 200}})); capacitor(p, {620, 130}, true, cVolt); dot(p, {620, y0}); dot(p, {620, 200});
-        p.setPen(QPen(cInk, 3)); p.setBrush(QColor(40, 46, 58)); p.drawRoundedRect(QRectF(665, 70, 74, 124), 11, 11); wire(p, QPolygonF({{650, 80}, {665, 80}})); wire(p, QPolygonF({{650, 180}, {665, 180}})); p.setPen(QPen(Qt::white, 2)); p.setBrush(Qt::NoBrush); p.drawRoundedRect(QRectF(684, 98, 36, 68), 5, 5); p.setPen(Qt::NoPen); p.setBrush(QColor(70, 205, 120)); p.drawRect(QRectF(687, 101 + 62 * (1 - batt), 30, 62 * batt));
-        p.setPen(QPen(cGrey, 2, Qt::DashLine)); p.drawPolyline(QPolygonF({QPointF(635, 200), QPointF(635, 240), QPointF(350, 240), QPointF(350, 222)})); label(p, {560, 228}, L("régulation"), 12, cGrey);
-        if (cond) flow(p, pos ? QPolygonF({{45, 129}, {45, y0}, {140, y0}, T, Rr, {215, 155}, {215, y0}, {275, y0}, {275, 147}}) : QPolygonF({{45, 181}, {45, 230}, {140, 230}, Bb, Rr, {215, 155}, {215, y0}, {275, y0}, {275, 147}}), ph);
-        if (on) flow(p, QPolygonF({{275, 147}, {275, y0}, {430, y0}, {430, 160}, {420, 160}, {420, y1}, {275, y1}, {275, 163}}), ph);
-        else flow(p, QPolygonF({{490, 95}, {490, y0}, {620, y0}, {650, y0}, {650, 80}}), ph);
+        wire(p, poly({{490, 95}, {490, y0}, {650, y0}, {650, 80}})); wire(p, poly({{490, 155}, {490, 200}, {650, 200}, {650, 180}})); diode(p, {585, y0}, 0, !on, 0.9); wire(p, poly({{620, y0}, {620, 122}})); wire(p, poly({{620, 138}, {620, 200}})); capacitor(p, {620, 130}, true, cVolt); dot(p, {620, y0}); dot(p, {620, 200});
+        p.setPen(QPen(cInk, 3)); p.setBrush(QColor(40, 46, 58)); p.drawRoundedRect(QRectF(665, 70, 74, 124), 11, 11); wire(p, poly({{650, 80}, {665, 80}})); wire(p, poly({{650, 180}, {665, 180}})); p.setPen(QPen(Qt::white, 2)); p.setBrush(Qt::NoBrush); p.drawRoundedRect(QRectF(684, 98, 36, 68), 5, 5); p.setPen(Qt::NoPen); p.setBrush(QColor(70, 205, 120)); p.drawRect(QRectF(687, 101 + 62 * (1 - batt), 30, 62 * batt));
+        p.setPen(QPen(cGrey, 2, Qt::DashLine)); p.drawPolyline(poly({QPointF(635, 200), QPointF(635, 240), QPointF(350, 240), QPointF(350, 222)})); label(p, {560, 228}, L("régulation"), 12, cGrey);
+        if (cond) flow(p, pos ? poly({{45, 129}, {45, y0}, {140, y0}, T, Rr, {215, 155}, {215, y0}, {275, y0}, {275, 147}}) : poly({{45, 181}, {45, 230}, {140, 230}, Bb, Rr, {215, 155}, {215, y0}, {275, y0}, {275, 147}}), ph);
+        if (on) flow(p, poly({{275, 147}, {275, y0}, {430, y0}, {430, 160}, {420, 160}, {420, y1}, {275, y1}, {275, 163}}), ph);
+        else flow(p, poly({{490, 95}, {490, y0}, {620, y0}, {650, y0}, {650, 80}}), ph);
         // explication et cinq petites courbes
         const QString t[5] = {L("Quatre diodes : à chaque demi-période, deux conduisent. La tension garde toujours le même signe."), L("Le condensateur se remplit au sommet, puis se vide lentement : la tension reste proche de 325 V."), L("Un transistor coupe et rétablit cette tension environ 100 000 fois par seconde."), L("À cette fréquence, un minuscule transformateur suffit. Il abaisse la tension et isole le téléphone du secteur."), L("Une diode et un condensateur redonnent une tension continue. La régulation ajuste le découpage pour rester à 5 V.")};
         panel(p, QRectF(785, 22, 204, 262)); note(p, QRectF(796, 30, 182, 246), t[stage], 16);
